@@ -1,17 +1,122 @@
 [
   {
-    "slug": "fundamentals",
-    "label": "Fundamentals",
-    "group": "Core"
+    "slug": "routing",
+    "label": "Routing",
+    "group": "Routing",
+    "docUrl": "https://svelte.dev/docs/kit/routing"
   },
   {
-    "slug": "async",
-    "label": "Async Patterns",
-    "group": "Core"
+    "slug": "layouts-and-pages",
+    "label": "Layouts and Pages",
+    "group": "Routing",
+    "docUrl": "https://svelte.dev/docs/kit/layouts"
   },
   {
-    "slug": "tooling",
-    "label": "Tooling",
-    "group": "Ecosystem"
+    "slug": "load-functions",
+    "label": "Load Functions",
+    "group": "Data",
+    "docUrl": "https://svelte.dev/docs/kit/load"
+  },
+  {
+    "slug": "form-actions",
+    "label": "Form Actions",
+    "group": "Data",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions"
+  },
+  {
+    "slug": "api-endpoints",
+    "label": "API Endpoints",
+    "group": "Server",
+    "docUrl": "https://svelte.dev/docs/kit/endpoints"
+  },
+  {
+    "slug": "hooks",
+    "label": "Hooks",
+    "group": "Server",
+    "docUrl": "https://svelte.dev/docs/kit/hooks"
+  },
+  {
+    "slug": "ssr-prerendering",
+    "label": "SSR and Prerendering",
+    "group": "Rendering",
+    "docUrl": "https://svelte.dev/docs/kit/single-page-apps"
+  },
+  {
+    "slug": "page-options",
+    "label": "Page Options",
+    "group": "Rendering",
+    "docUrl": "https://svelte.dev/docs/kit/page-options"
+  },
+  {
+    "slug": "data-fetching",
+    "label": "Data Fetching",
+    "group": "Data",
+    "docUrl": "https://svelte.dev/docs/kit/load"
+  },
+  {
+    "slug": "adapters",
+    "label": "Adapters",
+    "group": "Deployment",
+    "docUrl": "https://svelte.dev/docs/kit/adapters"
+  },
+  {
+    "slug": "environment-variables",
+    "label": "Environment Variables",
+    "group": "Configuration",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private"
+  },
+  {
+    "slug": "error-handling",
+    "label": "Error Handling",
+    "group": "Fundamentals",
+    "docUrl": "https://svelte.dev/docs/kit/errors"
+  },
+  {
+    "slug": "progressive-enhancement",
+    "label": "Progressive Enhancement",
+    "group": "Forms",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms"
+  },
+  {
+    "slug": "cookies-and-session",
+    "label": "Cookies and Session",
+    "group": "Server",
+    "docUrl": "https://svelte.dev/docs/kit/cookies"
+  },
+  {
+    "slug": "forms",
+    "label": "Forms",
+    "group": "Forms",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms"
+  },
+  {
+    "slug": "deployment",
+    "label": "Deployment",
+    "group": "Deployment",
+    "docUrl": "https://svelte.dev/docs/kit/build-options"
+  },
+  {
+    "slug": "testing",
+    "label": "Testing",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/getting-started"
+  },
+  {
+    "slug": "typescript",
+    "label": "TypeScript",
+    "group": "Tooling",
+    "docUrl": "https://svelte.dev/docs/kit/typescript"
+  },
+  {
+    "slug": "navigation",
+    "label": "Navigation",
+    "group": "Routing",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation"
+  },
+  {
+    "slug": "sveltekit-config",
+    "label": "SvelteKit Configuration",
+    "group": "Configuration",
+    "docUrl": "https://svelte.dev/docs/kit/build-options"
   }
 ]
