@@ -3,120 +3,240 @@
     "slug": "routing",
     "label": "Routing",
     "group": "Routing",
-    "docUrl": "https://svelte.dev/docs/kit/routing"
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "labels": {
+      "en": "Routing",
+      "fr": "Routage",
+      "ru": "Маршрутизация",
+      "zh": "路由"
+    }
   },
   {
     "slug": "layouts-and-pages",
     "label": "Layouts and Pages",
     "group": "Routing",
-    "docUrl": "https://svelte.dev/docs/kit/layouts"
+    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "labels": {
+      "en": "Layouts and Pages",
+      "fr": "Mises en page et pages",
+      "ru": "Макеты и страницы",
+      "zh": "布局与页面"
+    }
   },
   {
     "slug": "load-functions",
     "label": "Load Functions",
     "group": "Data",
-    "docUrl": "https://svelte.dev/docs/kit/load"
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "labels": {
+      "en": "Load Functions",
+      "fr": "Fonctions de chargement",
+      "ru": "Функции загрузки",
+      "zh": "加载函数"
+    }
   },
   {
     "slug": "form-actions",
     "label": "Form Actions",
     "group": "Data",
-    "docUrl": "https://svelte.dev/docs/kit/form-actions"
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "labels": {
+      "en": "Form Actions",
+      "fr": "Actions de formulaire",
+      "ru": "Действия форм",
+      "zh": "表单操作"
+    }
   },
   {
     "slug": "api-endpoints",
     "label": "API Endpoints",
     "group": "Server",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints"
+    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "labels": {
+      "en": "API Endpoints",
+      "fr": "Endpoints d'API",
+      "ru": "Эндпоинты API",
+      "zh": "API 端点"
+    }
   },
   {
     "slug": "hooks",
     "label": "Hooks",
     "group": "Server",
-    "docUrl": "https://svelte.dev/docs/kit/hooks"
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "labels": {
+      "en": "Hooks",
+      "fr": "Hooks",
+      "ru": "Хуки",
+      "zh": "Hooks"
+    }
   },
   {
     "slug": "ssr-prerendering",
     "label": "SSR and Prerendering",
     "group": "Rendering",
-    "docUrl": "https://svelte.dev/docs/kit/single-page-apps"
+    "docUrl": "https://svelte.dev/docs/kit/single-page-apps",
+    "labels": {
+      "en": "SSR and Prerendering",
+      "fr": "SSR et prérendu",
+      "ru": "SSR и пререндеринг",
+      "zh": "SSR 与预渲染"
+    }
   },
   {
     "slug": "page-options",
     "label": "Page Options",
     "group": "Rendering",
-    "docUrl": "https://svelte.dev/docs/kit/page-options"
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "labels": {
+      "en": "Page Options",
+      "fr": "Options de page",
+      "ru": "Параметры страницы",
+      "zh": "页面选项"
+    }
   },
   {
     "slug": "data-fetching",
     "label": "Data Fetching",
     "group": "Data",
-    "docUrl": "https://svelte.dev/docs/kit/load"
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "labels": {
+      "en": "Data Fetching",
+      "fr": "Récupération de données",
+      "ru": "Получение данных",
+      "zh": "数据获取"
+    }
   },
   {
     "slug": "adapters",
     "label": "Adapters",
     "group": "Deployment",
-    "docUrl": "https://svelte.dev/docs/kit/adapters"
+    "docUrl": "https://svelte.dev/docs/kit/adapters",
+    "labels": {
+      "en": "Adapters",
+      "fr": "Adaptateurs",
+      "ru": "Адаптеры",
+      "zh": "适配器"
+    }
   },
   {
     "slug": "environment-variables",
     "label": "Environment Variables",
     "group": "Configuration",
-    "docUrl": "https://svelte.dev/docs/kit/$env-static-private"
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "labels": {
+      "en": "Environment Variables",
+      "fr": "Variables d'environnement",
+      "ru": "Переменные окружения",
+      "zh": "环境变量"
+    }
   },
   {
     "slug": "error-handling",
     "label": "Error Handling",
     "group": "Fundamentals",
-    "docUrl": "https://svelte.dev/docs/kit/errors"
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "labels": {
+      "en": "Error Handling",
+      "fr": "Gestion des erreurs",
+      "ru": "Обработка ошибок",
+      "zh": "错误处理"
+    }
   },
   {
     "slug": "progressive-enhancement",
     "label": "Progressive Enhancement",
     "group": "Forms",
-    "docUrl": "https://svelte.dev/docs/kit/$app-forms"
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "labels": {
+      "en": "Progressive Enhancement",
+      "fr": "Amélioration progressive",
+      "ru": "Прогрессивное улучшение",
+      "zh": "渐进增强"
+    }
   },
   {
     "slug": "cookies-and-session",
     "label": "Cookies and Session",
     "group": "Server",
-    "docUrl": "https://svelte.dev/docs/kit/cookies"
+    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "labels": {
+      "en": "Cookies and Session",
+      "fr": "Cookies et session",
+      "ru": "Файлы cookie и сессии",
+      "zh": "Cookie 与会话"
+    }
   },
   {
     "slug": "forms",
     "label": "Forms",
     "group": "Forms",
-    "docUrl": "https://svelte.dev/docs/kit/$app-forms"
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "labels": {
+      "en": "Forms",
+      "fr": "Formulaires",
+      "ru": "Формы",
+      "zh": "表单"
+    }
   },
   {
     "slug": "deployment",
     "label": "Deployment",
     "group": "Deployment",
-    "docUrl": "https://svelte.dev/docs/kit/build-options"
+    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "labels": {
+      "en": "Deployment",
+      "fr": "Déploiement",
+      "ru": "Деплой",
+      "zh": "部署"
+    }
   },
   {
     "slug": "testing",
     "label": "Testing",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started"
+    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "labels": {
+      "en": "Testing",
+      "fr": "Tests",
+      "ru": "Тестирование",
+      "zh": "测试"
+    }
   },
   {
     "slug": "typescript",
     "label": "TypeScript",
     "group": "Tooling",
-    "docUrl": "https://svelte.dev/docs/kit/typescript"
+    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "labels": {
+      "en": "TypeScript",
+      "fr": "TypeScript",
+      "ru": "TypeScript",
+      "zh": "TypeScript"
+    }
   },
   {
     "slug": "navigation",
     "label": "Navigation",
     "group": "Routing",
-    "docUrl": "https://svelte.dev/docs/kit/$app-navigation"
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "labels": {
+      "en": "Navigation",
+      "fr": "Navigation",
+      "ru": "Навигация",
+      "zh": "导航"
+    }
   },
   {
     "slug": "sveltekit-config",
     "label": "SvelteKit Configuration",
     "group": "Configuration",
-    "docUrl": "https://svelte.dev/docs/kit/build-options"
+    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "labels": {
+      "en": "SvelteKit Configuration",
+      "fr": "Configuration SvelteKit",
+      "ru": "Конфигурация SvelteKit",
+      "zh": "SvelteKit 配置"
+    }
   }
 ]
