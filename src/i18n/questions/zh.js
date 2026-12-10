@@ -1882,7 +1882,7 @@ export const questions = [
     "type": "theoretical",
     "question": "handleFetch 的用途是什么？",
     "options": [
-      "拦截 load/端点中发起的 fetch 调用，以添加响应头或重写 URL",
+      "拦截 load/端点中发起的 fetch 调用，以添加请求头或重写 URL",
       "构建时获取文件",
       "懒加载组件",
       "增强表单"
@@ -2367,7 +2367,7 @@ export const questions = [
   {
     "id": 133,
     "type": "theoretical",
-    "question": "数据获取应放在服务器 load 时机与放在 onMount 中获取有何区别？",
+    "question": "数据获取何时应放在服务器 load 中，何时应放在 onMount 中？",
     "options": [
       "初始/SEO 数据用服务器 load 随 HTML 返回；onMount 仅用于浏览器专属或高度动态数据",
       "始终用 onMount 以保持 load 纯粹",
@@ -4305,7 +4305,7 @@ export const questions = [
       "在 Pages 上使用服务器 actions"
     ],
     "correctIndex": 2,
-    "explanation": "Pages 在 /<repo>/ 下提供静态文件。静态 adapter + 相对 base（或explicit base）是恰当组合。",
+    "explanation": "Pages 在 /<repo>/ 下提供静态文件。静态 adapter + 相对 base（或显式 base）是恰当组合。",
     "docUrl": "https://svelte.dev/docs/kit/build-options",
     "topics": [
       "deployment",

@@ -21,7 +21,7 @@ export const questions = [
   {
     "id": 2,
     "type": "theoretical",
-    "question": "Que sert le fichier src/routes/+page.svelte ?",
+    "question": "À quoi sert le fichier src/routes/+page.svelte ?",
     "options": [
       "Une redirection vers /home",
       "Uniquement une réponse d'API",
@@ -218,7 +218,7 @@ export const questions = [
     "options": [
       "En ajoutant layout={false} dans le markup",
       "En réinitialisant la chaîne de layouts, par ex. un fichier nommé +page@.svelte au niveau souhaité",
-      "En n important aucun layout dans la page",
+      "En n'important aucun layout dans la page",
       "En enveloppant la page dans un groupe de routes"
     ],
     "correctIndex": 1,
@@ -596,7 +596,7 @@ export const questions = [
       "Réaffiche la page avec ces données disponibles via la prop form, avec le statut donné"
     ],
     "correctIndex": 3,
-    "explanation": "fail() est le chemin d'échec de validation : il renvoie les erreurs et la saisie échotée afin que la page puisse les afficher sans perdre son état. Il ne lève pas d'exception.",
+    "explanation": "fail() est le chemin d'échec de validation : il renvoie les erreurs et la saisie renvoyée en écho afin que la page puisse les afficher sans perdre son état. Il ne lève pas d'exception.",
     "docUrl": "https://svelte.dev/docs/kit/form-actions",
     "topics": [
       "form-actions",
@@ -997,7 +997,7 @@ export const questions = [
   {
     "id": 57,
     "type": "practical",
-    "question": "Un lien pointe vers /products/new et products/new/+page.svelte comme products/[id]/+page.svelte existent tous deux. Lequel s'affiche ?",
+    "question": "Un lien pointe vers /products/new et les deux fichiers products/new/+page.svelte et products/[id]/+page.svelte existent. Lequel s'affiche ?",
     "options": [
       "La page [id] avec id='new'",
       "Une erreur 500 d'ambiguïté",
@@ -2193,7 +2193,7 @@ export const questions = [
       "Les enfants fusionnent les booléens en OU"
     ],
     "correctIndex": 2,
-    "explanation": "Les options cascadenent dans l'arbre et la définition la plus proche s'applique. Une page peut réactiver ssr sous un layout qui l'avait désactivé.",
+    "explanation": "Les options se propagent en cascade dans l'arbre et la définition la plus proche s'applique. Une page peut réactiver ssr sous un layout qui l'avait désactivé.",
     "docUrl": "https://svelte.dev/docs/kit/page-options",
     "topics": [
       "page-options",
@@ -2387,7 +2387,7 @@ export const questions = [
     "type": "theoretical",
     "question": "Qu'est-ce que l'invalidation d'une dépendance spécifique évite par rapport à invalidateAll() ?",
     "options": [
-      "Tout re-récupération",
+      "Toute re-récupération",
       "Entièrement les allers-retours serveur",
       "Les re-récupérations inutiles de loads sans rapport après une mutation",
       "La gestion des cookies"
@@ -2462,7 +2462,7 @@ export const questions = [
       "Le résultat du load de layout est réutilisé si ses dépendances/paramètres sont inchangés",
       "Chaque load se réexécute à chaque navigation sans exception",
       "Les données de layout sont écartées",
-      "Seuls les loads de page se réexécutent jamais"
+      "Seuls les loads de page se réexécutent"
     ],
     "correctIndex": 0,
     "explanation": "SvelteKit réutilise les résultats de load en cache lorsque rien de ce dont ils dépendent n'a changé. Les changements de paramètres ou invalidations déclenchent des réexécutions.",
@@ -4287,7 +4287,7 @@ export const questions = [
       "Un test fumée du serveur dev"
     ],
     "correctIndex": 0,
-    "explanation": "Échouer bruyamment sur la dérive du fichier de verrouillage et vérifier types/tests attrape les cassures avant déploiement.",
+    "explanation": "Échouer bruyamment sur la dérive du fichier de verrouillage et vérifier types/tests permet d'attraper les cassures avant déploiement.",
     "docUrl": "https://svelte.dev/docs/kit/build-options",
     "topics": [
       "deployment",
@@ -4962,7 +4962,7 @@ export const questions = [
     "question": "handle lit cookies.get('session') ; le load lit event.locals.user (défini par handle). Un nouvel endpoint oublie que handle a tourné et relit directement le cookie — résultat ?",
     "options": [
       "Échoue ; les endpoints ne peuvent pas lire les cookies",
-      "Locals effacé après le load",
+      "Locals effacés après le load",
       "Fonctionne toujours (même cookie), juste une logique dupliquée — préférez locals pour la cohérence",
       "Cookie expiré après handle"
     ],
