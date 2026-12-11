@@ -1,4 +1,5 @@
-// SvelteKit questions (en), from the standalone question bank.
+// Text sourced verbatim from this bank's question chunks.
+// type, topics and docUrl metadata are identical across locales.
 export const questions = [
   {
     "id": 1,
@@ -117,7 +118,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "+server.js files export handlers such as GET or POST that return Response objects. Page server files instead supply data and actions to +page.svelte.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "routing",
       "api-endpoints"
@@ -188,7 +189,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "A layout wraps nested pages and layouts, rendering child content via {@render children()}. Changes to the layout therefore persist across navigations within its subtree.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -206,7 +207,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Layout inheritance follows the folder tree: the root layout wraps everything and each nested layout wraps its descendants. Deeper routes can reset this chain.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -223,7 +224,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The @ reset syntax breaks layout inheritance at a chosen ancestor. +page@.svelte renders the page under only the root layout.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -240,7 +241,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Load data from layouts and the page are merged, with deeper load functions able to override same-named keys. Child components also receive data from ancestors.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -276,7 +277,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Svelte 5 layouts receive a children prop that is a snippet. Rendering it with {@render children()} inserts the nested page content.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -293,7 +294,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Client-side navigation reuses persistent layouts, which is why headers and state survive page changes. Only the changing inner content is swapped.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "navigation"
@@ -311,7 +312,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Any layout or page file can name the ancestor it resets to using @. +page@root.svelte renders under only the root layout.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -329,7 +330,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Groups partition routes without affecting URLs, so each partition can have its own layout. This enables e.g. (app) and (marketing) shells side by side.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -347,7 +348,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Layout application is purely filesystem-driven: every ancestor +layout.svelte wraps the route until a reset boundary. No import in the page is needed.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -722,7 +723,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Endpoints return standard Response objects; json() from @sveltejs/kit sets the body and content type. Clients fetch it like any other API.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "data-fetching"
@@ -740,7 +741,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Each exported uppercase function maps to that HTTP method for the route. Unsupported methods get a 405 response automatically.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -757,7 +758,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Handlers receive the same request event as loads and actions. Destructure what you need, e.g. ({ params, request, cookies }).",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -775,7 +776,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "A proper 404 status signals absence to clients and monitoring. error() produces a styled error page for navigations and a JSON-ish body for API calls.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "error-handling"
@@ -793,7 +794,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Prerendered endpoints are fetched during build and written to disk. Their responses must be deterministic enough to freeze and must not depend on per-request state.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering"
@@ -811,7 +812,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Code under src/lib/server can only be imported by server code, keeping secrets out of the client bundle. Shared endpoint helpers belong there.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "environment-variables"
@@ -829,7 +830,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "The cookies API from the event sets headers correctly for you, including path handling. Manual headers work too but bypass its safeguards.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -847,7 +848,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "url.searchParams and url.pathname give structured access to the request target. Relative fetches on the server also resolve against this origin automatically.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "data-fetching"
@@ -865,7 +866,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "HTTP semantics promise GET has no side effects. Mutations belong in POST (or PUT/PATCH/DELETE) endpoints or form actions.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "form-actions"
@@ -883,7 +884,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "If a +server.js file exists but lacks e.g. DELETE, requests using that method receive 405. A missing route entirely would be 404 instead.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1042,7 +1043,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "A trailing @. resets to the nearest ancestor above the file's folder chain as specified—effectively the root layout here. Intermediate layouts are bypassed.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "routing",
       "layouts-and-pages",
@@ -1078,7 +1079,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Svelte 5 passes child content as a snippet prop. Rendering it with {@render children()} places the nested page.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1095,7 +1096,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Layout data flows down and merges into page data. A deeper load returning its own user key wins for that page.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -1113,7 +1114,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Layouts nest from root inward following folders. The page is innermost.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1130,7 +1131,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Only +layout.svelte files act as wrappers. A misnamed +page.svelte creates its own leaf route.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1148,7 +1149,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "The @root reset skips every intermediate layout between the root and the page. The root layout still applies.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1184,7 +1185,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Group layouts apply only to routes inside their folder. A root page sits outside both groups.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1202,7 +1203,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Persistent layouts stay mounted but reactive statements still re-run. Path-conditional chrome therefore updates without remounting.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "navigation"
@@ -1220,7 +1221,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Load results merge shallowly with nearer (deeper) sources overriding ancestors for duplicate keys.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -1238,7 +1239,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Layouts need a leaf page or endpoint beneath them. Without one the URL has nothing to render as the leaf.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1618,7 +1619,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Params from the folder name feed endpoint handlers too, as strings. json() serializes the object.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "routing"
@@ -1636,7 +1637,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Parsing is the platform's; a malformed body rejects the promise. Catch and respond 400 with a helpful message.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "error-handling"
@@ -1654,7 +1655,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Endpoints return raw Response objects verbatim. Status and headers are exactly what you set.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1671,7 +1672,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "The route exists but the method handler does not, hence 405. Add a DELETE export to support it.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1688,7 +1689,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Prerendered GET endpoints freeze at build. NOW is whatever it was during the build, not request time.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering",
@@ -1707,7 +1708,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "The event cookies API works in endpoints, loads, actions, and hooks. It appends the proper header to your Response.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -1725,7 +1726,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "fetch sends the body as-is; handlers parse it according to content type. This is independent of form actions.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "form-actions",
@@ -1744,7 +1745,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "A folder should expose one primary GET behaviour. Splitting page and API into distinct routes avoids confusion and negotiation surprises.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "routing",
@@ -1763,7 +1764,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Returning early with 403 is the standard authorization gate in endpoints. Use 401 for unauthenticated, 403 for authenticated-but-not-allowed.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -1781,7 +1782,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Prerendering snapshots responses. Per-request secrets must never be baked into static output.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering",
@@ -2501,7 +2502,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Server code can import $lib/server helpers directly. Internal fetch to your own endpoints works but adds a round trip through routing.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "data-fetching",
       "api-endpoints"
@@ -2627,7 +2628,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "The intermediate output contains the server entry and client assets. The adapter then formats it for the target runtime.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "deployment"
@@ -3192,7 +3193,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Static endpoints cannot vary by request. Move header-dependent logic to SSR endpoints.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "page-options",
       "api-endpoints",
@@ -3538,7 +3539,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Always configure an adapter explicitly. The warning exists to catch exactly this.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "sveltekit-config"
@@ -3593,7 +3594,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "vite preview serves the intermediate output differently from real adapters. Always verify with the actual adapter output.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "deployment"
@@ -3646,7 +3647,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Dynamic private reflects the actual deployment env without rebuilding. Static values bake in during build.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3664,7 +3665,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Mode-specific and .local files layer over the base .env. Commit examples, gitignore real secrets.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3718,7 +3719,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Dynamic public values are read at runtime on the server and sent/stamped appropriately, enabling env-specific deploys from one build.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3736,7 +3737,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Runtime env adapts dev/staging/prod without code changes. Hardcoded origins break the moment the deploy target changes.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -4041,7 +4042,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Cookies are an HTTP-header concern, so only server code sets them. Client JS uses document.cookie for its own non-Api cookies if needed.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4076,7 +4077,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "httpOnly keeps the session id out of document.cookie. JavaScript still works; it just cannot exfiltrate the credential directly.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -4094,7 +4095,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Cookie identity is name+path (domain). Mismatched path leaves the old cookie alive — the classic logout bug.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4147,7 +4148,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "These flags harden session cookies against theft and CSRF vectors. Tune sameSite to your cross-site needs.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -4165,7 +4166,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Opaque server-side sessions allow revocation and keep claims private. Self-contained tokens are the JWT alternative — still httpOnly cookies if used.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4182,7 +4183,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "build runs Vite + the configured adapter. preview serves that output locally for verification.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment"
     ]
@@ -4199,7 +4200,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "preview is the closest local stand-in for production. It does not replace exercising the real adapter output.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment"
     ]
@@ -4216,7 +4217,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "paths.base prefixes generated asset/links URLs. Internal links should use base-aware helpers/resolve where needed.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "sveltekit-config"
@@ -4270,7 +4271,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Toolchain drift causes mystery build failures. Pinning matches local, CI, and deploy environments.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "testing"
@@ -4288,7 +4289,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Failing loudly on lockfile drift and verifying types/tests catches breakage pre-deploy.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "testing"
@@ -4306,7 +4307,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Pages serves static files under /<repo>/. Static adapter + relative base (or explicit base) is the fitting combo.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "adapters",
@@ -4325,7 +4326,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Vitest integrates with Vite and handles TS/Svelte transforms. Playwright covers browser e2e; load functions are unit-tested by calling them with fake events.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -4342,7 +4343,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "E2E proves user journeys in a browser. Keep unit tests for logic and use Playwright sparingly for critical paths.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "deployment"
@@ -4378,7 +4379,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Component tests render into jsdom and fire events/assert DOM. Browser-only behaviour still belongs in Playwright.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -4395,7 +4396,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "svelte-check diagnoses type errors in .svelte files that plain tsc misses. Run it in CI alongside unit tests.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript"
@@ -4413,7 +4414,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Route/load changes require fresh generated types. Running sync avoids stale PageData imports mysteriously failing.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript"
@@ -4431,7 +4432,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Each route folder gets $types with PageData, PageServerLoad, ActionData etc. matching its load/action return shapes.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions"
@@ -4449,7 +4450,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Generated types flow load→component, so data props stay in sync. Annotate load with PageServerLoad for checking the other direction.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions"
@@ -4467,7 +4468,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "satisfies checks the annotation while preserving the precise inferred return type for PageData.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript"
     ]
@@ -4484,7 +4485,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "RequestEvent<params> types params/request/cookies/platform for +server.js handlers. Route $types refine the param names.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "api-endpoints"
@@ -4519,7 +4520,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Dynamic private reads runtime env, so staging/prod differ without rebuilds. Static would freeze the build machine's value.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "load-functions"
@@ -4554,7 +4555,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Dynamic public decouples client config from build artifacts. Static public would bake the old value in.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -4608,7 +4609,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Local overrides exist precisely for machine-specific tweaks without editing the shared file. (Production files layer analogously.)",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables"
     ]
@@ -4697,7 +4698,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Endpoints return Responses; error() there becomes an HTTP error response. HTML boundaries serve page navigations.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "error-handling",
       "api-endpoints"
@@ -4933,7 +4934,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Server-set cookie + redirect is the canonical login completion. Subsequent requests carry the session id automatically.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "form-actions"
@@ -4951,7 +4952,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Deletion must mirror creation path. Server-side session destruction is also needed for true revocation.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -5024,7 +5025,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Subpath deploys need base-aware asset URLs. A mismatched base yields 404s for JS/CSS under the subpath.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "sveltekit-config"
@@ -5042,7 +5043,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "secure restricts transmission to HTTPS. Production sessions should always enable it (and httpOnly).",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -5097,7 +5098,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "E2E catches integration breaks between browser, server, cookies, and routing. Reserve for critical journeys.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "cookies-and-session"
@@ -5115,7 +5116,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Component tests mount Svelte in a DOM shim. Server logic stays in Vitest unit tests.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -5132,7 +5133,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Generated types mirror load returns. Drift between load and component props surfaces exactly here.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript",
@@ -5170,7 +5171,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Streaming makes readiness asynchronous. Web-first assertions wait for the condition instead of racing it.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "data-fetching"
@@ -5188,7 +5189,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Server units prefer node env (no fake window quirks); components need DOM. Split by file or project config.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "typescript"
@@ -5206,7 +5207,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Layer coverage: types, units, build, and a browser smoke for critical flows. No single layer subsumes the others.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "deployment"
@@ -5224,7 +5225,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getByLabel resolves by label association — good a11y and robust tests coincide. Always label form fields.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "forms"
@@ -5242,7 +5243,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "satisfies validates against PageServerLoad while keeping the concrete return for PageData. Declare locals typing in app.d.ts for precision.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions",
@@ -5261,7 +5262,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "App.Locals augmentation gives the whole server codebase one typed locals shape. Runtime still populates it in handle.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "hooks"
@@ -5279,7 +5280,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "RequestHandler with route types keeps params precise. String-to-number conversion remains your job.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "api-endpoints"
@@ -5297,7 +5298,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Generated ActionData reflects both fail() and success returns. Optional chaining handles the initial no-form state.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "form-actions"
@@ -5352,7 +5353,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Origin checking is the default CSRF defence for actions. Disable only behind equally strong token checks.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "sveltekit-config",
       "form-actions"
@@ -5389,10 +5390,3592 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Aliases standardize import paths beyond $lib. Keep them consistent in tsconfig paths so editors/types agree.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "sveltekit-config",
       "typescript"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "What happens at build time if two route groups both define a page for the same URL, such as (a)/pricing/+page.svelte and (b)/pricing/+page.svelte?",
+    "options": [
+      "Both pages merge into one combined page",
+      "The first group alphabetically always wins silently",
+      "The build fails because both routes resolve to /pricing and conflict",
+      "SvelteKit serves them on alternating requests"
+    ],
+    "correctIndex": 2,
+    "explanation": "Route groups do not affect the URL, so two groups cannot both own the same path. SvelteKit reports the conflict instead of guessing.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "What does a route id such as /blog/[slug] represent in SvelteKit?",
+    "options": [
+      "A stable identifier for the route pattern, independent of a concrete URL like /blog/hello",
+      "The exact browser URL including its query string",
+      "The database slug value itself",
+      "Only the generated HTML file name"
+    ],
+    "correctIndex": 0,
+    "explanation": "The route id keeps brackets for dynamic segments and stays the same for every slug. page.route.id exposes it, while page.url contains the concrete address.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "navigation"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "How can you constrain a [param] segment to values accepted by a custom matcher?",
+    "options": [
+      "Add a regex directly inside the folder name",
+      "List allowed values in +page.svelte markup",
+      "Set the allowed values in svelte.config.js kit.params",
+      "Export a match function from src/params/<matcher>.js and name the route segment [param=<matcher>]"
+    ],
+    "correctIndex": 3,
+    "explanation": "A named matcher module exports match(value) returning a boolean. Only matching values use that route; others fall through to sibling routes or a 404.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "What type is params.rest for a rest parameter [...path] when the URL is /docs/a/b?",
+    "options": [
+      "An array ['a', 'b']",
+      "The string 'a/b', not an array of segments",
+      "An object keyed by segment position",
+      "undefined because rest parameters are optional"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rest parameters join the remaining segments into one slash-separated string. Split it yourself if you need individual pieces.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "Which statement about files whose names start with '+' is correct?",
+    "options": [
+      "Any file starting with + is automatically public and downloadable",
+      "They are reserved route files such as +page.svelte or +server.js, not ordinary reusable components",
+      "Plus-prefixed files are only legal in the root route",
+      "They are ignored unless linked from markup"
+    ],
+    "correctIndex": 1,
+    "explanation": "The + prefix marks files SvelteKit scans for routing, data and endpoints. Naming a normal component that way makes it a route file instead.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "How does a +layout.svelte receive data returned by its sibling +layout.server.js load?",
+    "options": [
+      "By importing the load module directly in markup",
+      "Through a global window object set by the server",
+      "Only via fetch('/__data.json') in onMount",
+      "Through its data prop, alongside the children snippet prop in Svelte 5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Layout components get a data prop with merged layout load data. Importing a server load into a component would also break the client/server boundary.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "When a child page load throws an error, what happens to the layout above the nearest +error.svelte?",
+    "options": [
+      "That layout still renders around the error component; the error replaces the failing page content",
+      "Every layout is discarded and only +error.svelte renders",
+      "The browser shows a blank page",
+      "The layout re-runs its load to recover the page"
+    ],
+    "correctIndex": 0,
+    "explanation": "Error boundaries replace the failing segment while parent layouts stay mounted, so navigation and framing remain. A root error page can therefore sit inside the root layout shell.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "layouts-and-pages",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "What does data-sveltekit-preload-data='off' on a link do?",
+    "options": [
+      "Disables client-side navigation for that link entirely",
+      "Forces a full page reload on click",
+      "Disables preloading of that link's data even if the app enables preloads globally",
+      "Preloads only JavaScript, never load data"
+    ],
+    "correctIndex": 2,
+    "explanation": "The attribute opts a single anchor out of data preloading. Navigation still happens client-side; it simply does not start fetching route data early.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "Which link attributes change how SvelteKit treats a normal <a> element?",
+    "options": [
+      "type='module' and defer",
+      "target='_self' always forcing reload",
+      "data-sveltekit-noscroll keeps scroll position, and data-sveltekit-reload forces a full reload instead of client routing",
+      "rel='preload' stopping the router"
+    ],
+    "correctIndex": 2,
+    "explanation": "Router data attributes opt anchors into special behaviour. Without them internal links are intercepted for client-side routing and scroll to the top.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "What does the navigation object passed to beforeNavigate expose?",
+    "options": [
+      "Its type (link, goto or popstate), from and to URLs, and a cancel() function",
+      "The target page's load data before it loads",
+      "The user's cookies and locals",
+      "A promise resolving to the HTTP status"
+    ],
+    "correctIndex": 0,
+    "explanation": "beforeNavigate lets you block or observe navigations, including distinguishing back/forward from link clicks. It cannot expose data that has not loaded yet.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "In a server load, what does the provided fetch do with cookies when calling your own endpoint during SSR?",
+    "options": [
+      "It strips all cookies so endpoints always see anonymous requests",
+      "It requires manually copying cookies into a header",
+      "It only works for external URLs, never internal ones",
+      "It forwards the incoming request cookies to same-origin endpoints automatically"
+    ],
+    "correctIndex": 3,
+    "explanation": "SvelteKit's load fetch dispatches internal requests in-process and inherits cookies. Manually copying headers is a common way to break session handling.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "Why can returning an unawaited Promise from a page load enable streaming?",
+    "options": [
+      "Promises are executed by the browser from serialized HTML",
+      "The shell can render first and the promise resolves later in the component, for example with {#await}",
+      "The server caches the promise for the next visitor",
+      "Unhandled promises are dropped and render empty data"
+    ],
+    "correctIndex": 1,
+    "explanation": "A load can return pending promises so rendering is not blocked, with components awaiting them. Awaiting the same work in a layout load delays everything below it instead.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "What does parent() inside a page load return?",
+    "options": [
+      "Data from the page's own +server.js endpoint",
+      "Merged data from layout loads above the page",
+      "Only locals set by hooks",
+      "The raw Response of the document request"
+    ],
+    "correctIndex": 1,
+    "explanation": "parent() resolves the accumulated layout data chain. Sibling routes have separate load chains, so their data is never visible via parent().",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "When a load calls fetch(url), which dependency does SvelteKit register automatically?",
+    "options": [
+      "Only custom depends() keys, never URLs",
+      "The endpoint's database table name",
+      "No dependency unless depends() is also called",
+      "The fetched URL, so invalidate(url) can rerun that load"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetched URLs become tracked dependencies automatically. depends('custom') adds extra keys on top; it does not replace URL tracking.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "What happens to an in-flight load fetch when the user navigates away before it resolves?",
+    "options": [
+      "It is aborted through the navigation AbortSignal, provided you pass signal to fetch",
+      "It always completes and overwrites the new page",
+      "It is queued and replayed on the next navigation",
+      "It crashes the tab with an unhandled rejection"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loads receive a signal tied to the current navigation. Passing it to fetch prevents wasted work and stale results when a newer navigation supersedes the old one.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "Which values can a server load return and have serialized to the client?",
+    "options": [
+      "Live database connections by reference",
+      "Functions the client then executes",
+      "Plain serializable data such as objects, arrays, Dates and primitives",
+      "DOM nodes created during server rendering"
+    ],
+    "correctIndex": 2,
+    "explanation": "Server load results cross the wire as serialized data. Keep query handles and secrets on the server and return only plain data shapes.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "How does invalidate() differ from invalidateAll() after a mutation?",
+    "options": [
+      "invalidate() reloads the whole document from the server",
+      "invalidateAll() only reruns the current page load",
+      "invalidate(keyOrUrl) reruns only loads depending on that key or URL; invalidateAll() reruns every active load",
+      "They are identical and the argument is ignored"
+    ],
+    "correctIndex": 2,
+    "explanation": "Targeted invalidation is the efficient refresh primitive after a mutation. invalidateAll() is the blunt fallback when dependencies are unknown, at the cost of refetching everything.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "data-fetching",
+      "navigation"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "Which fetch should a universal load use for its own API endpoints on server and client?",
+    "options": [
+      "The fetch passed to load, which forwards cookies and resolves internal endpoints without a network hop on the server",
+      "Global fetch with a hardcoded absolute origin",
+      "XMLHttpRequest inside onMount",
+      "A direct database import shared with +page.js"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unified fetch works during SSR, prerendering and client navigation. Global fetch cannot take a relative URL on the server, and DB imports cannot ship to the browser.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "What is the main benefit of fetching data in a load function during SSR rather than in onMount?",
+    "options": [
+      "onMount fetching is impossible in SvelteKit",
+      "Load data is stored in localStorage automatically",
+      "Load functions cache results forever for all users",
+      "Data is present in the server-rendered HTML, improving first paint and avoiding a client loading flash"
+    ],
+    "correctIndex": 3,
+    "explanation": "SSR loads render content into the initial HTML. onMount runs only after hydration, so visitors and crawlers see an empty shell meanwhile.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "What does enhance's cancel() callback let a form handler do before submission?",
+    "options": [
+      "Force a full page reload instead of AJAX",
+      "Abort the submission entirely, for example after a failed confirmation dialog",
+      "Skip the server action but still navigate",
+      "Convert the result type to success"
+    ],
+    "correctIndex": 1,
+    "explanation": "Calling cancel() in the enhance submit callback stops the request from being sent. Without it, returning a result handler only customises what happens after the action runs.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "What result types can an enhanced form action produce for the result callback?",
+    "options": [
+      "Only success and failure",
+      "success, failure, redirect and error",
+      "Only HTTP 200 and 500",
+      "pending, loading and complete"
+    ],
+    "correctIndex": 1,
+    "explanation": "The result object distinguishes a thrown error() from a returned fail() and from a redirect. Handling only success leaves validation failures and redirects surprising.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "Why must an input have a name attribute for a no-JS form submission to reach a form action?",
+    "options": [
+      "SvelteKit reads values from element ids instead of names",
+      "Enhance inlines unnamed fields before posting",
+      "The action receives all inputs regardless of name",
+      "Unnamed controls are not included in the submitted form data when the browser performs a native POST"
+    ],
+    "correctIndex": 3,
+    "explanation": "Native form submission only sends successful named controls. SvelteKit actions read request.formData(), so name attributes are part of the contract.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "Why does a form posting to an action normally need method='POST' even with use:enhance?",
+    "options": [
+      "Actions only respond to POST; GET submissions are treated as normal page navigation with query params",
+      "Enhance converts GET into POST automatically",
+      "POST is required only for file inputs",
+      "GET actions exist but are deprecated"
+    ],
+    "correctIndex": 0,
+    "explanation": "SvelteKit form actions are POST endpoints. A GET form instead drives a load through url.searchParams, which suits search pages but cannot run actions.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "forms",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "What happens if client-side validation passes but the server action returns fail(400, { error }) for the same field?",
+    "options": [
+      "It is ignored because the client already validated",
+      "It throws and shows the root +error.svelte",
+      "The failure is applied to the page's form prop like any other failure, because server validation is authoritative",
+      "It redirects to the error page with status 400"
+    ],
+    "correctIndex": 2,
+    "explanation": "fail() is for expected validation problems and updates form state without an error boundary. Client checks are UX only; the server must re-validate everything it receives.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling",
+      "forms"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "Why must redirect() in an action or load be thrown rather than returned as a value?",
+    "options": [
+      "Returning it would work but log a warning",
+      "Redirects are HTTP responses the browser follows from JS",
+      "It throws a special Redirect control object that SvelteKit intercepts to change the response/navigation",
+      "Throwing triggers +error.svelte with the redirect URL"
+    ],
+    "correctIndex": 2,
+    "explanation": "SvelteKit uses the thrown Redirect sentinel to short-circuit rendering. Catching it in a broad try/catch without rethrowing breaks redirect handling.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "load-functions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "Which methods can a +server.js endpoint export besides GET and POST?",
+    "options": [
+      "PUT, PATCH, DELETE, OPTIONS and HEAD handlers, each matching its HTTP method",
+      "Only GET and POST; others need a framework rewrite",
+      "Only GET, POST and a generic handler",
+      "Methods are inferred from request.method inside GET"
+    ],
+    "correctIndex": 0,
+    "explanation": "SvelteKit dispatches by exported method name. Exporting only GET means other methods get no handler and return an error response.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "What does the json() helper from @sveltejs/kit do in an endpoint?",
+    "options": [
+      "Parses the request JSON body for you",
+      "Validates the payload against a schema",
+      "Automatically sets CORS headers",
+      "Returns a Response with JSON body and an application/json content type"
+    ],
+    "correctIndex": 3,
+    "explanation": "json(data, init) is a convenience for the common API response. Parsing request.json() and adding CORS headers remain your responsibility.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "Why does SvelteKit not add CORS headers to endpoint responses automatically?",
+    "options": [
+      "Because browsers ignore CORS in SvelteKit apps",
+      "Cross-origin policy is app-specific, so endpoints (or a handle hook) must set Access-Control-Allow-Origin explicitly",
+      "Endpoints always allow every origin by default",
+      "CORS is configured only in adapter settings"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without explicit headers a browser blocks cross-origin reads even if the endpoint exists. Restrictive origins should be allow-listed per endpoint.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "hooks"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "What must an endpoint handler return?",
+    "options": [
+      "Any plain object, which is auto-serialized",
+      "A Response object (directly, or via helpers such as json(), text() or redirect())",
+      "undefined to signal an empty 200",
+      "Only a string, which becomes HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "Handlers must produce a Response; returning plain data is the job of load functions. Returning nothing surfaces as a server error.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "How does resolve(event, { transformPageChunk }) in handle differ from plain resolve(event)?",
+    "options": [
+      "It changes the route before matching",
+      "It fetches external assets early",
+      "It disables SSR for that request",
+      "It lets handle stream-rewrite chunks of the rendered HTML before sending, e.g. injecting a nonce or comment"
+    ],
+    "correctIndex": 3,
+    "explanation": "transformPageChunk processes HTML as it streams out. The chunk boundaries are implementation details, so replacements must tolerate text split across chunks.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "Why is event.locals safe to store the current user in handle?",
+    "options": [
+      "Locals live on the per-request event object, so concurrent users never share them",
+      "Locals are stored in a global shared by all requests",
+      "Locals persist in the database automatically",
+      "Locals are sent to the browser as cookies"
+    ],
+    "correctIndex": 0,
+    "explanation": "Each request gets its own event and locals object. That isolation is exactly why session loading belongs in handle instead of module-level variables.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "What does reroute returning undefined mean when called for a URL?",
+    "options": [
+      "The request is rejected with 404",
+      "The root page is rendered instead",
+      "No rewrite happens and normal route matching continues for that URL",
+      "Matching restarts from the first route only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Returning a string rewrites the pathname for matching; returning nothing leaves it unchanged. This makes conditional rewrites a simple guard clause.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "routing"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "Which hook file exports handleError for errors during hydration and client navigation?",
+    "options": [
+      "src/hooks.server.js",
+      "src/error.client.js",
+      "src/hooks.client.js",
+      "+error.svelte module script"
+    ],
+    "correctIndex": 2,
+    "explanation": "Client errors happen in the browser, so their reporting hook lives client-side. Server handleError covers load and endpoint failures on the server.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "What should handle do with resolve(event) results when adding security headers?",
+    "options": [
+      "Await resolve, set headers on the returned Response, and return that same Response",
+      "Create a brand new Response copying only the body",
+      "Set headers on event.request instead",
+      "Call resolve twice, once per header"
+    ],
+    "correctIndex": 0,
+    "explanation": "Headers must be added to the actual response that will be sent. Rebuilding a Response risks losing status, cookies and streamed body behaviour.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "Why should sequence() hooks call the provided resolve rather than the original handle directly?",
+    "options": [
+      "To run hooks in parallel instead of order",
+      "Because direct calls are ignored after init",
+      "It automatically adds CORS headers",
+      "So later hooks in the chain (and their locals/headers changes) always wrap the eventual response"
+    ],
+    "correctIndex": 3,
+    "explanation": "sequence composes handle functions where each wraps the next. Skipping the passed resolve breaks ordering, locals and header decoration.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "What does kit.prerender.entries configuration affect (for example entries listing a route pattern)?",
+    "options": [
+      "Which files are copied to the client bundle",
+      "Which route patterns the prerenderer visits by crawling links and explicit entries at build time",
+      "Runtime SSR caching of every page",
+      "Which endpoints accept CORS preflight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prerender entries seed the build-time crawl. Dynamic routes still need discoverable links or an entries() export to enumerate their concrete pages.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "ssr-prerendering",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "How does entries() in a dynamic route's +page.server.js differ from crawling links during prerendering?",
+    "options": [
+      "It lists sitemap URLs for search engines only",
+      "It explicitly enumerates the concrete parameter values to prerender, even if no page links to them",
+      "It is called at runtime on each request",
+      "It replaces the need for prerender=true everywhere"
+    ],
+    "correctIndex": 1,
+    "explanation": "entries() is the deterministic way to prerender dynamic routes whose URLs cannot be discovered by crawling. Link crawling and entries() complement each other.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "ssr-prerendering",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "What is the effect of export const prerender = 'auto' on a page that nothing links to during the build crawl?",
+    "options": [
+      "It forces a build failure until linked",
+      "It always prerenders like prerender=true",
+      "It disables SSR for that page",
+      "It may be left un-prerendered and served by the server adapter at runtime instead of failing the build"
+    ],
+    "correctIndex": 3,
+    "explanation": "With 'auto', prerendering is attempted when reachable but failure to reach it is not fatal. Plain true is stricter and makes unreachable dynamic pages a build problem.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "Which page option belongs only in universal load files (+page.js/+layout.js) or +server.js, not in +page.svelte?",
+    "options": [
+      "prerender, ssr and csr (and trailingSlash) must be exported from the route's JS/server files",
+      "handleError settings",
+      "Component props",
+      "Form action results"
+    ],
+    "correctIndex": 0,
+    "explanation": "Page options are read by the router before rendering, so they live in .js files beside the component. Exporting them from +page.svelte has no effect.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "What does adapter-static's strict option control?",
+    "options": [
+      "Whether trailing slashes are enforced",
+      "Compression of static assets",
+      "Whether the build fails when dynamic routes are not prerendered and no fallback is configured",
+      "The port for preview"
+    ],
+    "correctIndex": 2,
+    "explanation": "strict surfaces deployment mistakes early: a dynamic route without prerendering or a fallback would 404 on a static host. Disabling it lets you ship a SPA shell deliberately.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "What files option in kit config changes (kit.files)?",
+    "options": [
+      "Only the files copied into dist",
+      "Test file discovery for Vitest",
+      "The locations SvelteKit scans for routes, lib code, hooks and service worker files",
+      "Package publishing include patterns"
+    ],
+    "correctIndex": 2,
+    "explanation": "kit.files customizes the project structure itself, e.g. moving routes out of src/routes. Defaults follow the standard template layout.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "What does kit.env.publicPrefix (default PUBLIC_) control?",
+    "options": [
+      "Which environment variables are exposed to client code through $env modules",
+      "Which variables Vitest loads",
+      "The prefix for CSS custom properties",
+      "Session cookie names"
+    ],
+    "correctIndex": 0,
+    "explanation": "Changing the prefix changes the client/server split for env vars. Secrets must never match it, whatever its value.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "What is the difference between $env/dynamic/public (object import) and $env/static/public at runtime?",
+    "options": [
+      "Static public values update without rebuilding",
+      "Dynamic public values are client-only and static are server-only",
+      "There is no difference; both are build-time",
+      "Dynamic public values are read from the environment when server code runs, while static public values are inlined at build time"
+    ],
+    "correctIndex": 3,
+    "explanation": "Static imports bake values into the bundle; dynamic imports read process.env at runtime so one build can be promoted across environments. Both expose only public-prefixed names.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "Why can a prerendered page embed a build-time secret even though the secret stays on the server at runtime?",
+    "options": [
+      "Prerendered pages are encrypted with the secret",
+      "Prerendering executes server loads during the build, so anything they return is written into static HTML/JSON",
+      "The build strips secrets from output automatically",
+      "Static hosting hides page source from visitors"
+    ],
+    "correctIndex": 1,
+    "explanation": "Build-time execution means build-time data becomes public output. Treat prerendered content as published content, secrets included.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "What class of status codes does error(status, body) accept in SvelteKit?",
+    "options": [
+      "Any status including 200 for soft errors",
+      "Error statuses from 400 to 599; 2xx/3xx values are rejected",
+      "Only 404 and 500",
+      "Only 5xx server errors"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() models HTTP errors rendered by +error.svelte. Success outcomes belong in normal returns, and redirects in thrown redirect().",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "How should an action handle a thrown Redirect inside a try/catch around a database call?",
+    "options": [
+      "Swallow it and return fail(500)",
+      "Convert it to a JSON response manually",
+      "Let it bubble to +error.svelte as an error page",
+      "Rethrow Redirect objects (or check instanceof) so SvelteKit can perform the redirect"
+    ],
+    "correctIndex": 3,
+    "explanation": "Broad catch blocks are a classic way to break redirects. Re-throwing control-flow objects from @sveltejs/kit keeps navigation working.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "What does SameSite=Lax allow compared with SameSite=Strict for a session cookie?",
+    "options": [
+      "Lax allows the cookie on top-level cross-site GET navigations (such as following a link to your site), Strict never sends it cross-site",
+      "Lax sends it on every cross-site POST too",
+      "Strict is only for localhost development",
+      "SameSite has no effect on cookies"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Lax/Strict choice trades CSRF exposure against login-via-link convenience. Session cookies for form POSTs rely on Lax still sending on same-site requests.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "deployment"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "Why rotate the session id after login or privilege change?",
+    "options": [
+      "Because cookies expire after one read",
+      "To change the cookie's SameSite attribute",
+      "To invalidate any pre-login (possibly fixated) session id and force a fresh authenticated identifier",
+      "So locals.user updates without reload"
+    ],
+    "correctIndex": 2,
+    "explanation": "Session fixation attacks plant a known id before login; rotating on authentication defeats it. Issue a new id and invalidate the old server-side session.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "hooks"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "What does goto() return and why does that matter after login?",
+    "options": [
+      "Immediately with the target URL string",
+      "Nothing; it blocks the thread until load",
+      "A Promise that resolves when navigation completes, so callers can await the new page before continuing",
+      "The HTTP Response of the new page"
+    ],
+    "correctIndex": 2,
+    "explanation": "Awaiting goto lets code sequence UI updates after routing settles. Fire-and-forget goto is fine for clicks but races with programmatic follow-up logic.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "What does data-sveltekit-preload-code='viewport' on a link do differently from the default hover preload of data?",
+    "options": [
+      "It preloads the route's JavaScript code when the link scrolls into view, rather than waiting for hover",
+      "It preloads data for every link on the page",
+      "It disables code splitting for that page",
+      "It fetches the page HTML for crawlers"
+    ],
+    "correctIndex": 0,
+    "explanation": "Code preload warms the chunk cache; data preload additionally runs load functions. Viewport code preload suits nav menus that are visible immediately.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Code: src/routes/docs/<matcher> route is literally src/routes/docs/[page=positive]/+page.svelte with src/params/positive.js exporting match = (p) => /^\\d+$/.test(p). Visiting /docs/abc does what?",
+    "options": [
+      "Matches with params.page='abc' because matchers only affect types",
+      "Matches and throws a validation error",
+      "Redirects to /docs/1",
+      "Does not match that route, so it falls through to other routes or a 404"
+    ],
+    "correctIndex": 3,
+    "explanation": "The matcher gates matching at runtime. Non-numeric segments are simply not this route, which is how the same shape can dispatch to different pages.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Files: src/routes/(shop)/cart/+page.svelte and src/routes/(shop)/+layout.svelte, plus root +layout.svelte. Visiting /cart renders the shop layout inside the root layout, with URL...",
+    "options": [
+      "'/ (shop)/cart'",
+      "pathname '/cart' (the group name never appears)",
+      "'/shop/cart'",
+      "'/cart' only after a redirect"
+    ],
+    "correctIndex": 1,
+    "explanation": "Groups organize files without entering the URL. Nested layouts still apply by directory ancestry, group folder included.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Snippet in +page.svelte (Svelte 5): let { data } = $props(); using data.user.name but +page.server.js returns { user: null } for anonymous visitors. Rendering anonymous page...",
+    "options": [
+      "Data prop is undefined so the component never renders",
+      "Throws at runtime reading name of null unless guarded",
+      "SvelteKit substitutes an empty user object",
+      "TypeScript removes the access at build"
+    ],
+    "correctIndex": 1,
+    "explanation": "Load data is serialized exactly as returned; null stays null. Guard nullable fields in markup or normalize them in load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "Code: export async function load({ parent, fetch }) { const { token } = await parent(); return fetch('/api/me', { headers: { authorization: token } }).then(r => r.json()); } where layout load returns { token }. Page load receives token because...",
+    "options": [
+      "fetch automatically injects parent data",
+      "locals are merged into parent()",
+      "The page load imports the layout load file",
+      "parent() merges layout loads above the page"
+    ],
+    "correctIndex": 3,
+    "explanation": "parent() is the explicit channel for layout data into page loads. Authorization forwarding stays server-side here because this load is a server load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Code: <a href='/reports' data-sveltekit-preload-data='tap'>. When does reports data preloading start?",
+    "options": [
+      "On tap/click of the link, before navigation completes",
+      "On page load for every such link",
+      "When the link enters the viewport",
+      "Never; tap disables preloading"
+    ],
+    "correctIndex": 0,
+    "explanation": "preload-data='tap' is for touch-first flows where hover does not exist. Default hover preload would never fire on such devices.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "Code: let { data } = $props(); in +layout.svelte, and the sibling +layout.server.js returns { title: 'Admin' }. The layout header using data.title renders...",
+    "options": [
+      "'undefined' because data only flows to pages",
+      "The page's title instead",
+      "'Admin', from the layout load merged into the layout's data prop",
+      "Only after client-side navigation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Layout loads feed their own layout component directly. Child pages also inherit the same values through the merged data chain.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "Snippet: export const actions = { delete: async ({ request, cookies }) => { const d = await request.formData(); const id = d.get('id'); /* ... */ } } and form posts to ?/delete with hidden input name='id' value='7'. The action sees id as...",
+    "options": [
+      "7 (number) automatically parsed",
+      "undefined because hidden inputs are not submitted",
+      "'7' (a string from FormData)",
+      "A File object"
+    ],
+    "correctIndex": 2,
+    "explanation": "FormData values are strings or Files; parsing numbers is your job. Hidden named inputs are submitted like any other successful control.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Code: use:enhance={({ cancel, formData }) => { if (!confirm('Delete?')) { cancel(); return; } }} on a delete form. User clicks Cancel in confirm; the action...",
+    "options": [
+      "Never runs; no request is sent",
+      "Runs but its result is discarded",
+      "Runs with empty formData",
+      "Runs and redirects to the same page"
+    ],
+    "correctIndex": 0,
+    "explanation": "cancel() aborts submission before any fetch or navigation. This is the supported place for confirmation dialogs in enhanced forms.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Snippet: <form method='POST' action='?/save' use:enhance> where save returns { saved: true } and page reads form?.saved. Without JavaScript, submitting shows saved because...",
+    "options": [
+      "Enhance is polyfilled by the browser",
+      "The action runs twice, once per mode",
+      "SvelteKit serves a cached success page",
+      "The browser performs a normal POST and receives the re-rendered page with form data"
+    ],
+    "correctIndex": 3,
+    "explanation": "Progressive enhancement means the plain POST path must work alone. Enhance only intercepts the same submission to avoid a full reload.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Code in +server.js: export async function DELETE({ params }) { return new Response(null, { status: 204 }); } at /api/items/[id]. A client DELETE request receives...",
+    "options": [
+      "200 with JSON { deleted: true }",
+      "204 No Content with an empty body",
+      "405 because DELETE needs a form action",
+      "A redirect to the items page"
+    ],
+    "correctIndex": 1,
+    "explanation": "Endpoints can return any Response, including an empty 204. Status and body are entirely the handler's choice.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Code: export function GET() { return json({ ok: true }, { headers: { 'x-app': 'v1' } }); } in +server.js. Every GET response carries...",
+    "options": [
+      "the header only on the server render",
+      "the JSON body plus the x-app: v1 header",
+      "CORS headers in addition automatically",
+      "Set-Cookie for x-app"
+    ],
+    "correctIndex": 1,
+    "explanation": "The init argument of json() is passed to the Response constructor. CORS is not added unless you set those headers yourself.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Snippet in hooks.server.js: export async function handle({ event, resolve }) { const res = await resolve(event); res.headers.append('set-cookie', 'seen=1; Path=/'); return res; } Effect on responses...",
+    "options": [
+      "Fails because endpoints cannot set cookies in handle",
+      "Sets the cookie only on redirects",
+      "Replaces any Set-Cookie from cookies.set",
+      "Adds a seen=1 cookie header to page responses (manual, bypassing cookies API)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Appending raw Set-Cookie headers works but bypasses SvelteKit's cookie serialization. Prefer event.cookies.set in loads/actions/endpoints for correct attributes.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Code: export function reroute({ url }) { if (url.pathname.startsWith('/legacy/')) return '/modern' + url.pathname.slice(8); } Visiting /legacy/blog/hello matches route...",
+    "options": [
+      "/modern/blog/hello",
+      "/legacy/blog/hello (unchanged)",
+      "/modern (query-style root rewrite)",
+      "404 because reroute cannot preserve suffixes"
+    ],
+    "correctIndex": 0,
+    "explanation": "reroute returns the pathname used for matching, suffix included. The visible URL in the address bar stays /legacy/blog/hello unless navigation changes it.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "routing"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Snippet: const res = await resolve(event, { transformPageChunk: ({ html }) => html.replace('<!--app-->', '<!--app v2-->') }); in handle. Visitors receive...",
+    "options": [
+      "A build error because chunks are sealed",
+      "The replacement only in view-source after hydration",
+      "HTML with the placeholder replaced, applied per streamed chunk",
+      "Double replacement for every chunk"
+    ],
+    "correctIndex": 2,
+    "explanation": "transformPageChunk rewrites rendered HTML chunks; a placeholder present in one chunk is replaced once. Split-prone patterns need care.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Code: export const prerender = true; in src/routes/api/feed/+server.js GET handler returning fetch('https://news.example/rss').text(). At build time the endpoint...",
+    "options": [
+      "Runs on every request like normal SSR",
+      "Fails because endpoints cannot prerender",
+      "Is fetched once and written as a static file; runtime requests serve that snapshot",
+      "Is called by crawlers during the crawl"
+    ],
+    "correctIndex": 2,
+    "explanation": "Prerenderable GET endpoints become static responses. Feed freshness then depends on rebuild frequency, not request time.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "api-endpoints",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Config: kit: { prerender: { entries: ['/about', '/blog/[slug]'] } } with a [slug] page whose entries() export is missing. Dynamic slug pages...",
+    "options": [
+      "Cannot be discovered for those slugs unless linked during crawl, so prerenderer may warn/fail for them",
+      "Are generated for slugs 1..100 automatically",
+      "Copy the /about entry per slug",
+      "Fall back to CSR at runtime on static hosting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Explicit entries and entries() exports are how concrete dynamic URLs are enumerated. Bracket patterns alone do not invent parameter values.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Code: import { PUBLIC_API_URL } from '$env/static/public'; with PUBLIC_API_URL unset in production build. The import value is...",
+    "options": [
+      "Runtime process.env lookup on each request",
+      "A build error in all configurations",
+      "The string 'PUBLIC_API_URL'",
+      "undefined at build time (and the page must handle it)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Static public values are inlined from build environment; missing ones are undefined, not re-read later. Validate required env early or use dynamic modules for runtime values.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Snippet: export const ssr = false; export const prerender = 'auto'; on a page linked from home. During build the prerenderer...",
+    "options": [
+      "Fails the build because ssr=false forbids prerender",
+      "May prerender an empty SPA shell for it that hydrates on the client",
+      "Crawls and renders full HTML without JS",
+      "Serves it only via the Node adapter"
+    ],
+    "correctIndex": 1,
+    "explanation": "ssr=false plus prerendering yields a static shell; content renders after JS loads. That is the classic SPA setup, with its SEO trade-off.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering",
+      "adapters"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Code: try { await db.save(x); } catch (e) { throw error(502, 'Save failed'); } in an action, then the page catches via +error.svelte. The action result seen by use:enhance is...",
+    "options": [
+      "result.type === 'failure' like fail()",
+      "result.type === 'error' with status 502",
+      "A success result with null data",
+      "A client-side exception"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() produces an error result (and an error page without enhance), distinct from fail()'s expected-validation failure result. Message visibility follows the normal error rules.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Snippet: export async function load({ cookies }) { const id = cookies.get('prefs'); return { prefs: id ? JSON.parse(id) : {} }; } cookies.get returns...",
+    "options": [
+      "A parsed object automatically",
+      "All cookies as an array",
+      "The raw Set-Cookie header",
+      "The decoded cookie value string, or undefined if absent"
+    ],
+    "correctIndex": 3,
+    "explanation": "cookies.get returns a single decoded string. Parsing and validation of its contents are the application's responsibility.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Config: adapter-static with fallback 'index.html' and strict false; user deep-links to /users/42 where users/[id] is dynamic SSR. On the static host the request...",
+    "options": [
+      "Serves the fallback shell, then client routing takes over",
+      "Returns a hard 404 from the host",
+      "Runs the server load on the edge automatically",
+      "Redirects to /users"
+    ],
+    "correctIndex": 0,
+    "explanation": "A fallback turns unknown paths into the SPA shell. Data loads after hydration must therefore work client-side or against an external API.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "Vitest snippet: import { load } from './+page.server.js'; vi.mock('$env/dynamic/private', () => ({ env: { KEY: 'test' } })); What is being stubbed and why?",
+    "options": [
+      "The database driver to avoid network in CI",
+      "Playwright's browser",
+      "The SvelteKit env module, because unit tests do not run inside a SvelteKit server context",
+      "The fetch used by the browser only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Env modules are resolved by SvelteKit/Vite plugins. Mocking them isolates pure load logic from deployment configuration.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "Playwright config snippet: use: { baseURL: 'http://localhost:4173' } with webServer command 'npm run build && npm run preview'. Tests calling page.goto('/login') hit...",
+    "options": [
+      "The Vite dev server on 5173",
+      "A deployed staging URL",
+      "The production preview server on port 4173",
+      "The adapter-node build output server"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preview serves the built app, closer to production than dev. baseURL makes route-relative goto calls work against it.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "deployment"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Code: type Params = import('./$types').RouteParams; in src/routes/blog/[slug]/+page.server.js used for load({ params }: { params: Params }). params.slug is typed as...",
+    "options": [
+      "string, derived from the [slug] segment name",
+      "number because slugs look numeric",
+      "{ slug: string } nested object",
+      "unknown requiring a cast"
+    ],
+    "correctIndex": 0,
+    "explanation": "Generated RouteParams reflects the route's segment names. It does not narrow values beyond string (matchers do not change the TS type).",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "routing"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "app.d.ts: interface Error { message: string; code: string } inside declare namespace App. Where does this type surface?",
+    "options": [
+      "Only in handleError return type docs",
+      "In cookies.get return type",
+      "Nowhere; App.Error is ignored",
+      "In $page.error and +error.svelte props, so error.code is typed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Customizing App.Error shapes the error body contract across loads, endpoints and error pages. Keep it in sync with what handleError returns.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Code: await goto('/dashboard', { replaceState: true }) after login submit. The login URL in history is...",
+    "options": [
+      "Kept below dashboard in history",
+      "Replaced by /dashboard, so Back does not return to the login form",
+      "Removed from the server session",
+      "Used as the redirect target for refresh"
+    ],
+    "correctIndex": 1,
+    "explanation": "replaceState swaps the current history entry instead of pushing. It is the standard post-login/post-submit navigation choice.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Snippet: <a href='/slow' data-sveltekit-preload-code='off'> link is hovered on desktop. SvelteKit will still...",
+    "options": [
+      "Never load the route's JS chunk",
+      "Run the slow route's load on click navigation, just without hover code preload",
+      "Fetch the page HTML with a full reload",
+      "Skip its load functions entirely"
+    ],
+    "correctIndex": 1,
+    "explanation": "preload-code='off' only disables preloading the JS chunk. Clicking still performs normal client navigation and data loading.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Code: export async function load({ fetch, signal }) { const r = await fetch('/api/x', { signal }); return { x: await r.json() }; } User navigates away mid-fetch. r.json() outcome...",
+    "options": [
+      "Returns partial JSON for the old page",
+      "Retries automatically on the new page",
+      "Throws error(404) in +error.svelte",
+      "The fetch rejects with an AbortError that SvelteKit handles as a cancelled navigation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Passing the load signal through lets cancellation propagate. SvelteKit treats aborted loads from superseded navigations quietly.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "navigation"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Code: depends('app:theme'); export const load = () => ({ theme: 'dark' }); in root +layout.js, and a component calls invalidate('app:theme'). Effect...",
+    "options": [
+      "The root layout load reruns and theme updates propagate to pages",
+      "Only page loads rerun",
+      "The whole document reloads",
+      "Nothing, depends only works in page loads"
+    ],
+    "correctIndex": 0,
+    "explanation": "depends() works in layout loads too. Targeted invalidation reruns exactly the loads that declared that key.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Snippet: const { data } = await parent(); in +layout.server.js at the root route. parent() resolves to...",
+    "options": [
+      "The page load's data (child above parent)",
+      "locals merged with cookies",
+      "An empty object, since the root layout has no layout above it",
+      "A thrown error requiring try/catch"
+    ],
+    "correctIndex": 2,
+    "explanation": "The root has no ancestors, so parent data is empty. Calling parent() there is harmless but pointless.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Code: <form method='GET' action='/search'><input name='q'></form> submitted with q=hats in a no-JS browser. The search page load sees...",
+    "options": [
+      "request.formData().get('q')",
+      "No q, because GET forms need enhance",
+      "url.searchParams.get('q') === 'hats'",
+      "form prop from an action"
+    ],
+    "correctIndex": 2,
+    "explanation": "GET forms navigate with query strings; loads read them from url. Actions are POST-only, so GET search belongs in load, not actions.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "forms",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Code: const tags = data.getAll('tag'); data is FormData from checkboxes named 'tag', none checked. tags is...",
+    "options": [
+      "An empty array",
+      "[null]",
+      "undefined",
+      "[''] with one empty string"
+    ],
+    "correctIndex": 0,
+    "explanation": "getAll returns [] when nothing matches. Guard with length checks instead of truthiness assumptions.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "Snippet: if (result.type === 'redirect') await goto(result.location); inside a custom enhance result handler that also calls update(). Best practice...",
+    "options": [
+      "Always call update() before goto",
+      "Convert the redirect into a failure result",
+      "Call applyAction twice to be safe",
+      "Let the default handling perform the redirect; only call update() for success/failure results you handle"
+    ],
+    "correctIndex": 3,
+    "explanation": "applyAction already implements redirect navigation. Custom handlers should not fight it with manual goto after update().",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "Code: export const actions = { default: async () => { redirect(303, '/done'); } } but the throwing line is inside try { ... } catch { return fail(400, { error: 'x' }); }. User submits valid data...",
+    "options": [
+      "Redirect wins because it is thrown first",
+      "The redirect also lands in catch and becomes a failure unless Redirect is rethrown",
+      "SvelteKit unwraps it before catch runs",
+      "The try block is skipped for redirects"
+    ],
+    "correctIndex": 1,
+    "explanation": "Redirect is a thrown control object; careless catches swallow it. Rethrow instanceof Redirect (or let kit helpers pass through).",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Endpoint snippet: export function GET({ request }) { return text(request.headers.get('accept-language') ?? 'en'); } importing text from '@sveltejs/kit'. Response content type...",
+    "options": [
+      "application/json automatically",
+      "text/plain (unless you override headers)",
+      "text/html like a page",
+      "Based on the Accept header"
+    ],
+    "correctIndex": 1,
+    "explanation": "text() sets a plain-text content type. Choosing HTML or JSON responses is explicit via helpers or manual headers.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Code: export async function PUT({ request }) { const b = await request.json(); ... } Client sends PUT to a route exporting only GET and POST. SvelteKit responds...",
+    "options": [
+      "404 because the route does not exist",
+      "Runs POST as a fallback",
+      "501 Not Implemented",
+      "405 Method Not Allowed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Missing method handlers produce 405 for known routes. 404 is reserved for unmatched paths.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Snippet in +page.server.js load: setHeaders({ 'cache-control': 'public, max-age=60' }). This sets headers on...",
+    "options": [
+      "The document response for this page render",
+      "Every static asset forever",
+      "Only fetch() sub-requests",
+      "The client router cache"
+    ],
+    "correctIndex": 0,
+    "explanation": "setHeaders marks the current response. CDN caching then applies to that response subject to adapter/host rules.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Code: cookies.set('theme', 'dark', { path: '/', maxAge: 60 * 60 * 24, sameSite: 'lax' }); in a server load. Browser stores theme for...",
+    "options": [
+      "Until the browser closes (session cookie)",
+      "Forever unless deleted",
+      "One day, for paths under /, sent on top-level cross-site GETs",
+      "Only on https pages because secure defaults on"
+    ],
+    "correctIndex": 2,
+    "explanation": "maxAge (seconds) makes it persistent; without secure it can travel over http too. Path and SameSite scope where it is sent.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Code: const session = cookies.get('session'); const user = session ? await db.userBySession(session) : null; event.locals.user = user; in handle, then a load reads locals.user. For anonymous visitors locals.user is...",
+    "options": [
+      "undefined because handle returns early",
+      "Thrown error from db lookup",
+      "null, set explicitly for every request",
+      "Previous visitor's cached user"
+    ],
+    "correctIndex": 2,
+    "explanation": "Setting locals on every code path avoids leaking stale identity. Module-level caches keyed by nothing are a cross-user leak hazard.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Config: kit: { csrf: { checkOrigin: true } } and a cross-site POST form to an action. SvelteKit responds...",
+    "options": [
+      "403 Forbidden because Origin does not match Host",
+      "Runs the action with a warning",
+      "Redirects to /403",
+      "Requires only a Referer header"
+    ],
+    "correctIndex": 0,
+    "explanation": "Origin checking blocks classic CSRF form posts by default. Legitimate cross-origin form posts need explicit origin/trusted-proxy configuration.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Snippet: kit: { files: { hooks: { server: 'src/server/hooks.server.js' } } } Effect...",
+    "options": [
+      "Moves all routes under src/server",
+      "Disables hooks by default",
+      "Changes test discovery",
+      "Hooks are loaded from the custom path instead of src/hooks.server.js"
+    ],
+    "correctIndex": 3,
+    "explanation": "kit.files re-points framework entry files. Anything importing hooks relatively must use the new location consistently.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "hooks"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Code: import { env } from '$env/dynamic/public'; console.log(Object.keys(env)) in a server load with PUBLIC_X=1 and SECRET=2 set. Logged keys include...",
+    "options": [
+      "Both PUBLIC_X and SECRET",
+      "PUBLIC_X only (plus any other PUBLIC_ vars)",
+      "All process.env keys",
+      "None; dynamic public is client-only"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dynamic public exposes only public-prefixed variables at runtime, even to server code. Private values belong to $env/dynamic/private.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Build snippet: export const prerender = true; in +layout.js at root, and a child +page.server.js load returns { secret: process.env.TOKEN } used only to call an internal API. The prerendered files contain...",
+    "options": [
+      "No secret, because prerender strips server returns",
+      "Whatever the load returns, because prerender output is published static content",
+      "Only the TOKEN hash",
+      "The secret only inside __data.json, never HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prerendered data requests are static files like any page asset. Return only public-safe data from prerendered loads.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Code: throw error(418, { message: 'Teapot', hint: 'try coffee' }) in a load, with +error.svelte doing let { status, error } = $props(). error.hint is...",
+    "options": [
+      "Stripped; only message survives",
+      "A separate prop named hint",
+      "Only visible in development",
+      "Available (the custom body is passed through), typed according to App.Error if customized"
+    ],
+    "correctIndex": 3,
+    "explanation": "error() bodies pass custom fields to the error component. Production sanitizes unexpected exception messages, not intentional error() bodies.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "typescript"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "Snippet: <input id='email' type='email' required bind:value={email}> without a surrounding label in a form. Accessibility issue...",
+    "options": [
+      "The control has no accessible name from a label, so assistive tech announces it poorly",
+      "Bind:value fails without a label",
+      "The form cannot submit in SvelteKit",
+      "type=email is invalid without onMount"
+    ],
+    "correctIndex": 0,
+    "explanation": "Labels (with for/id or wrapping) provide the accessible name. This is also what Playwright getByLabel relies on.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "testing"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Code: adapter: adapter({ fallback: '200.html', strict: false }) from adapter-static, app uses an [id] page relying on a server load DB query. Deep-linking /items/9 on the static host...",
+    "options": [
+      "Runs the server load in a mini Node runtime",
+      "Returns 500 from the static host",
+      "Serves the shell; the DB-backed server load cannot run, so data must come after hydration or an external API",
+      "Prerenders id 9 at build automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Static hosting has no server runtime. Web-worker/edge adapters are separate choices with their own API limits.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "CI snippet: npm run check && npx vitest run && npm run build && npx playwright test. A failure in svelte-check blocks...",
+    "options": [
+      "Only the Playwright step",
+      "Nothing; check is advisory in CI",
+      "The pipeline before tests/deploy steps run",
+      "Deployment but not tests"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chained commands short-circuit on failure. Type errors are treated as build gate failures by placement in the chain.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "Code: const data = await load({ params, fetch: fetched, url, parent: async () => ({}) } satisfies PageServerLoad event shape...) with a vi.fn fetch resolving { ok: false, status: 500, json: async () => ({}) }. A load calling error(502) on !ok...",
+    "options": [
+      "Throws a 502 HttpError the test can assert with rejects.toThrow / status check",
+      "Returns the JSON body as data",
+      "Is swallowed by the mock",
+      "Becomes fail(502) form state"
+    ],
+    "correctIndex": 0,
+    "explanation": "error() throws; unit tests assert the throw. fail() only exists in actions and returns form state instead.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "testing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Snippet: import type { Actions } from './$types'; const actions = { default: async () => fail(400, { e: 1 }) } satisfies Actions; Page component form prop type includes...",
+    "options": [
+      "Only the default action's success type",
+      "PageData plus locals",
+      "string because fail payloads are untyped",
+      "The union of success returns and fail() payloads from all actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "ActionData inference unions action return shapes, making form?.error typed. satisfies Actions checks the shape without widening it.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Code: const { page } = await import('$app/state'); $effect(() => { document.title = page.url.pathname; }); in Svelte 5. On navigation the title effect...",
+    "options": [
+      "Runs once only, like onMount",
+      "Reruns because page.url is reactive state from $app/state",
+      "Reruns only on full reload",
+      "Throws because $app/state needs Svelte 4 stores"
+    ],
+    "correctIndex": 1,
+    "explanation": "Svelte 5 apps can read reactive $app/state page object. Effects tracking pathname rerun on route changes.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "typescript"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "What is a SvelteKit service worker's registration controlled by in config?",
+    "options": [
+      "A <link rel='serviceworker'> tag",
+      "Only the PWA plugin",
+      "kit.serviceWorker.register (true by default), with the worker at src/service-worker.js",
+      "Deployment headers alone"
+    ],
+    "correctIndex": 2,
+    "explanation": "SvelteKit builds and registers src/service-worker.js when present. Its lifecycle (install/activate/fetch) is standard web platform behaviour.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "What do kit.version.name and kit.version.pollInterval configure?",
+    "options": [
+      "A version marker embedded in build output and how often the client polls for a newer deployment",
+      "The Node engine version range",
+      "Session cookie versioning",
+      "Cache-Control for static assets"
+    ],
+    "correctIndex": 0,
+    "explanation": "Version polling lets long-lived tabs detect new deploys and reload chunks safely. Poll interval trades freshness against request volume.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "What does kit.csp configure?",
+    "options": [
+      "Cookie SameSite defaults",
+      "Cors allowed origins",
+      "TypeScript strictness flags",
+      "Content-Security-Policy directives (and report-only mode) injected into responses"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSP is emitted per response unless configured otherwise, with nonces available for inline scripts. Restrictive policies must whitelist your scripts and styles.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "Which config sets the externally visible origin adapter-node trusts for form origin checks behind a proxy?",
+    "options": [
+      "kit.csrf.checkOrigin = false only",
+      "The ORIGIN environment variable (and forwarded headers handling) matching the public URL",
+      "The Host header alone is sufficient",
+      "PUBLIC_ORIGIN env prefix"
+    ],
+    "correctIndex": 1,
+    "explanation": "adapter-node reconstructs the request origin; ORIGIN pins it so checkOrigin comparisons pass behind TLS-terminating proxies.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "sveltekit-config",
+      "form-actions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "What does paths.assets configure that paths.base does not?",
+    "options": [
+      "The router base path",
+      "A CDN/base URL prefix for immutable static assets, separate from the app's URL path",
+      "The API endpoint prefix",
+      "Build output directory"
+    ],
+    "correctIndex": 1,
+    "explanation": "assets splits static delivery from page routing, useful with CDNs. base still controls where the app itself is served.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "What is the purpose of src/app.html's %sveltekit.head% and %sveltekit.body% placeholders?",
+    "options": [
+      "Placeholders replaced only in production builds",
+      "Slots for service worker registration",
+      "Directives for prerender crawling",
+      "Injection points where SvelteKit places rendered head content and the app body markup"
+    ],
+    "correctIndex": 3,
+    "explanation": "Every SvelteKit app shares this HTML shell. Theme-init scripts and fonts typically go in its head.",
+    "docUrl": "https://svelte.dev/docs/kit/project-structure",
+    "topics": [
+      "sveltekit-config",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "Which files does `svelte-kit sync` regenerate?",
+    "options": [
+      "Generated route types ($types) and ambient declarations under .svelte-kit",
+      "node_modules licenses",
+      "The production build folder",
+      "package-lock.json"
+    ],
+    "correctIndex": 0,
+    "explanation": "sync runs on prepare/dev/build and after route changes. Stale $types are the usual cause of phantom PageData property errors.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "testing"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "What does the generated LayoutData type merge from a route's layout chain?",
+    "options": [
+      "Only the nearest layout's return",
+      "Page load returns too",
+      "Sequential layout load returns from root layout down to the current layout",
+      "Locals fields automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "LayoutData accumulates ancestor loads exactly like runtime data merging. PageData additionally merges the page load on top.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "Why does annotating load with PageServerLoad alone lose return-type inference for PageData?",
+    "options": [
+      "PageServerLoad forbids object returns",
+      "Inference only works in .svelte files",
+      "An annotation widens the function type; satisfies checks the shape while preserving the inferred literal return",
+      "Types are generated per variable not per function"
+    ],
+    "correctIndex": 2,
+    "explanation": "satisfies PageServerLoad gives checking plus inference. Plain annotation is the classic reason a new load field 'does not exist' in the page.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "What does a route matcher receive as its argument in match(param)?",
+    "options": [
+      "The raw string segment value for that parameter",
+      "All params as an object",
+      "The full URL object",
+      "Boolean-coerced values"
+    ],
+    "correctIndex": 0,
+    "explanation": "Matchers decide purely on the segment string. They are the runtime companion to the same-named route segment syntax.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "Can an optional parameter [[lang]] appear between required segments, e.g. [[lang]]/about/[id]?",
+    "options": [
+      "Optional params are only legal as the final segment",
+      "Only one optional param per route, at the end",
+      "It makes [id] optional too",
+      "Yes; optional segments may sit anywhere, and missing ones leave params.lang undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "Optional segments anywhere are supported; absence yields undefined params. Nested optionals are how localized prefixes are modelled.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "What happens when an otherwise valid URL matches no route at all?",
+    "options": [
+      "The browser's built-in 404 always shows",
+      "SvelteKit renders the nearest +error.svelte with a 404 status (root fallback if none closer)",
+      "A blank page with status 200",
+      "It redirects to home automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unmatched paths are errors handled by the closest boundary. A root +error.svelte is the catch-all of last resort.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "routing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "How do layout resets with @ interact with error boundaries?",
+    "options": [
+      "@ resets only CSS, not error rendering",
+      "Resetting layouts (+layout@root.svelte or +page@segment.svelte) also changes which layouts wrap errors for that branch",
+      "Error pages always use the root layout regardless",
+      "@ disables +error.svelte inheritance"
+    ],
+    "correctIndex": 1,
+    "explanation": "The @ reset picks a new layout ancestor, and error rendering follows the resulting tree. It is a structural choice, not a styling one.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "What does a +page.svelte inside a folder with only +layout.svelte (no +page.js) receive as data?",
+    "options": [
+      "Undefined, causing a runtime error",
+      "An error-prop instead",
+      "The layout's children snippet as data",
+      "Just the merged layout load data (empty object if layouts return nothing)"
+    ],
+    "correctIndex": 3,
+    "explanation": "A page without its own load still receives inherited layout data. Child routes render inside layout children as usual.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "Which load file pair guarantees data is fetched on the server for the initial render and after client-side mutations via invalidation?",
+    "options": [
+      "A +page.server.js load returning the data, refreshed by invalidate()/invalidateAll() after mutations",
+      "A universal load fetching a private DB directly",
+      "onMount fetching with global fetch",
+      "A layout +layout.js returning secrets"
+    ],
+    "correctIndex": 0,
+    "explanation": "Server loads rerun on the server for client navigations too (via data requests). Private DB access stays server-only by construction.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "What is returned to the browser for a server load during client-side navigation?",
+    "options": [
+      "The full rendered HTML document",
+      "Only the page's JS chunk",
+      "A serialized data response (__data.json style) consumed by the router, not full HTML",
+      "A redirect to force SSR"
+    ],
+    "correctIndex": 2,
+    "explanation": "Client routing fetches data payloads for server loads. That is why server secrets/functions never reach the browser even though data does.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "When should depends() be preferred over depending on a fetched URL implicitly?",
+    "options": [
+      "depends replaces fetch URL tracking",
+      "Only in endpoints",
+      "When a load's freshness is tied to a logical event (e.g. 'cart') rather than one URL, or when several URLs share a trigger",
+      "When you want to disable invalidation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Named dependencies decouple refresh triggers from individual request URLs. Fetched URLs remain tracked regardless.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "What does form prop contain immediately after a successful default action that returns { ok: true } without redirect?",
+    "options": [
+      "{ ok: true } from the action return, applied to the page via applyAction",
+      "null; only failures set form",
+      "The submitted FormData",
+      "A redirect location string"
+    ],
+    "correctIndex": 0,
+    "explanation": "Successful returns also populate form. Redirecting after POST remains the better pattern for mutations (PRG), but return values are legitimate state.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "Why is validating only in the browser insufficient for a form action?",
+    "options": [
+      "Browsers disable validation on POST",
+      "SvelteKit strips client-validated fields",
+      "Validation state does not serialize",
+      "Anyone can POST directly to the action URL, bypassing client code entirely"
+    ],
+    "correctIndex": 3,
+    "explanation": "Server actions are public HTTP endpoints. Treat FormData as untrusted input and validate again server-side.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "What does request.formData() return in an action when the client sends no multipart fields?",
+    "options": [
+      "null, requiring a null check before get",
+      "An empty FormData (fields absent), unless content type is not form data at all",
+      "Throws TypeError always",
+      "Only named action keys"
+    ],
+    "correctIndex": 1,
+    "explanation": "FormData.get on missing keys yields null; getAll yields []. Content-type mismatches are the cases that throw.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "How does an endpoint signal 'resource created' idiomatically?",
+    "options": [
+      "Always 200 with { created: true }",
+      "Return a Response with status 201 and the created resource (e.g. json(data, { status: 201 }))",
+      "302 redirect to the list page",
+      "Throw error(201) because error() accepts any code"
+    ],
+    "correctIndex": 1,
+    "explanation": "REST semantics are yours to implement in handlers. error() is only for real HTTP errors (4xx/5xx).",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "What does returning redirect() from an endpoint handler do?",
+    "options": [
+      "Throws a Redirect like in loads",
+      "Renders an error page",
+      "Is invalid; endpoints cannot redirect",
+      "Produces a redirect Response the client follows, useful after POST endpoints"
+    ],
+    "correctIndex": 3,
+    "explanation": "Endpoint redirect() is a Response helper, distinct from throwing in loads/actions. Both end up as HTTP redirects.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "navigation"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "Why might an endpoint need explicit cache headers for a public GET resource?",
+    "options": [
+      "SvelteKit does not add caching semantics; without headers intermediaries/browsers apply heuristics or none",
+      "Endpoints are cached forever by default",
+      "Adapters always set CDN caching",
+      "json() adds max-age automatically"
+    ],
+    "correctIndex": 0,
+    "explanation": "Public GET endpoints behind a CDN need deliberate Cache-Control. Authenticated responses should typically be private/no-store.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "What does handleFetch receive that lets it distinguish internal SSR calls from external ones?",
+    "options": [
+      "Only the response",
+      "The event.locals object",
+      "The request being made (with its URL and headers) plus the fetch to delegate to",
+      "The route id of the caller"
+    ],
+    "correctIndex": 2,
+    "explanation": "handleFetch inspects/rewrites outgoing load fetches. It is the server-side interception point for outbound requests.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "What is the narrow job of src/hooks.client.js handleError versus server handleError?",
+    "options": [
+      "Render the +error.svelte component",
+      "Set cookies after client errors",
+      "Report/log errors that occur in the browser (hydration, client navigation) to your error tracker",
+      "Replace server-side logging"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both hooks report; neither renders. Rendering is +error.svelte's job, reporting is the hooks'.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "What happens to SSR output when a page sets csr=false but keeps ssr=true?",
+    "options": [
+      "The server-rendered HTML is sent with no client JavaScript hydration for that page",
+      "Hydration still runs, just slower",
+      "The page becomes a static file automatically",
+      "All links become full reloads site-wide"
+    ],
+    "correctIndex": 0,
+    "explanation": "csr=false ships finished HTML with zero JS cost for that route. Interactivity must then come from native HTML/forms or a nested csr-enabled route.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Which combination yields a prerendered SPA shell served by adapter-static fallback?",
+    "options": [
+      "prerender=true alone with adapter-node",
+      "csr=false on every page",
+      "trailingSlash='always' with strict true",
+      "Root ssr=false with prerender=true (or 'auto' crawled) plus adapter-static fallback configured"
+    ],
+    "correctIndex": 3,
+    "explanation": "The shell is prerendered once; the router boots client-side for deep links via fallback. Content data then loads in the browser or from an API.",
+    "docUrl": "https://svelte.dev/docs/kit/single-page-apps",
+    "topics": [
+      "ssr-prerendering",
+      "adapters"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "What does kit.prerender.crawl=false do?",
+    "options": [
+      "Disables prerendering entirely",
+      "Stops discovering pages by following links; only explicit entries are prerendered",
+      "Prevents search engines from crawling",
+      "Makes dynamic routes fail silently"
+    ],
+    "correctIndex": 1,
+    "explanation": "Crawl off suits apps that enumerate pages via entries(). Link discovery is otherwise the default source of prerender targets.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "What does kit.prerender.handleHttpError='warn' change during build?",
+    "options": [
+      "Ignores all HTTP errors including 500s in loads",
+      "Crawled/prerendered 4xx-5xx responses log warnings instead of failing the build",
+      "Converts errors to redirects",
+      "Suppresses runtime errors in production"
+    ],
+    "correctIndex": 1,
+    "explanation": "It is a build-time strictness dial. Keeping 'fail' catches broken links and error-throwing prerenders before deploy.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "Why must dynamic public env snowball carefully with static hosting?",
+    "options": [
+      "Static hosts inject env at runtime automatically",
+      "PUBLIC_ vars are read by the host per request",
+      "The adapter rewrites bundles per environment",
+      "Static public values are baked at build; changing them requires a rebuild and redeploy of the site"
+    ],
+    "correctIndex": 3,
+    "explanation": "One build = one set of static public values. Runtime-varying public config needs dynamic modules or a config endpoint.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "What distinguishes $env/dynamic/private from process.env inside SvelteKit server code?",
+    "options": [
+      "It exposes the same runtime environment through a typed module without bundling secrets into client code",
+      "process.env includes values in the client bundle",
+      "Dynamic private is build-time only",
+      "process.env is unavailable in SvelteKit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both read at runtime on the server; the module form is the documented, lint-friendly access path. Neither is ever shipped to the browser.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "Which App interface shapes $page.error in a component?",
+    "options": [
+      "kit.csp directives",
+      "PageData generated types",
+      "App.Error declared in src/app.d.ts (message plus your custom fields)",
+      "locals typing in App.Locals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Error body typing flows from App.Error into error components. Keep handleError's returned message consistent with it.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "typescript"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "What should production handleError return for an unexpected exception containing a stack trace?",
+    "options": [
+      "The raw error.message to aid debugging by visitors",
+      "error.message plus stacktrace body",
+      "A generic message like { message: 'Internal Error' }, logging details server-side instead",
+      "Status 200 with the message hidden"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unexpected errors may leak internals (paths, SQL, secrets). Intentional error() bodies are the safe way to show specific messages.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "hooks"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "What does use:enhance do by default when the action throws redirect()?",
+    "options": [
+      "Applies the redirect via applyAction navigation without a full page reload",
+      "Shows the redirect URL in +error.svelte",
+      "Converts it to result.type 'failure'",
+      "Reloads the document from the server"
+    ],
+    "correctIndex": 0,
+    "explanation": "Redirect results are first-class enhance results. Default handling navigates client-side like a normal successful POST-redirect.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "When is deserialize() from $app/forms needed in a custom enhance handler?",
+    "options": [
+      "For every default enhance submission",
+      "To serialize FormData before posting",
+      "In server actions returning fail()",
+      "When you fetch an action yourself and must parse the special action response envelope into a result"
+    ],
+    "correctIndex": 3,
+    "explanation": "Custom fetch-based submissions bypass applyAction's parsing; deserialize bridges them back to typed results.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "Which cookie attribute prevents a session cookie being sent on cross-site POST form submissions?",
+    "options": [
+      "httpOnly alone",
+      "SameSite=Lax (or Strict) together with the origin check",
+      "maxAge=0",
+      "Path=/app scoping alone"
+    ],
+    "correctIndex": 1,
+    "explanation": "SameSite=Lax withholds the cookie on cross-site POSTs, blunting CSRF. httpOnly addresses script access, a different threat.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "What does cookies.getAll() return that get() does not?",
+    "options": [
+      "Raw Set-Cookie headers",
+      "Every cookie as name/value pairs (decoded), versus one named value",
+      "Only httpOnly cookies",
+      "Cookies set during this response only"
+    ],
+    "correctIndex": 1,
+    "explanation": "getAll suits debugging/forwarding; get(name) is the normal session read. Both see request cookies, not ones you just set.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "What is the correct Playwright assertion style for a heading appearing after navigation?",
+    "options": [
+      "assert(page.content().includes('Dashboard')) immediately",
+      "sleep(100ms) then check once",
+      "page.waitForTimeout(5000) then assert",
+      "await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible() (auto-retrying)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Web-first assertions retry until timeout, absorbing streaming/load timing. Fixed sleeps are the classic flaky-test smell.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "What does Vitest's environment 'jsdom' (or happy-dom) provide that 'node' does not for component tests?",
+    "options": [
+      "A DOM implementation so Svelte components can mount and Testing Library can query",
+      "A real browser with network",
+      "Node worker threads",
+      "SSR rendering"
+    ],
+    "correctIndex": 0,
+    "explanation": "Match the environment to the test kind: node for loads/actions, DOM env for components, Playwright for real browsers.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "Why mock $app/navigation's goto in a component unit test?",
+    "options": [
+      "goto is unavailable in Vitest by design of Node",
+      "Components cannot import $app modules in tests ever",
+      "goto performs real routing against the SvelteKit runtime, which does not exist outside the app",
+      "Mocks make navigation faster only"
+    ],
+    "correctIndex": 2,
+    "explanation": "Isolating the router keeps component tests about components. The mock records calls instead of navigating.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "navigation"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "What does npm run preview guarantee about the adapter output?",
+    "options": [
+      "It runs adapter-node start exactly like production",
+      "It rebuilds on every request",
+      "It serves the production build as configured, but is not a replacement for the real adapter server in production",
+      "It only works with adapter-static"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preview is a local smoke test of build output. Production serving happens via the adapter (node build, platform runtime, or static host).",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "What does adapter-cloudflare (Workers) change about APIs available in server code?",
+    "options": [
+      "Server code runs on Workers runtime limits instead of Node APIs",
+      "It prerenders everything automatically",
+      "It adds a database",
+      "It removes need for env vars"
+    ],
+    "correctIndex": 0,
+    "explanation": "Platform adapters constrain runtime APIs (no Node streams/fs assumptions). Portable code avoids Node-only modules in universal/server paths.",
+    "docUrl": "https://svelte.dev/docs/kit/adapters",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "What is precompress in adapter-static options for?",
+    "options": [
+      "Compressing server load data",
+      "Minifying component JS",
+      "Zipping the whole build folder",
+      "Emitting .gz/.br compressed copies for static hosts to serve"
+    ],
+    "correctIndex": 3,
+    "explanation": "Precompressed assets let dumb static hosts serve gzip/brotli without runtime compression. Enable when the host cannot compress on the fly.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "Which env var does adapter-node read for the port unless HOST/PORT are overridden in code?",
+    "options": [
+      "PUBLIC_PORT",
+      "PORT from the process environment",
+      "ADAPTER_PORT",
+      "NODE_PORT"
+    ],
+    "correctIndex": 1,
+    "explanation": "Container platforms inject PORT. Hardcoding 3000 breaks on such hosts; the default exists for local ergonomics.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "What does afterNavigate receive that beforeNavigate's cancel cannot affect?",
+    "options": [
+      "The ability to block the navigation",
+      "Notification after navigation completed, with type/from/to for analytics or scroll handling",
+      "Target load data before fetch",
+      "Cookies to set"
+    ],
+    "correctIndex": 1,
+    "explanation": "afterNavigate observes; beforeNavigate guards. Analytics/scroll-restoration hooks belong in the former.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "How does SvelteKit handle a link to an external origin in client navigation?",
+    "options": [
+      "It fetches and swaps the external page in",
+      "It rewrites it to a same-origin proxy",
+      "It blocks external links by default",
+      "It leaves it as a normal browser navigation; the router only intercepts same-app links"
+    ],
+    "correctIndex": 3,
+    "explanation": "External URLs are outside the app router. data-sveltekit-reload exists for same-origin links you want treated as external.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "What scroll behaviour follows a normal client-side navigation by default?",
+    "options": [
+      "Scroll resets to top, unless data-sveltekit-noscroll or popstate restoration applies",
+      "Scroll position always preserved",
+      "Browser remembers per history entry only on reload",
+      "scrollTo(0,0) must be called manually"
+    ],
+    "correctIndex": 0,
+    "explanation": "Top-reset matches document-page expectations; back/forward restores position. Noscroll opts a link out explicitly.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "What does invalidateAll() NOT do?",
+    "options": [
+      "Rerun active load dependencies on client nav",
+      "Refresh layout and page data",
+      "It does not reload the document or rerun server code outside active loads",
+      "Trigger refetch of fetched URLs"
+    ],
+    "correctIndex": 2,
+    "explanation": "It reruns the load graph for the current route. Code outside load functions (onMount fetches) is untouched.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "Why prefer named actions over one default action handling many buttons?",
+    "options": [
+      "Default actions cannot read formData",
+      "Named actions skip CSRF checks",
+      "The action name in ?/delete selects the handler server-side, keeping each mutation independently testable",
+      "Multiple buttons cannot submit one form otherwise"
+    ],
+    "correctIndex": 2,
+    "explanation": "Multiple formaction buttons plus named actions is the clean dispatch pattern. Default is fine for single-purpose forms.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "What does a GET endpoint returning a redirect chain cost on a static host?",
+    "options": [
+      "Redirects must be encoded as static pages/rules by the host; SvelteKit cannot run handler logic",
+      "Nothing; hosts execute +server.js",
+      "It prerenders each redirect target",
+      "Adapters auto-generate host redirect rules"
+    ],
+    "correctIndex": 0,
+    "explanation": "Static hosting strips the server entirely. Dynamic logic (redirects, auth) needs a server/edge adapter or host rules.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Code: src/routes/[[lang]]/about/+page.svelte visited as /about. params.lang is...",
+    "options": [
+      "'about' consumed as lang",
+      "'' empty string",
+      "404 because lang slot is empty",
+      "undefined; the optional segment matches empty"
+    ],
+    "correctIndex": 3,
+    "explanation": "Optional segments collapse when absent. /en/about would set lang='en' instead.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Files: (auth)/login/+page.svelte wraps content in (auth)/+layout.svelte; root +layout.svelte has site header. /login shows...",
+    "options": [
+      "Auth layout only, root layout skipped",
+      "Root header plus auth layout chrome around login",
+      "Root header only",
+      "404 because groups need a page at group root"
+    ],
+    "correctIndex": 1,
+    "explanation": "Group layouts stack with ancestor layouts. Groups remove the URL segment, not layout nesting.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "routing"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Snippet: export const load = async ({ params }) => { const res = await fetch('/api/posts/' + params.slug); if (res.status === 404) error(404, 'No post'); return { post: await res.json() }; } in +page.js. Unknown slug on the client shows...",
+    "options": [
+      "A blank page because universal loads cannot throw",
+      "The closest +error.svelte with status 404",
+      "The API JSON rendered as the page",
+      "form failure state"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() works in universal loads too and renders the error boundary. fail() would be wrong here: this is navigation data, not a form result.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Code: let { form } = $props(); <p>{form?.error}</p> after fail(400, { error: 'Bad qty' }). Message shows...",
+    "options": [
+      "The +error.svelte message instead",
+      "undefined because success returns clear form",
+      "formData's error field",
+      "'Bad qty' from the serialized fail payload"
+    ],
+    "correctIndex": 3,
+    "explanation": "fail payloads land verbatim on the form prop. That is the channel for inline validation messages.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Snippet: export const POST = async ({ request }) => { const { name } = await request.json().catch(() => error(400, 'Bad JSON')); ... } Client sends 'not json'. Handler...",
+    "options": [
+      "Throws error(400) so the client receives a 400 error response",
+      "Returns name=undefined and proceeds",
+      "Swallows into a 200 empty body",
+      "Redirects to the form page"
+    ],
+    "correctIndex": 0,
+    "explanation": "Parsing untrusted bodies needs a failure path. error() gives endpoints the same controlled-error semantics as loads.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "Code: export async function handle({ event, resolve }) { event.locals.start = Date.now(); const res = await resolve(event); res.headers.set('x-response-ms', String(Date.now() - event.locals.start)); return res; } Every response gains...",
+    "options": [
+      "locals sent to the client",
+      "A cookie automatically",
+      "An x-response-ms timing header",
+      "Only endpoint responses"
+    ],
+    "correctIndex": 2,
+    "explanation": "Decorating the resolved Response in handle applies to pages and endpoints alike. locals remain server-only throughout.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Snippet: export const prerender = true; in src/routes/+layout.js, child route exports prerender=false, grandchild silent. Grandchild prerenders...",
+    "options": [
+      "Yes: root true overrides child false",
+      "Yes: silence resets to true",
+      "No: the nearest explicit ancestor setting (false) wins for its subtree",
+      "Fails the build for conflicting options"
+    ],
+    "correctIndex": 2,
+    "explanation": "Page options resolve nearest-first down the layout chain. A section can opt out of a prerendered root deliberately.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Code: import { building } from '$app/environment'; export const load = () => building ? { posts: [] } : fetchPosts(); used only during prerender builds. building is...",
+    "options": [
+      "true while prerender/build executes, false at normal runtime",
+      "true in development only",
+      "true on the client after hydration",
+      "Always false in SvelteKit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The building flag distinguishes build-time execution from serving. Guarding build-only work with it prevents dev/prod surprises.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Snippet bug: export const prerender = true; inside +page.svelte <script> module instead of +page.js. Route behaviour...",
+    "options": [
+      "Build error for misplaced export",
+      "Prerenders without JS data",
+      "Disables the page entirely",
+      "Option ignored; default prerender behaviour applies"
+    ],
+    "correctIndex": 3,
+    "explanation": "Options are read from load/server files by the router. Component exports are invisible to that machinery, silently.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Code: await invalidateAll(); after a successful enhance-less POST that redirected to /items. The items load...",
+    "options": [
+      "Serves stale cached items",
+      "Reruns fresh on arrival, showing the new item",
+      "Runs only in onMount components",
+      "Fails because invalidateAll needs a key"
+    ],
+    "correctIndex": 1,
+    "explanation": "Full invalidation after mutations is safe (if heavier). Redirect-then-invalidate is the standard PRG refresh.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Code: const res = await fetch('/api/me'); in a universal load during client navigation sends credentials...",
+    "options": [
+      "No cookies; endpoints see anonymous user",
+      "Same-origin cookies by default with SvelteKit's fetch",
+      "Cookies only if manually added header",
+      "Basic auth from locals"
+    ],
+    "correctIndex": 1,
+    "explanation": "SvelteKit fetch forwards credentials for same-origin calls in both environments. Manual cookie copying is where bugs creep in.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "Snippet: depends('me'); const user = await fetch('/api/me').then(...) in root layout load; a settings page calls invalidate('me') after profile edit. Header (root layout) shows...",
+    "options": [
+      "Stale user until hard reload",
+      "Only the settings page updates",
+      "A full document reload",
+      "Refetched user on next load cycle, updating the header"
+    ],
+    "correctIndex": 3,
+    "explanation": "Layout-level named dependencies are exactly how shared chrome refreshes. Page-local invalidate(url) would miss it.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Code: <button formaction='?/publish' formmethod='post'>Publish</button> overriding form's action. Submit runs...",
+    "options": [
+      "The publish named action",
+      "The form's default action",
+      "Both actions sequentially",
+      "A GET endpoint"
+    ],
+    "correctIndex": 0,
+    "explanation": "Per-button formaction selects the named action for that submission. One form can host several intents this way.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Code: export async function GET({ cookies }) { return json({ theme: cookies.get('theme') ?? 'light' }); } Anonymous request returns...",
+    "options": [
+      "{ theme: undefined } serialized error",
+      "401 because cookie missing",
+      "{ theme: 'light' }",
+      "Set-Cookie deletion"
+    ],
+    "correctIndex": 2,
+    "explanation": "Defaulting absent cookies in the handler mirrors load patterns. Endpoints receive the same cookies helper via the event.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Snippet: await goto('/search?q=hats') from a component, target load reads url.searchParams.get('q'). It receives...",
+    "options": [
+      "undefined; goto strips query strings",
+      "formData q",
+      "'hats'",
+      "The hash fragment"
+    ],
+    "correctIndex": 2,
+    "explanation": "goto navigations carry full URLs including search params. Loads read them from the url argument as usual.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Code: export const config = { trailingSlash: 'always' } mistakenly placed in +page.js instead of a page-option export. Effect...",
+    "options": [
+      "Ignored; trailingSlash must be its own export const trailingSlash = 'always'",
+      "Applies trailing slash per page",
+      "Build warning only, still applies",
+      "Overrides layout setting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Page options are individual named exports, not a config object. Misplacement fails silently, hence careful reviews.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Snippet: const { data } = $props(); {#if data.session}...{/if} in a page whose server load returns { session: undefined } when signed out. Signed-out render...",
+    "options": [
+      "Throws reading undefined.session",
+      "Shows the signed-in branch",
+      "Server load must throw redirect instead",
+      "Falsy branch renders (session undefined is serialized as absent)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Returning undefined fields is a normal signed-out shape. Branch on them rather than assuming presence.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Code: export function GET() { return new Response('ok', { headers: { 'content-type': 'text/plain', 'cache-control': 'public, max-age=3600' } }); } at /health. A CDN caches...",
+    "options": [
+      "Nothing; endpoints ignore cache headers",
+      "The health response for one hour per headers",
+      "Only in development",
+      "The adapter overrides to no-store"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explicit cache headers on public endpoints are honored by intermediaries. Health endpoints are a classic cacheable case.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Snippet: page.goto('/login'); await page.getByLabel('Email').fill('a@b.c'); await page.getByRole('button', { name: 'Sign in' }).click(); await expect(page).toHaveURL(/dashboard/); This covers...",
+    "options": [
+      "A unit test of the load function",
+      "An end-to-end login flow in a real browser",
+      "Component rendering in jsdom",
+      "Type checking of PageData"
+    ],
+    "correctIndex": 1,
+    "explanation": "Playwright drives the built browser app including cookies and actions. Unit/component tests sit below this level.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Code: import { render, screen } from '@testing-library/svelte'; render(Page, { props: { data: { items: [] } } }); screen.getByText('No items') passes when...",
+    "options": [
+      "A server load ran first",
+      "Playwright launched a browser",
+      "svelte-check approved props",
+      "The component renders its empty state for empty data"
+    ],
+    "correctIndex": 3,
+    "explanation": "Component tests feed props directly. They verify markup branches, not routing/data plumbing.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Snippet: const res = await load({ params: { slug: 'x' }, parent: async () => ({}), fetch, url, cookies: fakeCookies, isDataRequest: false, request, setHeaders, depends, untrack } as any); Why 'as any' in tests?...",
+    "options": [
+      "Hand-building the full event is verbose, so tests cast a minimal stub shaped to what the load reads",
+      "Because load requires any in production",
+      "TypeScript is disabled in Vitest files",
+      "The event is a string at runtime"
+    ],
+    "correctIndex": 0,
+    "explanation": "Partial event stubs are pragmatic in tests; cast keeps focus on behaviour. Production code should use satisfies-typed signatures instead.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "testing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "Code: export const GET: RequestHandler = async ({ params }) => json({ id: params.id }); Route is /api/items/[id]. TS type of params.id is...",
+    "options": [
+      "number",
+      "RouteParams['id'] custom matcher type",
+      "string (from generated route params)",
+      "any unless asserted"
+    ],
+    "correctIndex": 2,
+    "explanation": "Generated handler types derive params from segment names as strings. Parse/validate numerically in the handler if needed.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Config snippet: paths: { base: '/app', assets: 'https://cdn.example.com/app' } with adapter-node. Asset URLs in HTML point...",
+    "options": [
+      "Everything to the CDN including pages",
+      "Base ignored for assets",
+      "Static assets to the CDN prefix; page URLs stay under /app",
+      "Assets relative with no prefix"
+    ],
+    "correctIndex": 2,
+    "explanation": "Splitting assets/base is for CDN-backed deploys. Forgetting assets keeps immutable assets on the origin.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Code: <a href='/settings#profile' data-sveltekit-noscroll> clicked while already scrolled down. Navigation...",
+    "options": [
+      "Changes route/hash without scrolling to top",
+      "Reloads the document",
+      "Strips the hash",
+      "Ignores the link"
+    ],
+    "correctIndex": 0,
+    "explanation": "noscroll opts out of the top-reset for in-page jumps. Hash anchors otherwise combine with scroll restoration rules.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Snippet: const userId = data.get('userId')?.toString(); if (!userId) return fail(400, { error: 'Missing userId' }); in a delete action. Missing field yields...",
+    "options": [
+      "A 404 error page",
+      "An empty success result",
+      "A thrown TypeError",
+      "A 400 form failure the page renders inline"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData.get returns null for absent fields; ?.toString() guards it. fail() presents this as expected validation, not a crash.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Code: throw redirect(307, '/login?next=' + url.pathname) in a root +layout.server.js for anonymous /settings. Browser lands on...",
+    "options": [
+      "/settings after login automatically",
+      "/login?next=/settings with preserved method semantics",
+      "An error page 307 details",
+      "login page with form prop"
+    ],
+    "correctIndex": 1,
+    "explanation": "307 redirects preserve method, and next carries the intended destination for post-login goto. The layout guard protects the whole subtree.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "cookies-and-session",
+      "navigation"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Snippet: export async function load({ fetch }) { const [me, posts] = await Promise.all([fetch('/api/me').then(r=>r.json()), fetch('/api/posts').then(r=>r.json())]); return { me, posts }; } Both fetches...",
+    "options": [
+      "Run sequentially in array order",
+      "Run concurrently; total time ~max(not sum) of the two",
+      "The second waits for navigation",
+      "Dedupe into one request automatically"
+    ],
+    "correctIndex": 1,
+    "explanation": "Promise.all parallelizes independent loads. Sequential awaits are the common waterfall bug in hand-written loads.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Code: <form method='POST' use:enhance={submitUpdate}> where submitUpdate returns async ({ result, update }) => { if (result.type === 'success') { toast('Saved'); await update(); } } On success...",
+    "options": [
+      "Page reloads fully",
+      "Action runs twice",
+      "Result is discarded",
+      "Toast shows and form state refreshes without navigation"
+    ],
+    "correctIndex": 3,
+    "explanation": "Custom result handling plus update() is the enhance sweet spot: notifications plus fresh form/layout data.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Snippet: data.get('avatar') is a File with size 0 and name '' from an untouched file input (no multipart enctype needed on the server side check). Reliable empty check...",
+    "options": [
+      "file instanceof File && file.size > 0 / file.name !== ''",
+      "file === undefined",
+      "file === null always",
+      "data.has('avatar') === false"
+    ],
+    "correctIndex": 0,
+    "explanation": "Untouched file inputs submit an empty File. Size/name checks distinguish 'no file chosen' from a real upload.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Code: export function GET({ url }) { return json({ q: url.searchParams.get('q') }); } at /api/search. GET /api/search (no q) returns...",
+    "options": [
+      "{ q: '' } empty string",
+      "404 from framework",
+      "{ q: null }",
+      "{ q: undefined } omitted key"
+    ],
+    "correctIndex": 2,
+    "explanation": "URLSearchParams.get returns null when absent. Normalize in the handler if your API contract wants '' or a 400.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Snippet in hooks.server.js: export const handle = sequence(logRequests, requireAuth); requireAuth calls resolve(event) itself for public paths. Request to /protected traverses...",
+    "options": [
+      "requireAuth before logRequests",
+      "Both in parallel",
+      "logRequests, then requireAuth's guard, then resolve",
+      "Only requireAuth (logRequests skipped)"
+    ],
+    "correctIndex": 2,
+    "explanation": "sequence order is declaration order, each wrapping the next resolve. Logging outside the guard sees rejected responses too.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "Code: export const ssr = false; in +page.js for /editor, linked from prerendered home. First paint for /editor (JS on) shows...",
+    "options": [
+      "The SPA shell first, then editor after hydration",
+      "Full server HTML instantly",
+      "404 until adapter runs",
+      "Home page content reused"
+    ],
+    "correctIndex": 0,
+    "explanation": "ssr=false pages render client-side. Pair with prerender=true for a static shell if the host is static.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "Snippet: import.meta.env.PUBLIC_X read in a universal +page.js load with PUBLIC_X=from-dotenv. SvelteKit convention is...",
+    "options": [
+      "import.meta.env.PUBLIC_ works identically everywhere",
+      "import.meta.env is preferred over $env modules",
+      "Both expose secrets to the client",
+      "Use $env modules; import.meta.env is Vite's surface and PUBLIC_ vars still need SvelteKit exposure rules respected"
+    ],
+    "correctIndex": 3,
+    "explanation": "Documented $env modules enforce the server/client split. Mixing Vite env reads invites accidental secret leakage.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Code: catch (e) { console.error(e); throw error(503, 'Service unavailable'); } around a payment call in a load. Users see...",
+    "options": [
+      "The provider's raw exception message",
+      "503 error page with the safe message; details only in logs",
+      "A blank 200 page",
+      "form failure 503 state"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wrapping upstream failures in error() sanitizes messages while preserving status semantics. Log the cause server-side.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Snippet: <label>Email <input name='email' type='email'></label> inside an enhanced form, Playwright getByLabel('Email') works because...",
+    "options": [
+      "Svelte auto-adds ids to inputs",
+      "Wrapping associates the label with the control for accessible naming",
+      "Playwright reads placeholder text",
+      "name attribute alone creates the label"
+    ],
+    "correctIndex": 1,
+    "explanation": "Explicit or implicit label association drives both a11y and role/label queries. Keep it in the markup, not title attributes.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "testing"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Code: adapter: adapterNode({ out: 'server' }) and Dockerfile COPY server ./server. Container start runs...",
+    "options": [
+      "npm run dev",
+      "npm run preview in production",
+      "Static file serving only",
+      "node server (per your CMD), listening on HOST/PORT env"
+    ],
+    "correctIndex": 3,
+    "explanation": "adapter-node emits a runnable Node server directory. Docker just needs the right start command and PORT/HOST env.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Snippet: await expect(page.getByRole('button', { name: 'Delete' })).toBeDisabled() right after goto('/items/1') where delete is owner-only. This asserts...",
+    "options": [
+      "An end-to-end authorization-visible UI state",
+      "The action handler unit behaviour",
+      "Load return typing",
+      "Cookie attributes"
+    ],
+    "correctIndex": 0,
+    "explanation": "E2E assertions cover the composed app: auth cookie, loads and markup. Unit tests would call the load/action directly.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Code: type PageData = import('./$types').PageData; const d: PageData = await parent(); in a page load test stub. PageData here includes...",
+    "options": [
+      "Only locals",
+      "Endpoint Response type",
+      "Merged layout + page load returns for that route",
+      "Untyped any by default"
+    ],
+    "correctIndex": 2,
+    "explanation": "Generated PageData is the page component's data contract. Tests stubbing parent() should respect ancestor layout shapes.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "testing"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Snippet: export const actions = { default: async ({ locals }) => { if (!locals.user) error(401, 'Sign in'); ... } } enhancing form. Anonymous submit result.type is...",
+    "options": [
+      "'failure' with 401 payload",
+      "success with null user",
+      "'error' with status 401",
+      "redirect to /login without error() config needed"
+    ],
+    "correctIndex": 2,
+    "explanation": "error() in actions yields error results, distinct from fail(). Auth guards in actions must still be explicit per action.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "cookies-and-session",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "Code: const res = await fetch('/api/private', { headers: { cookie: `session=${id}` } }) inside a server load fetch to own endpoint. Simpler correct approach...",
+    "options": [
+      "Rely on SvelteKit fetch forwarding cookies automatically for same-origin internal calls",
+      "Hardcode the cookie header as written",
+      "Send the session in the JSON body",
+      "Use global fetch with localhost origin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manual forwarding duplicates framework behaviour and breaks rotation. Trust the provided fetch for internal credentials.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Snippet: export const trailingSlash = 'never'; + visiting /docs/ in browser with client routing from a link href='/docs'. Router...",
+    "options": [
+      "404s because folder is docs/",
+      "Redirects server-side always",
+      "Keeps slash in displayed URL copy",
+      "Matches /docs route and normalizes to no trailing slash per option"
+    ],
+    "correctIndex": 3,
+    "explanation": "trailingSlash governs URL normalization for the route set. Links should still be authored slash-consistent to avoid hops.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "routing"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Code: if (event.locals.user?.role !== 'admin') return new Response('Forbidden', { status: 403 }); in handle for /admin paths. Non-admin GET /admin/users receives...",
+    "options": [
+      "error page with 403 +error.svelte",
+      "403 plain response before routing",
+      "Redirect to /login always",
+      "Page load runs then throws"
+    ],
+    "correctIndex": 1,
+    "explanation": "Returning a Response from handle short-circuits. Rendering styled errors there means building the Response yourself.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Snippet: kit: { serviceWorker: { register: false } } with src/service-worker.js present. Fresh visitors...",
+    "options": [
+      "Still register via app.html script",
+      "Do not get a service worker registered",
+      "Get SW only in production preview",
+      "SW runs but fetch handler ignored"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opting out keeps the worker file dormant. Turn it back on for offline/PWA caching explicitly.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Code: await goto('/dashboard', { keepFocus: true, noScroll: true }) after background refresh navigation. Focus/scroll...",
+    "options": [
+      "Reset to top and body focus",
+      "Focus the page <h1>",
+      "Both only apply to <a> links",
+      "Stay where they were instead of resetting to top"
+    ],
+    "correctIndex": 3,
+    "explanation": "goto options mirror link attributes programmatically. keepFocus/noScroll suit in-place refreshes that should not disorient.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Snippet: return { stream: getSlowData() } from +page.server.js (no await) and page uses {#await data.stream}...{/await}. Initial HTML contains...",
+    "options": [
+      "Shell with the pending branch, resolving streamed data after",
+      "Full data inline (awaited implicitly)",
+      "404 because promises cannot serialize",
+      "Nothing until client fetches again"
+    ],
+    "correctIndex": 0,
+    "explanation": "Streaming promises serialize as placeholders resolved later. Awaiting instead would block the whole response.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Code: export const DELETE = async ({ params, cookies }) => { if (!cookies.get('session')) error(401); ... } unauthenticated DELETE gets...",
+    "options": [
+      "204 because DELETE is idempotent",
+      "405 Method Not Allowed",
+      "401 error response JSON/plain per error handling, handler logic after guard skipped",
+      "Redirect to login page"
+    ],
+    "correctIndex": 2,
+    "explanation": "Guard clauses with error() work uniformly in endpoints. REST clients handle 401 JSON rather than HTML pages.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Snippet test: vi.spyOn(console, 'error').mockImplementation(() => {}) around a load that logs failures. Purpose...",
+    "options": [
+      "Suppress the thrown dirtiness",
+      "Make error() return success",
+      "Silence expected error logging so test output stays clean while asserting behaviour",
+      "Disable handleError"
+    ],
+    "correctIndex": 2,
+    "explanation": "Spies isolate noisy side effects in unit tests. Assert on return/throw, not on console output.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Code: const version = import('$env/dynamic/public').then(m => m.env.PUBLIC_VERSION) in server load after deploy without rebuild (dynamic). Value...",
+    "options": [
+      "Reflects the new runtime PUBLIC_VERSION",
+      "Stale build-time value baked in",
+      "undefined because dynamic is server-only",
+      "Requires client reload cache clear"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dynamic public reads runtime env, enabling config change without rebuild. Static public would need a fresh build.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Snippet: <a href='/external' data-sveltekit-reload> same-origin special page. Clicking...",
+    "options": [
+      "Client-routes but skips preloading",
+      "Opens in new tab",
+      "Blocks navigation with beforeNavigate",
+      "Performs a full document load (no client routing)"
+    ],
+    "correctIndex": 3,
+    "explanation": "reload forces document semantics for same-origin URLs, e.g. leaving the SPA shell deliberately. External origins behave that way by default.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "Code: export async function load({ cookies, fetch }) { const t = cookies.get('token'); const r = await fetch('https://api.example.com/me', { headers: { authorization: `Bearer ${t}` } }); ... } token reaching the external API is...",
+    "options": [
+      "Automatically stripped by CORS",
+      "The cookie value forwarded as a Bearer header (your code's choice)",
+      "Sent as cookie by same-origin rules",
+      "Never sent cross-origin by fetch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cross-origin calls are explicit: you choose headers. Keep absolute URLs and secrets in server loads only.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "cookies-and-session"
     ]
   }
 ];

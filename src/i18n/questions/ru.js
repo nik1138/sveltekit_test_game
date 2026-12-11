@@ -1,4 +1,6 @@
-// SvelteKit questions (ru), from the standalone question bank.
+// Translated from i18n/en.js (standalone question bank).
+// type, topics and correctIndex are identical across locales; docUrl is
+// localized only for MDN pages (en-US -> ru), identical otherwise.
 export const questions = [
   {
     "id": 1,
@@ -117,7 +119,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Файлы +server.js экспортируют обработчики, такие как GET или POST, возвращающие объекты Response. Серверные файлы страниц вместо этого передают данные и действия в +page.svelte.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "routing",
       "api-endpoints"
@@ -188,7 +190,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Макет оборачивает вложенные страницы и макеты, отрисовывая дочернее содержимое через {@render children()}. Поэтому изменения макета сохраняются при навигациях внутри его поддерева.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -206,7 +208,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Наследование макетов следует дереву папок: корневой макет оборачивает всё, а каждый вложенный макет оборачивает своих потомков. Более глубокие маршруты могут сбросить эту цепочку.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -223,7 +225,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Синтаксис сброса @ прерывает наследование макетов на выбранном предке. +page@.svelte отрисовывает страницу только под корневым макетом.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -240,7 +242,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Данные load из макетов и страницы объединяются, при этом более глубокие функции load могут перезаписывать ключи с одинаковыми именами. Дочерние компоненты также получают данные от предков.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -276,7 +278,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Макеты в Svelte 5 получают prop children, который является сниппетом. Его отрисовка через {@render children()} вставляет содержимое вложенной страницы.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -293,7 +295,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Клиентская навигация повторно использует постоянные макеты, поэтому заголовки и состояние сохраняются при смене страниц. Меняется только внутреннее содержимое.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "navigation"
@@ -311,7 +313,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Любой файл макета или страницы может назвать предка, до которого сбрасывается наследование, с помощью @. +page@root.svelte отрисовывается только под корневым макетом.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -329,7 +331,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Группы разделяют маршруты, не влияя на URL, поэтому у каждого раздела может быть свой макет. Это позволяет, например, соседствовать оболочкам (app) и (marketing).",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -347,7 +349,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Применение макетов полностью определяется файловой системой: каждый макет-предок +layout.svelte оборачивает маршрут до границы сброса. Импорт в странице не нужен.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -722,7 +724,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Эндпоинты возвращают стандартные объекты Response; json() из @sveltejs/kit устанавливает тело и тип содержимого. Клиенты запрашивают его как любой другой API.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "data-fetching"
@@ -740,7 +742,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Каждая экспортированная функция в верхнем регистре соответствует этому методу HTTP для маршрута. Неподдерживаемые методы автоматически получают ответ 405.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -757,7 +759,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Обработчики получают то же событие запроса, что и load и действия. Деструктурируйте нужное, например ({ params, request, cookies }).",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -775,7 +777,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Корректный статус 404 сигнализирует клиентам и мониторингу об отсутствии. error() выдаёт стилизованную страницу ошибки при навигациях и JSON-подобное тело для вызовов API.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "error-handling"
@@ -793,7 +795,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Пререндеренные эндпоинты запрашиваются во время сборки и записываются на диск. Их ответы должны быть достаточно детерминированными для фиксации и не зависеть от состояния конкретного запроса.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering"
@@ -811,7 +813,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Код в src/lib/server может импортироваться только серверным кодом, что удерживает секреты вне клиентского бандла. Общие помощники эндпоинтов принадлежат туда.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "environment-variables"
@@ -829,7 +831,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "API cookies из события корректно устанавливает заголовки за вас, включая обработку path. Ручные заголовки тоже работают, но обходят его гарантии.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -847,7 +849,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "url.searchParams и url.pathname дают структурированный доступ к цели запроса. Относительные fetch на сервере также автоматически разрешаются относительно этого origin.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "data-fetching"
@@ -865,7 +867,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Семантика HTTP обещает, что GET не имеет побочных эффектов. Мутации принадлежат эндпоинтам POST (или PUT/PATCH/DELETE) или form actions.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "form-actions"
@@ -883,7 +885,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Если файл +server.js существует, но в нём нет, например, DELETE, запросы этим методом получат 405. Полностью отсутствующий маршрут вместо этого был бы 404.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1042,7 +1044,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Завершающий @. сбрасывает наследование до ближайшего предка выше цепочки папок файла, как указано, — здесь фактически до корневого макета. Промежуточные макеты обходятся.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "routing",
       "layouts-and-pages",
@@ -1078,7 +1080,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Svelte 5 передаёт дочернее содержимое как prop-сниппет. Его отрисовка через {@render children()} помещает вложенную страницу.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1095,7 +1097,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Данные макета текут вниз и объединяются в данные страницы. Более глубокий load, возвращающий собственный ключ user, побеждает для этой страницы.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -1113,7 +1115,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Макеты вкладываются от корня внутрь по папкам. Страница — самая внутренняя.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1130,7 +1132,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Только файлы +layout.svelte действуют как обёртки. Неверно названный +page.svelte создаёт собственный конечный маршрут.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1148,7 +1150,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Сброс @root пропускает каждый промежуточный макет между корнем и страницей. Корневой макет всё равно применяется.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages"
     ]
@@ -1184,7 +1186,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Макеты групп применяются только к маршрутам внутри их папки. Корневая страница находится вне обеих групп.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1202,7 +1204,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Постоянные макеты остаются смонтированными, но реактивные выражения всё равно повторно выполняются. Каркас, зависящий от пути, поэтому обновляется без перемонтирования.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "navigation"
@@ -1220,7 +1222,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Результаты load объединяются неглубоко: более близкие (глубокие) источники перезаписывают предков для дублирующихся ключей.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "load-functions"
@@ -1238,7 +1240,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Макетам нужна конечная страница или эндпоинт под ними. Без них URL нечего отрисовывать в качестве конечного элемента.",
-    "docUrl": "https://svelte.dev/docs/kit/layouts",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "layouts-and-pages",
       "routing"
@@ -1618,7 +1620,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Параметры из имени папки также поступают в обработчики эндпоинтов в виде строк. json() сериализует объект.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "routing"
@@ -1636,7 +1638,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Разбор — дело платформы; испорченное тело отклоняет promise. Поймайте его и ответьте 400 с полезным сообщением.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "error-handling"
@@ -1654,7 +1656,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Эндпоинты возвращают сырые объекты Response как есть. Статус и заголовки — точно те, что вы задали.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1671,7 +1673,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Маршрут существует, но обработчика метода нет, отсюда 405. Добавьте экспорт DELETE, чтобы поддерживать его.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints"
     ]
@@ -1688,7 +1690,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Пререндеренные GET-эндпоинты замораживаются при сборке. NOW — это то, чем он был во время сборки, а не во время запроса.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering",
@@ -1707,7 +1709,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "API cookies из события работает в эндпоинтах, load, действиях и hooks. Он добавляет корректный заголовок к вашему Response.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -1725,7 +1727,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "fetch отправляет тело как есть; обработчики разбирают его по типу содержимого. Это независимо от form actions.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "form-actions",
@@ -1744,7 +1746,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Папка должна предлагать одно основное поведение для GET. Разделение страницы и API на разные маршруты избегает путаницы и сюрпризов согласования.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "routing",
@@ -1763,7 +1765,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Ранний возврат с 403 — это стандартный гейт авторизации в эндпоинтах. Используйте 401 для неаутентифицированных, 403 — для аутентифицированных, но не имеющих прав.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "cookies-and-session"
@@ -1781,7 +1783,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Пререндеринг снимает снимки ответов. Секреты на каждый запрос никогда не должны запекаться в статичный вывод.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "api-endpoints",
       "ssr-prerendering",
@@ -2501,7 +2503,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Серверный код может импортировать помощники $lib/server напрямую. Внутренний fetch к собственным эндпоинтам работает, но добавляет round-trip через маршрутизацию.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "data-fetching",
       "api-endpoints"
@@ -2627,7 +2629,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Промежуточный вывод содержит серверную точку входа и клиентские ассеты. Адаптер затем форматирует его для целевого рантайма.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "deployment"
@@ -3192,7 +3194,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Статичные эндпоинты не могут варьироваться по запросу. Перенесите логику, зависящую от заголовков, в SSR-эндпоинты.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "page-options",
       "api-endpoints",
@@ -3538,7 +3540,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Всегда настраивайте адаптер явно. Предупреждение существует именно чтобы ловить такие случаи.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "sveltekit-config"
@@ -3593,7 +3595,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "vite preview отдаёт промежуточный вывод иначе, чем настоящие адаптеры. Всегда проверяйте именно вывод реального адаптера.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "adapters",
       "deployment"
@@ -3646,7 +3648,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Динамические приватные отражают реальное окружение деплоя без пересборки. Статичные значения запекаются при сборке.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3664,7 +3666,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Файлы для режима и .local наслаиваются поверх базового .env. Коммитьте примеры, реальные секреты держите в .gitignore.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3718,7 +3720,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Динамические публичные значения читаются в рантайме на сервере и соответственно отправляются/проставляются, что позволяет деплоиться в разные окружения из одной сборки.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -3736,7 +3738,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Рантайм-окружение адаптирует dev/staging/prod без изменений кода. Захардкоженные origin ломаются, как только меняется цель деплоя.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -4041,7 +4043,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Cookie — это забота HTTP-заголовков, поэтому их устанавливает только серверный код. Клиентский JS при необходимости использует document.cookie для своих не-Api cookie.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4076,7 +4078,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "httpOnly держит ID сессии вне document.cookie. JS всё равно работает; он просто не может напрямую выкрасть учётные данные.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -4094,7 +4096,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Идентичность cookie — это имя+путь (домен). Несовпадающий путь оставляет старую cookie живой — классический баг логаута.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4147,7 +4149,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Эти флаги укрепляют сессионные cookie против кражи и векторов CSRF. Настраивайте sameSite под ваши кросс-сайтовые нужды.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -4165,7 +4167,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Непрозрачные серверные сессии позволяют отзыв и держат клеймы приватными. Альтернатива самодостаточным токенам — JWT — всё равно в httpOnly cookie, если используются.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -4182,7 +4184,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "build запускает Vite и настроенный адаптер. preview локально отдаёт этот вывод для проверки.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment"
     ]
@@ -4199,7 +4201,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "preview — ближайший локальный двойник продакшена. Он не заменяет проверку реального вывода адаптера.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment"
     ]
@@ -4216,7 +4218,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "paths.base префиксирует сгенерированные URL ассетов/ссылок. Внутренние ссылки должны при необходимости использовать осознающие базу хелперы/resolve.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "sveltekit-config"
@@ -4270,7 +4272,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Дрейф тулинга вызывает загадочные сбои сборки. Фиксация приводит в соответствие локальное, CI и деплой-окружения.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "testing"
@@ -4288,7 +4290,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Громкий провал при дрейфе lockfile и проверка типов/тестов ловят поломки до деплоя.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "testing"
@@ -4306,7 +4308,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Pages раздаёт статичные файлы под /<repo>/. Статичный адаптер и относительная база (или явная база) — подходящая комбинация.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "adapters",
@@ -4325,7 +4327,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Vitest интегрируется с Vite и обрабатывает трансформации TS/Svelte. Playwright покрывает браузерные e2e; load-функции тестируются юнит-тестами вызовом с фейковыми event.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -4342,7 +4344,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "E2E доказывает пользовательские путешествия в браузере. Держите юнит-тесты для логики и используйте Playwright экономно для критических путей.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "deployment"
@@ -4378,7 +4380,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Компонентные тесты рендерят в jsdom и стреляют событиями/проверяют DOM. Браузерно-специфичное поведение всё равно принадлежит Playwright.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -4395,7 +4397,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "svelte-check диагностирует ошибки типов в .svelte-файлах, которые обычный tsc пропускает. Запускайте его в CI вместе с юнит-тестами.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript"
@@ -4413,7 +4415,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Изменения маршрутов/load требуют свежих сгенерированных типов. Запуск sync избегает загадочных падений устаревших импортов PageData.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript"
@@ -4431,7 +4433,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Каждая папка маршрута получает $types с PageData, PageServerLoad, ActionData и т.д. в соответствии с формами возвратов её load/action.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions"
@@ -4449,7 +4451,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Сгенерированные типы текут load→компонент, поэтому props с данными остаются синхронизированы. Аннотируйте load типом PageServerLoad для проверки в обратную сторону.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions"
@@ -4467,7 +4469,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "satisfies проверяет аннотацию, сохраняя точный выведенный тип возврата для PageData.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript"
     ]
@@ -4484,7 +4486,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "RequestEvent<params> типизирует params/request/cookies/platform для обработчиков в +server.js. Маршрутные $types уточняют имена параметров.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "api-endpoints"
@@ -4519,7 +4521,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Динамический приватный читает рантайм-окружение, поэтому staging/prod различаются без пересборок. Статичный заморозил бы значение машины сборки.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "load-functions"
@@ -4554,7 +4556,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Динамический public отделяет клиентскую конфигурацию от артефактов сборки. Статичный public запекал бы старое значение.",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables",
       "deployment"
@@ -4608,7 +4610,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Локальные переопределения существуют именно для машинно-специфичных настроек без редактирования общего файла. (Продакшен-файлы наслаиваются аналогично.)",
-    "docUrl": "https://svelte.dev/docs/kit/env",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
     "topics": [
       "environment-variables"
     ]
@@ -4697,7 +4699,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Эндпоинты возвращают Response; error() там становится HTTP-ошибочным ответом. HTML-границы обслуживают навигации страниц.",
-    "docUrl": "https://svelte.dev/docs/kit/endpoints",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
     "topics": [
       "error-handling",
       "api-endpoints"
@@ -4933,7 +4935,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Серверная cookie + редирект — каноническое завершение логина. Последующие запросы автоматически несут ID сессии.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "form-actions"
@@ -4951,7 +4953,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Удаление должно зеркалить путь создания. Для настоящего отзыва также нужно серверное уничтожение сессии.",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session"
     ]
@@ -5024,7 +5026,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Деплоям в подкаталог нужны учитывающие базу URL ассетов. Несовпадающая база даёт 404 для JS/CSS под подкаталогом.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "deployment",
       "sveltekit-config"
@@ -5042,7 +5044,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "secure ограничивает передачу HTTPS. Продакшен-сессии всегда должны его включать (и httpOnly).",
-    "docUrl": "https://svelte.dev/docs/kit/cookies",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
     "topics": [
       "cookies-and-session",
       "deployment"
@@ -5097,7 +5099,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "E2E ловит интеграционные поломки между браузером, сервером, cookie и маршрутизацией. Оставьте для критических путешествий.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "cookies-and-session"
@@ -5115,7 +5117,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Компонентные тесты монтируют Svelte в DOM-шин. Серверная логика остаётся в юнит-тестах Vitest.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing"
     ]
@@ -5132,7 +5134,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Сгенерированные типы зеркалят возвраты load. Дрейф между load и props компонента всплывает именно здесь.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "testing",
       "typescript",
@@ -5170,7 +5172,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Стриминг делает готовность асинхронной. Web-first ассерты ждут условия, а не гоняются с ним.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "data-fetching"
@@ -5188,7 +5190,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "Серверные юниты предпочитают node-окружение (без причуд фейкового window); компонентам нужен DOM. Разделяйте по файлу или конфигу проектов.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "typescript"
@@ -5206,7 +5208,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Слои покрытия: типы, юниты, сборка и браузерный смоук для критических сценариев. Ни один слой не поглощает остальные.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "deployment"
@@ -5224,7 +5226,7 @@ export const questions = [
     ],
     "correctIndex": 1,
     "explanation": "getByLabel разрешает по связи с label — хорошая a11y и робастные тесты совпадают. Всегда помечайте поля формы.",
-    "docUrl": "https://svelte.dev/docs/kit/getting-started",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
     "topics": [
       "testing",
       "forms"
@@ -5242,7 +5244,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "satisfies валидирует против PageServerLoad, сохраняя конкретный возврат для PageData. Объявляйте типизацию locals в app.d.ts ради точности.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "load-functions",
@@ -5261,7 +5263,7 @@ export const questions = [
     ],
     "correctIndex": 2,
     "explanation": "Аугментация App.Locals даёт всему серверному кодбейзу одну типизированную форму locals. Рантайм всё равно заполняет её в handle.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "hooks"
@@ -5279,7 +5281,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "RequestHandler с маршрутными типами держит params точными. Превращение строки в число остаётся вашей работой.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "api-endpoints"
@@ -5297,7 +5299,7 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Сгенерированный ActionData отражает как возвраты fail(), так и успешные. Optional chaining обрабатывает начальное состояние без формы.",
-    "docUrl": "https://svelte.dev/docs/kit/typescript",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
     "topics": [
       "typescript",
       "form-actions"
@@ -5352,7 +5354,7 @@ export const questions = [
     ],
     "correctIndex": 3,
     "explanation": "Проверка origin — дефолтная CSRF-защита для action. Отключайте только за столь же сильными токен-проверками.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "sveltekit-config",
       "form-actions"
@@ -5389,10 +5391,3592 @@ export const questions = [
     ],
     "correctIndex": 0,
     "explanation": "Алиасы стандартизуют пути импортов сверх $lib. Держите их согласованными в путях tsconfig, чтобы редакторы/типы сходились.",
-    "docUrl": "https://svelte.dev/docs/kit/build-options",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
     "topics": [
       "sveltekit-config",
       "typescript"
+    ]
+  },
+  {
+    "id": 301,
+    "type": "theoretical",
+    "question": "Что происходит при сборке, если две группы маршрутов определяют страницу для одного URL, например (a)/pricing/+page.svelte и (b)/pricing/+page.svelte?",
+    "options": [
+      "Обе страницы объединяются в одну составную страницу",
+      "Первая группа в алфавитном порядке всегда молча выигрывает",
+      "Сборка падает, потому что оба маршрута разрешаются в /pricing и конфликтуют",
+      "SvelteKit отдаёт их поочерёдно по запросам"
+    ],
+    "correctIndex": 2,
+    "explanation": "Группы маршрутов не влияют на URL, поэтому две группы не могут одновременно владеть одним путём. SvelteKit сообщает о конфликте, а не угадывает.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 302,
+    "type": "theoretical",
+    "question": "Что представляет собой id маршрута, например /blog/[slug], в SvelteKit?",
+    "options": [
+      "Стабильный идентификатор шаблона маршрута, независимый от конкретного URL, например /blog/hello",
+      "Точный URL браузера вместе со строкой запроса",
+      "Само значение slug в базе данных",
+      "Только имя сгенерированного HTML-файла"
+    ],
+    "correctIndex": 0,
+    "explanation": "В id маршрута сохраняются квадратные скобки для динамических сегментов, и он остаётся одинаковым для каждого slug. page.route.id его открывает, тогда как page.url содержит конкретный адрес.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "navigation"
+    ]
+  },
+  {
+    "id": 303,
+    "type": "theoretical",
+    "question": "Как ограничить сегмент [param] значениями, принимаемыми кастомным матчером?",
+    "options": [
+      "Добавить регулярное выражение прямо в имя папки",
+      "Перечислить разрешённые значения в разметке +page.svelte",
+      "Задать разрешённые значения в svelte.config.js kit.params",
+      "Экспортировать функцию match из src/params/<matcher>.js и назвать сегмент маршрута [param=<matcher>]"
+    ],
+    "correctIndex": 3,
+    "explanation": "Именованный модуль матчера экспортирует match(value), возвращающую логическое значение. Только подходящие значения используют этот маршрут; остальные переходят к соседним маршрутам или к 404.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 304,
+    "type": "theoretical",
+    "question": "Какой тип имеет params.rest для rest-параметра [...path], когда URL равен /docs/a/b?",
+    "options": [
+      "Массив ['a', 'b']",
+      "Строка 'a/b', а не массив сегментов",
+      "Объект, ключами которого являются позиции сегментов",
+      "undefined, потому что rest-параметры необязательны"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rest-параметры объединяют оставшиеся сегменты в одну строку с разделителями-слэшами. Разделите её сами, если нужны отдельные части.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 305,
+    "type": "theoretical",
+    "question": "Какое утверждение о файлах, имена которых начинаются с '+', верно?",
+    "options": [
+      "Любой файл, начинающийся с +, автоматически публичен и доступен для скачивания",
+      "Это зарезервированные файлы маршрутов, например +page.svelte или +server.js, а не обычные переиспользуемые компоненты",
+      "Файлы с префиксом + разрешены только в корневом маршруте",
+      "Они игнорируются, пока на них нет ссылки из разметки"
+    ],
+    "correctIndex": 1,
+    "explanation": "Префикс + помечает файлы, которые SvelteKit сканирует для маршрутизации, данных и эндпоинтов. Если назвать так обычный компонент, он станет файлом маршрута.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 306,
+    "type": "theoretical",
+    "question": "Как +layout.svelte получает данные, возвращаемые его соседним load из +layout.server.js?",
+    "options": [
+      "Импортируя модуль load напрямую в разметке",
+      "Через глобальный объект window, заданный сервером",
+      "Только через fetch('/__data.json') в onMount",
+      "Через prop data, рядом с prop сниппета children в Svelte 5"
+    ],
+    "correctIndex": 3,
+    "explanation": "Компоненты layout получают prop data с объединёнными данными load из layout. Импорт серверного load в компонент также нарушил бы границу клиент/сервер.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 307,
+    "type": "theoretical",
+    "question": "Когда load дочерней страницы выбрасывает ошибку, что происходит с layout над ближайшим +error.svelte?",
+    "options": [
+      "Этот layout всё равно рендерится вокруг компонента ошибки; ошибка заменяет содержимое неудавшейся страницы",
+      "Отбрасывается каждый layout, и рендерится только +error.svelte",
+      "Браузер показывает пустую страницу",
+      "Layout повторно выполняет свой load, чтобы восстановить страницу"
+    ],
+    "correctIndex": 0,
+    "explanation": "Границы ошибок заменяют неудавшийся сегмент, а родительские layout остаются смонтированными, поэтому навигация и оформление сохраняются. Поэтому корневая страница ошибки может находиться внутри оболочки корневого layout.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "layouts-and-pages",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 308,
+    "type": "theoretical",
+    "question": "Что делает data-sveltekit-preload-data='off' на ссылке?",
+    "options": [
+      "Полностью отключает клиентскую навигацию для этой ссылки",
+      "Принудительно выполняет полную перезагрузку страницы по клику",
+      "Отключает предзагрузку данных этой ссылки, даже если приложение включает предзагрузку глобально",
+      "Предзагружает только JavaScript, но не данные load"
+    ],
+    "correctIndex": 2,
+    "explanation": "Атрибут выводит один якорь из предзагрузки данных. Навигация всё равно происходит на клиенте; она просто не начинает заранее запрашивать данные маршрута.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 309,
+    "type": "theoretical",
+    "question": "Какие атрибуты ссылки меняют то, как SvelteKit обрабатывает обычный элемент <a>?",
+    "options": [
+      "type='module' и defer",
+      "target='_self', всегда принудительно перезагружающий страницу",
+      "data-sveltekit-noscroll сохраняет позицию прокрутки, а data-sveltekit-reload принудительно выполняет полную перезагрузку вместо клиентской маршрутизации",
+      "rel='preload', останавливающий роутер"
+    ],
+    "correctIndex": 2,
+    "explanation": "Атрибуты данных роутера включают особое поведение якорей. Без них внутренние ссылки перехватываются для клиентской маршрутизации и прокручиваются к началу.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 310,
+    "type": "theoretical",
+    "question": "Что открывает объект навигации, передаваемый в beforeNavigate?",
+    "options": [
+      "Его тип (link, goto или popstate), URL from и to, а также функцию cancel()",
+      "Данные load целевой страницы до их загрузки",
+      "Cookie пользователя и locals",
+      "Промис, разрешающийся в HTTP-статус"
+    ],
+    "correctIndex": 0,
+    "explanation": "beforeNavigate позволяет блокировать или наблюдать навигации, включая различение назад/вперёд и кликов по ссылкам. Он не может открыть данные, которые ещё не загружены.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 311,
+    "type": "theoretical",
+    "question": "В серверном load что делает предоставленный fetch с cookie при вызове собственного эндпоинта во время SSR?",
+    "options": [
+      "Удаляет все cookie, поэтому эндпоинты всегда видят анонимные запросы",
+      "Требует вручную копировать cookie в заголовок",
+      "Работает только для внешних URL, но не для внутренних",
+      "Автоматически передаёт cookie входящего запроса эндпоинтам того же origin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetch из load в SvelteKit выполняет внутренние запросы внутри процесса и наследует cookie. Ручное копирование заголовков — распространённый способ сломать работу с сессией.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 312,
+    "type": "theoretical",
+    "question": "Почему возврат неawait-нутого Promise из load страницы может включить стриминг?",
+    "options": [
+      "Промисы выполняются браузером из сериализованного HTML",
+      "Оболочка может отрендериться первой, а промис разрешится позже в компоненте, например с {#await}",
+      "Сервер кэширует промис для следующего посетителя",
+      "Необработанные промисы отбрасываются и рендерят пустые данные"
+    ],
+    "correctIndex": 1,
+    "explanation": "Load может возвращать находящиеся в ожидании промисы, чтобы не блокировать рендеринг, а компоненты будут их ждать. Ожидание той же работы в load layout вместо этого задерживает всё нижестоящее.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 313,
+    "type": "theoretical",
+    "question": "Что возвращает parent() внутри load страницы?",
+    "options": [
+      "Данные собственного эндпоинта страницы +server.js",
+      "Объединённые данные load из layout над страницей",
+      "Только locals, заданные хуками",
+      "Сырой Response запроса документа"
+    ],
+    "correctIndex": 1,
+    "explanation": "parent() разрешает накопленную цепочку данных layout. У соседних маршрутов отдельные цепочки load, поэтому их данные никогда не видны через parent().",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 314,
+    "type": "theoretical",
+    "question": "Когда load вызывает fetch(url), какую зависимость SvelteKit регистрирует автоматически?",
+    "options": [
+      "Только кастомные ключи depends(), но не URL",
+      "Имя таблицы базы данных эндпоинта",
+      "Никакую зависимость, пока не вызван depends()",
+      "Запрошенный URL, чтобы invalidate(url) мог повторно выполнить этот load"
+    ],
+    "correctIndex": 3,
+    "explanation": "Запрошенные URL автоматически становятся отслеживаемыми зависимостями. depends('custom') добавляет дополнительные ключи сверху; он не заменяет отслеживание URL.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 315,
+    "type": "theoretical",
+    "question": "Что происходит с выполняющимся fetch в load, когда пользователь уходит до его разрешения?",
+    "options": [
+      "Он отменяется через AbortSignal навигации, если вы передали signal в fetch",
+      "Он всегда завершается и перезаписывает новую страницу",
+      "Он ставится в очередь и воспроизводится при следующей навигации",
+      "Он роняет вкладку необработанным отклонением"
+    ],
+    "correctIndex": 0,
+    "explanation": "Load получают signal, привязанный к текущей навигации. Его передача в fetch предотвращает лишнюю работу и устаревшие результаты, когда более новая навигация вытесняет старую.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 316,
+    "type": "theoretical",
+    "question": "Какие значения может возвращать серверный load и передавать при сериализации клиенту?",
+    "options": [
+      "Живые подключения к базе данных по ссылке",
+      "Функции, которые затем выполняет клиент",
+      "Обычные сериализуемые данные, например объекты, массивы, Dates и примитивы",
+      "DOM-узлы, созданные при серверном рендеринге"
+    ],
+    "correctIndex": 2,
+    "explanation": "Результаты серверного load пересекают границу в виде сериализованных данных. Держите дескрипторы запросов и секреты на сервере и возвращайте только обычные формы данных.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 317,
+    "type": "theoretical",
+    "question": "Чем invalidate() отличается от invalidateAll() после мутации?",
+    "options": [
+      "invalidate() перезагружает весь документ с сервера",
+      "invalidateAll() повторно выполняет только load текущей страницы",
+      "invalidate(keyOrUrl) повторно выполняет только load, зависящие от этого ключа или URL; invalidateAll() повторно выполняет каждый активный load",
+      "Они идентичны, и аргумент игнорируется"
+    ],
+    "correctIndex": 2,
+    "explanation": "Точечная инвалидация — эффективный примитив обновления после мутации. invalidateAll() — грубый запасной вариант, когда зависимости неизвестны, ценой повторного запроса всего.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "data-fetching",
+      "navigation"
+    ]
+  },
+  {
+    "id": 318,
+    "type": "theoretical",
+    "question": "Какой fetch должен использовать универсальный load для собственных API-эндпоинтов на сервере и клиенте?",
+    "options": [
+      "Fetch, переданный в load, который передаёт cookie и разрешает внутренние эндпоинты без сетевого перехода на сервере",
+      "Глобальный fetch с жёстко заданным абсолютным origin",
+      "XMLHttpRequest внутри onMount",
+      "Прямой импорт базы данных, общий с +page.js"
+    ],
+    "correctIndex": 0,
+    "explanation": "Единый fetch работает во время SSR, предрендеринга и клиентской навигации. Глобальный fetch не может принять относительный URL на сервере, а импорты базы данных не могут попасть в браузер.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 319,
+    "type": "theoretical",
+    "question": "В чём главная польза запроса данных в load во время SSR, а не в onMount?",
+    "options": [
+      "Запрос в onMount невозможен в SvelteKit",
+      "Данные load автоматически хранятся в localStorage",
+      "Функции load кэшируют результаты навсегда для всех пользователей",
+      "Данные присутствуют в серверно отрендеренном HTML, улучшая первую отрисовку и избегая вспышки загрузки на клиенте"
+    ],
+    "correctIndex": 3,
+    "explanation": "Load при SSR рендерят содержимое в исходный HTML. onMount выполняется только после гидратации, поэтому посетители и краулеры тем временем видят пустую оболочку.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 320,
+    "type": "theoretical",
+    "question": "Что позволяет callback cancel() в enhance сделать обработчику формы до отправки?",
+    "options": [
+      "Принудительно выполнить полную перезагрузку страницы вместо AJAX",
+      "Полностью отменить отправку, например после неудачного диалога подтверждения",
+      "Пропустить серверный action, но всё равно перейти",
+      "Преобразовать тип результата в success"
+    ],
+    "correctIndex": 1,
+    "explanation": "Вызов cancel() в callback отправки enhance останавливает отправку запроса. Без него возврат обработчика результата лишь настраивает то, что происходит после выполнения action.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 321,
+    "type": "theoretical",
+    "question": "Какие типы результата может дать action усиленной формы для callback результата?",
+    "options": [
+      "Только success и failure",
+      "success, failure, redirect и error",
+      "Только HTTP 200 и 500",
+      "pending, loading и complete"
+    ],
+    "correctIndex": 1,
+    "explanation": "Объект результата различает выброшенный error() от возвращённого fail() и от redirect. Обработка только success делает ошибки валидации и редиректы неожиданными.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 322,
+    "type": "theoretical",
+    "question": "Почему input должен иметь атрибут name, чтобы отправка формы без JS достигла form action?",
+    "options": [
+      "SvelteKit читает значения из id элементов, а не из имён",
+      "Enhance встраивает безымянные поля перед отправкой",
+      "Action получает все input независимо от имени",
+      "Безымянные контролы не включаются в отправляемые данные формы, когда браузер выполняет нативный POST"
+    ],
+    "correctIndex": 3,
+    "explanation": "Нативная отправка формы отправляет только успешные именованные контролы. Actions в SvelteKit читают request.formData(), поэтому атрибуты name — часть контракта.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 323,
+    "type": "theoretical",
+    "question": "Почему форме, отправляющейся в action, обычно нужен method='POST' даже с use:enhance?",
+    "options": [
+      "Actions отвечают только на POST; отправки GET обрабатываются как обычная навигация по странице с параметрами запроса",
+      "Enhance автоматически преобразует GET в POST",
+      "POST требуется только для input-ов файлов",
+      "Actions на GET существуют, но устарели"
+    ],
+    "correctIndex": 0,
+    "explanation": "Form actions в SvelteKit — это эндпоинты POST. Форма GET вместо этого управляет load через url.searchParams, что подходит страницам поиска, но не может выполнить actions.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "forms",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 324,
+    "type": "theoretical",
+    "question": "Что происходит, если клиентская валидация проходит, но серверный action возвращает fail(400, { error }) для того же поля?",
+    "options": [
+      "Это игнорируется, потому что клиент уже выполнил валидацию",
+      "Это выбрасывает ошибку и показывает корневой +error.svelte",
+      "Неудача применяется к prop form страницы, как любая другая неудача, поскольку серверная валидация является авторитетной",
+      "Это перенаправляет на страницу ошибки со статусом 400"
+    ],
+    "correctIndex": 2,
+    "explanation": "fail() предназначен для ожидаемых проблем валидации и обновляет состояние form без границы ошибок. Клиентские проверки — только UX; сервер должен повторно валидировать всё, что получает.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling",
+      "forms"
+    ]
+  },
+  {
+    "id": 325,
+    "type": "theoretical",
+    "question": "Почему redirect() в action или load нужно выбрасывать, а не возвращать как значение?",
+    "options": [
+      "Возврат работал бы, но логировал бы предупреждение",
+      "Редиректы — это HTTP-ответы, за которыми браузер следует из JS",
+      "Он выбрасывает специальный управляющий объект Redirect, который SvelteKit перехватывает, чтобы изменить ответ/навигацию",
+      "Выброс запускает +error.svelte с URL редиректа"
+    ],
+    "correctIndex": 2,
+    "explanation": "SvelteKit использует выброшенный сентинел Redirect, чтобы прервать рендеринг. Перехват его широким try/catch без повторного выброса ломает обработку редиректов.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "load-functions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 326,
+    "type": "theoretical",
+    "question": "Какие методы может экспортировать эндпоинт +server.js помимо GET и POST?",
+    "options": [
+      "PUT, PATCH, DELETE, OPTIONS и HEAD обработчики, каждый соответствует своему HTTP-методу",
+      "Только GET и POST; для остальных нужен переписчик фреймворка",
+      "Только GET, POST и общий обработчик",
+      "Методы выводятся из request.method внутри GET"
+    ],
+    "correctIndex": 0,
+    "explanation": "SvelteKit диспетчеризует по имени экспортированного метода. Экспорт только GET означает, что остальные методы не получают обработчика и возвращают ошибочный ответ.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 327,
+    "type": "theoretical",
+    "question": "Что делает helper json() из @sveltejs/kit в эндпоинте?",
+    "options": [
+      "Анализирует JSON-тело запроса за вас",
+      "Валидирует полезную нагрузку по схеме",
+      "Автоматически задаёт заголовки CORS",
+      "Возвращает Response с JSON-телом и типом содержимого application/json"
+    ],
+    "correctIndex": 3,
+    "explanation": "json(data, init) — удобный способ для обычного API-ответа. Анализ request.json() и добавление заголовков CORS остаются вашей ответственностью.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 328,
+    "type": "theoretical",
+    "question": "Почему SvelteKit не добавляет заголовки CORS к ответам эндпоинтов автоматически?",
+    "options": [
+      "Потому что браузеры игнорируют CORS в приложениях SvelteKit",
+      "Политика cross-origin зависит от приложения, поэтому эндпоинты (или хук handle) должны явно задавать Access-Control-Allow-Origin",
+      "Эндпоинты по умолчанию всегда разрешают каждый origin",
+      "CORS настраивается только в настройках адаптера"
+    ],
+    "correctIndex": 1,
+    "explanation": "Без явных заголовков браузер блокирует чтения cross-origin, даже если эндпоинт существует. Разрешительный список origin следует задавать для каждого эндпоинта при ограничивающих origin.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "hooks"
+    ]
+  },
+  {
+    "id": 329,
+    "type": "theoretical",
+    "question": "Что должен возвращать обработчик эндпоинта?",
+    "options": [
+      "Любой обычный объект, который автоматически сериализуется",
+      "Объект Response (напрямую или через helper-ы, например json(), text() или redirect())",
+      "undefined для сигнала пустого 200",
+      "Только строку, которая становится HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "Обработчики должны порождать Response; возврат обычных данных — задача функций load. Возврат ничего проявляется как серверная ошибка.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 330,
+    "type": "theoretical",
+    "question": "Чем resolve(event, { transformPageChunk }) в handle отличается от обычного resolve(event)?",
+    "options": [
+      "Меняет маршрут до сопоставления",
+      "Раньше запрашивает внешние ресурсы",
+      "Отключает SSR для этого запроса",
+      "Позволяет handle перезаписывать потоковые чанки отрендеренного HTML перед отправкой, например вставляя nonce или комментарий"
+    ],
+    "correctIndex": 3,
+    "explanation": "transformPageChunk обрабатывает HTML по мере его потоковой отправки. Границы чанков — детали реализации, поэтому замены должны выдерживать текст, разделённый между чанками.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 331,
+    "type": "theoretical",
+    "question": "Почему event.locals безопасно хранить текущего пользователя в handle?",
+    "options": [
+      "Locals живут в объекте event на запрос, поэтому параллельные пользователи никогда их не разделяют",
+      "Locals хранятся в глобальной переменной, общей для всех запросов",
+      "Locals автоматически сохраняются в базу данных",
+      "Locals отправляются в браузер как cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Каждый запрос получает собственный объект event и locals. Эта изоляция — ровно то, почему загрузка сессии принадлежит handle, а не переменным уровня модуля.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 332,
+    "type": "theoretical",
+    "question": "Что означает возврат undefined из reroute при вызове для URL?",
+    "options": [
+      "Запрос отклоняется с 404",
+      "Вместо этого рендерится корневая страница",
+      "Перезаписи не происходит, и для этого URL продолжается обычное сопоставление маршрутов",
+      "Сопоставление начинается заново только с первого маршрута"
+    ],
+    "correctIndex": 2,
+    "explanation": "Возврат строки перезаписывает pathname для сопоставления; возврат ничего оставляет его без изменений. Это делает условные перезаписи простым охранным условием.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "routing"
+    ]
+  },
+  {
+    "id": 333,
+    "type": "theoretical",
+    "question": "Какой файл хуков экспортирует handleError для ошибок при гидратации и клиентской навигации?",
+    "options": [
+      "src/hooks.server.js",
+      "src/error.client.js",
+      "src/hooks.client.js",
+      "Модульный скрипт +error.svelte"
+    ],
+    "correctIndex": 2,
+    "explanation": "Клиентские ошибки происходят в браузере, поэтому их хук reporting находится на клиенте. Серверный handleError покрывает сбои load и эндпоинтов на сервере.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 334,
+    "type": "theoretical",
+    "question": "Что должен делать handle с результатами resolve(event) при добавлении заголовков безопасности?",
+    "options": [
+      "Await resolve, задать заголовки на возвращённом Response и вернуть тот же Response",
+      "Создать совершенно новый Response, копируя только тело",
+      "Задать заголовки на event.request вместо этого",
+      "Вызвать resolve дважды, по разу на заголовок"
+    ],
+    "correctIndex": 0,
+    "explanation": "Заголовки должны добавляться к фактическому ответу, который будет отправлен. Пересборка Response рискует потерять статус, cookie и поведение потокового тела.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "deployment"
+    ]
+  },
+  {
+    "id": 335,
+    "type": "theoretical",
+    "question": "Почему хуки sequence() должны вызывать предоставленный resolve, а не оригинальный handle напрямую?",
+    "options": [
+      "Чтобы выполнять хуки параллельно, а не по порядку",
+      "Потому что прямые вызовы игнорируются после init",
+      "Это автоматически добавляет заголовки CORS",
+      "Чтобы последующие хуки в цепочке (и их изменения locals/заголовков) всегда оборачивали eventual ответ"
+    ],
+    "correctIndex": 3,
+    "explanation": "sequence компонует функции handle, где каждая оборачивает следующую. Пропуск переданного resolve ломает порядок, locals и оформление заголовков.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 336,
+    "type": "theoretical",
+    "question": "На что влияет конфигурация kit.prerender.entries (например, entries, перечисляющие шаблон маршрута)?",
+    "options": [
+      "Какие файлы копируются в клиентский бандл",
+      "Какие шаблоны маршрутов предрендерер посещает обходом ссылок и явными entries при сборке",
+      "Кэширование SSR в рантайме для каждой страницы",
+      "Какие эндпоинты принимают CORS preflight"
+    ],
+    "correctIndex": 1,
+    "explanation": "Entries предрендеринга засевают обход при сборке. Динамические маршруты по-прежнему нуждаются в обнаруживаемых ссылках или экспорте entries(), чтобы перечислить их конкретные страницы.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "ssr-prerendering",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 337,
+    "type": "theoretical",
+    "question": "Чем entries() в +page.server.js динамического маршрута отличается от обхода ссылок при предрендеринге?",
+    "options": [
+      "Перечисляет URL sitemap только для поисковых движков",
+      "Явно перечисляет конкретные значения параметров для предрендеринга, даже если ни одна страница на них не ссылается",
+      "Вызывается в рантайме на каждый запрос",
+      "Заменяет потребность в prerender=true везде"
+    ],
+    "correctIndex": 1,
+    "explanation": "entries() — детерминированный способ предрендерить динамические маршруты, URL которых нельзя обнаружить обходом. Обход ссылок и entries() дополняют друг друга.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "ssr-prerendering",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 338,
+    "type": "theoretical",
+    "question": "Каков эффект export const prerender = 'auto' на странице, на которую при обходе сборки ничего не ссылается?",
+    "options": [
+      "Принудительно вызывает сбой сборки, пока на неё не сошлются",
+      "Всегда предрендерится как prerender=true",
+      "Отключает SSR для этой страницы",
+      "Может остаться непредрендеренной и вместо этого отдаваться серверным адаптером в рантайме, а не падать при сборке"
+    ],
+    "correctIndex": 3,
+    "explanation": "При 'auto' предрендеринг предпринимается, когда страница достижима, но недостижимость не фатальна. Обычный true строже и делает недостижимые динамические страницы проблемой сборки.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 339,
+    "type": "theoretical",
+    "question": "Какая опция страницы принадлежит только универсальным файлам load (+page.js/+layout.js) или +server.js, а не +page.svelte?",
+    "options": [
+      "prerender, ssr и csr (и trailingSlash) должны экспортироваться из JS/серверных файлов маршрута",
+      "Настройки handleError",
+      "Props компонента",
+      "Результаты form action"
+    ],
+    "correctIndex": 0,
+    "explanation": "Опции страницы читает роутер до рендеринга, поэтому они живут в .js-файлах рядом с компонентом. Экспорт их из +page.svelte не имеет эффекта.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 340,
+    "type": "theoretical",
+    "question": "Что контролирует опция strict в adapter-static?",
+    "options": [
+      "Принудительно ли соблюдаются слэши в конце",
+      "Сжатие статических ресурсов",
+      "Падает ли сборка, когда динамические маршруты не предрендерены и fallback не настроен",
+      "Порт для preview"
+    ],
+    "correctIndex": 2,
+    "explanation": "strict рано показывает ошибки деплоя: динамический маршрут без предрендеринга или fallback даст 404 на статичном хосте. Отключение позволяет сознательно поставлять оболочку SPA.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 341,
+    "type": "theoretical",
+    "question": "Что меняет опция files в конфигурации kit (kit.files)?",
+    "options": [
+      "Только файлы, копируемые в dist",
+      "Обнаружение тестовых файлов для Vitest",
+      "Места, которые SvelteKit сканирует для маршрутов, кода lib, хуков и файлов service worker",
+      "Шаблоны включения при публикации пакетов"
+    ],
+    "correctIndex": 2,
+    "explanation": "kit.files настраивает саму структуру проекта, например перемещение маршрутов из src/routes. Значения по умолчанию следуют стандартной шаблонной разметке.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 342,
+    "type": "theoretical",
+    "question": "Что контролирует kit.env.publicPrefix (по умолчанию PUBLIC_)?",
+    "options": [
+      "Какие переменные окружения открываются клиентскому коду через модули $env",
+      "Какие переменные загружает Vitest",
+      "Префикс для CSS custom properties",
+      "Имена session cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Смена префикса меняет разделение переменных окружения между клиентом и сервером. Секреты никогда не должны ему соответствовать, каково бы ни было его значение.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 343,
+    "type": "theoretical",
+    "question": "В чём разница между $env/dynamic/public (импорт объекта) и $env/static/public в рантайме?",
+    "options": [
+      "Статические public значения обновляются без пересборки",
+      "Dynamic public значения только клиентские, а static только серверные",
+      "Разницы нет; оба уровня времени сборки",
+      "Dynamic public значения читаются из окружения при выполнении серверного кода, а static public значения встраиваются при сборке"
+    ],
+    "correctIndex": 3,
+    "explanation": "Статические импорты запекают значения в бандл; динамические импорты читают process.env в рантайме, поэтому одну сборку можно продвигать между окружениями. Оба открывают только имена с public-префиксом.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 344,
+    "type": "theoretical",
+    "question": "Почему предрендеренная страница может встроить секрет времени сборки, хотя секрет остаётся на сервере в рантайме?",
+    "options": [
+      "Предрендеренные страницы шифруются этим секретом",
+      "Предрендеринг выполняет серверные load при сборке, поэтому всё, что они возвращают, записывается в статичный HTML/JSON",
+      "Сборка автоматически удаляет секреты из вывода",
+      "Статичный хостинг скрывает исходный код страниц от посетителей"
+    ],
+    "correctIndex": 1,
+    "explanation": "Выполнение во время сборки означает, что данные времени сборки становятся публичным выводом. Относитесь к предрендеренному содержимому как к опубликованному, включая секреты.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 345,
+    "type": "theoretical",
+    "question": "Какой класс кодов статуса принимает error(status, body) в SvelteKit?",
+    "options": [
+      "Любой статус, включая 200 для мягких ошибок",
+      "Статусы ошибок от 400 до 599; значения 2xx/3xx отклоняются",
+      "Только 404 и 500",
+      "Только серверные ошибки 5xx"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() моделирует HTTP-ошибки, рендеримые +error.svelte. Успешные исходы принадлежат обычным возвратам, а редиректы — выброшенному redirect().",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling"
+    ]
+  },
+  {
+    "id": 346,
+    "type": "theoretical",
+    "question": "Как action должен обрабатывать выброшенный Redirect внутри try/catch вокруг вызова базы данных?",
+    "options": [
+      "Проглотить его и вернуть fail(500)",
+      "Вручную преобразовать в JSON-ответ",
+      "Дать ему всплыть в +error.svelte как странице ошибки",
+      "Повторно выбросить объекты Redirect (или проверить instanceof), чтобы SvelteKit мог выполнить редирект"
+    ],
+    "correctIndex": 3,
+    "explanation": "Широкие блоки catch — классический способ сломать редиректы. Повторный выброс управляющих объектов из @sveltejs/kit сохраняет работу навигации.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 347,
+    "type": "theoretical",
+    "question": "Что разрешает SameSite=Lax по сравнению с SameSite=Strict для session cookie?",
+    "options": [
+      "Lax разрешает cookie при top-level cross-site GET навигациях (например, переход по ссылке на ваш сайт), Strict никогда не отправляет её cross-site",
+      "Lax отправляет её также при каждом cross-site POST",
+      "Strict только для разработки на localhost",
+      "SameSite не влияет на cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Выбор Lax/Strict обменивает подверженность CSRF на удобство входа по ссылке. Session cookie для POST форм полагаются на то, что Lax по-прежнему отправляет их при same-site запросах.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "deployment"
+    ]
+  },
+  {
+    "id": 348,
+    "type": "theoretical",
+    "question": "Почему нужно ротировать id сессии после входа или смены привилегий?",
+    "options": [
+      "Потому что cookie истекают после одного чтения",
+      "Чтобы изменить атрибут SameSite cookie",
+      "Чтобы аннулировать любой до-входной (возможно закреплённый) id сессии и принудительно задать свежий аутентифицированный идентификатор",
+      "Чтобы locals.user обновился без перезагрузки"
+    ],
+    "correctIndex": 2,
+    "explanation": "Атаки закрепления сессии подсаживают известный id до входа; ротация при аутентификации это побеждает. Выдайте новый id и аннулируйте старую серверную сессию.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "hooks"
+    ]
+  },
+  {
+    "id": 349,
+    "type": "theoretical",
+    "question": "Что возвращает goto() и почему это важно после входа?",
+    "options": [
+      "Немедленно, со строкой целевого URL",
+      "Ничего; он блокирует поток до load",
+      "Промис, разрешающийся, когда навигация завершается, чтобы вызывающие могли await новую страницу перед продолжением",
+      "HTTP Response новой страницы"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ожидание goto позволяет коду упорядочить обновления UI после завершения маршрутизации. Goto без ожидания подходит для кликов, но конкурирует с программной последующей логикой.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 350,
+    "type": "theoretical",
+    "question": "Что делает data-sveltekit-preload-code='viewport' на ссылке иначе, чем предзагрузка данных при наведении по умолчанию?",
+    "options": [
+      "Предзагружает JavaScript-код маршрута, когда ссылка входит в область просмотра, а не ждёт наведения",
+      "Предзагружает данные для каждой ссылки на странице",
+      "Отключает code splitting для этой страницы",
+      "Запрашивает HTML страницы для краулеров"
+    ],
+    "correctIndex": 0,
+    "explanation": "Предзагрузка кода прогревает кэш чанков; предзагрузка данных дополнительно выполняет функции load. Предзагрузка кода по viewport подходит меню навигации, видимым сразу.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 351,
+    "type": "practical",
+    "question": "Код: маршрут src/routes/docs/<matcher> буквально — src/routes/docs/[page=positive]/+page.svelte, а src/params/positive.js экспортирует match = (p) => /^\\d+$/.test(p). Посещение /docs/abc делает что?",
+    "options": [
+      "Совпадает с params.page='abc', потому что матчеры влияют только на типы",
+      "Совпадает и выбрасывает ошибку валидации",
+      "Перенаправляет на /docs/1",
+      "Не совпадает с этим маршрутом, поэтому переходит к другим маршрутам или к 404"
+    ],
+    "correctIndex": 3,
+    "explanation": "Матчер ограничивает совпадение в рантайме. Нечисловые сегменты просто не являются этим маршрутом — так одна форма может диспетчеризоваться на разные страницы.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 352,
+    "type": "practical",
+    "question": "Файлы: src/routes/(shop)/cart/+page.svelte и src/routes/(shop)/+layout.svelte, плюс корневой +layout.svelte. Посещение /cart рендерит layout магазина внутри корневого layout, при этом URL...",
+    "options": [
+      "'/ (shop)/cart'",
+      "pathname '/cart' (имя группы никогда не появляется)",
+      "'/shop/cart'",
+      "'/cart' только после редиректа"
+    ],
+    "correctIndex": 1,
+    "explanation": "Группы организуют файлы, не входя в URL. Вложенные layout по-прежнему применяются по родословной каталогов, включая папку группы.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 353,
+    "type": "practical",
+    "question": "Фрагмент в +page.svelte (Svelte 5): let { data } = $props(); используется data.user.name, но +page.server.js возвращает { user: null } для анонимных посетителей. Рендеринг анонимной страницы...",
+    "options": [
+      "Data prop равен undefined, поэтому компонент никогда не рендерится",
+      "Выбрасывает в рантайме при чтении name у null, если не защищено",
+      "SvelteKit подставляет пустой объект user",
+      "TypeScript удаляет доступ при сборке"
+    ],
+    "correctIndex": 1,
+    "explanation": "Данные load сериализуются точно как возвращены; null остаётся null. Защищайте nullable поля в разметке или нормализуйте их в load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 354,
+    "type": "practical",
+    "question": "Код: export async function load({ parent, fetch }) { const { token } = await parent(); return fetch('/api/me', { headers: { authorization: token } }).then(r => r.json()); } где layout load возвращает { token }. Load страницы получает token, потому что...",
+    "options": [
+      "fetch автоматически вставляет данные parent",
+      "locals объединяются в parent()",
+      "Load страницы импортирует файл load layout",
+      "parent() объединяет load layout над страницей"
+    ],
+    "correctIndex": 3,
+    "explanation": "parent() — явный канал данных layout в load страниц. Пересылка авторизации здесь остаётся серверной, потому что этот load — серверный load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 355,
+    "type": "practical",
+    "question": "Код: <a href='/reports' data-sveltekit-preload-data='tap'>. Когда начинается предзагрузка данных reports?",
+    "options": [
+      "При тапе/клике по ссылке, до завершения навигации",
+      "При загрузке страницы для каждой такой ссылки",
+      "Когда ссылка входит в область просмотра",
+      "Никогда; tap отключает предзагрузку"
+    ],
+    "correctIndex": 0,
+    "explanation": "preload-data='tap' предназначен для сенсорных сценариев, где наведения не существует. Предзагрузка по наведению по умолчанию никогда не сработала бы на таких устройствах.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 356,
+    "type": "practical",
+    "question": "Код: let { data } = $props(); в +layout.svelte, а соседний +layout.server.js возвращает { title: 'Admin' }. Заголовок layout, использующий data.title, рендерит...",
+    "options": [
+      "'undefined', потому что data течёт только в страницы",
+      "Вместо этого title страницы",
+      "'Admin', из load layout, объединённого в data prop layout",
+      "Только после клиентской навигации"
+    ],
+    "correctIndex": 2,
+    "explanation": "Load layout питают напрямую собственный компонент layout. Дочерние страницы также наследуют те же значения через объединённую цепочку данных.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 357,
+    "type": "practical",
+    "question": "Фрагмент: export const actions = { delete: async ({ request, cookies }) => { const d = await request.formData(); const id = d.get('id'); /* ... */ } }, и форма отправляется на ?/delete со скрытым input name='id' value='7'. Action видит id как...",
+    "options": [
+      "7 (число), автоматически распознанное",
+      "undefined, потому что скрытые input не отправляются",
+      "'7' (строка из FormData)",
+      "Объект File"
+    ],
+    "correctIndex": 2,
+    "explanation": "Значения FormData — строки или файлы; разбор чисел — ваша задача. Скрытые именованные input отправляются как любой другой успешный контрол.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 358,
+    "type": "practical",
+    "question": "Код: use:enhance={({ cancel, formData }) => { if (!confirm('Delete?')) { cancel(); return; } }} на форме удаления. Пользователь нажимает Cancel в confirm; action...",
+    "options": [
+      "Никогда не выполняется; запрос не отправляется",
+      "Выполняется, но его результат отбрасывается",
+      "Выполняется с пустым formData",
+      "Выполняется и перенаправляет на ту же страницу"
+    ],
+    "correctIndex": 0,
+    "explanation": "cancel() прерывает отправку до любого fetch или навигации. Это поддерживаемое место для диалогов подтверждения в усиленных формах.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 359,
+    "type": "practical",
+    "question": "Фрагмент: <form method='POST' action='?/save' use:enhance>, где save возвращает { saved: true }, а страница читает form?.saved. Без JavaScript отправка показывает saved, потому что...",
+    "options": [
+      "Enhance полифиллится браузером",
+      "Action выполняется дважды, по разу на каждый режим",
+      "SvelteKit отдаёт кэшированную страницу успеха",
+      "Браузер выполняет обычный POST и получает перерендеренную страницу с данными form"
+    ],
+    "correctIndex": 3,
+    "explanation": "Прогрессивное улучшение означает, что обычный путь POST должен работать сам по себе. Enhance лишь перехватывает ту же отправку, чтобы избежать полной перезагрузки.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 360,
+    "type": "practical",
+    "question": "Код в +server.js: export async function DELETE({ params }) { return new Response(null, { status: 204 }); } по адресу /api/items/[id]. Клиентский DELETE-запрос получает...",
+    "options": [
+      "200 с JSON { deleted: true }",
+      "204 No Content с пустым телом",
+      "405, потому что DELETE нужен form action",
+      "Редирект на страницу items"
+    ],
+    "correctIndex": 1,
+    "explanation": "Эндпоинты могут возвращать любой Response, включая пустой 204. Статус и тело полностью на выбор обработчика.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 361,
+    "type": "practical",
+    "question": "Код: export function GET() { return json({ ok: true }, { headers: { 'x-app': 'v1' } }); } в +server.js. Каждый GET-ответ несёт...",
+    "options": [
+      "заголовок только при серверном рендере",
+      "JSON-тело плюс заголовок x-app: v1",
+      "дополнительно автоматически заголовки CORS",
+      "Set-Cookie для x-app"
+    ],
+    "correctIndex": 1,
+    "explanation": "Аргумент init у json() передаётся в конструктор Response. CORS не добавляется, пока вы сами не зададите эти заголовки.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 362,
+    "type": "practical",
+    "question": "Фрагмент в hooks.server.js: export async function handle({ event, resolve }) { const res = await resolve(event); res.headers.append('set-cookie', 'seen=1; Path=/'); return res; } Эффект на ответы...",
+    "options": [
+      "Падает, потому что эндпоинты не могут задавать cookie в handle",
+      "Задаёт cookie только на редиректах",
+      "Заменяет любой Set-Cookie от cookies.set",
+      "Добавляет заголовок cookie seen=1 к ответам страниц (вручную, минуя API cookies)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Добавление сырых заголовков Set-Cookie работает, но обходит сериализацию cookie в SvelteKit. Предпочитайте event.cookies.set в load/actions/эндпоинтах ради правильных атрибутов.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 363,
+    "type": "practical",
+    "question": "Код: export function reroute({ url }) { if (url.pathname.startsWith('/legacy/')) return '/modern' + url.pathname.slice(8); } Посещение /legacy/blog/hello совпадает с маршрутом...",
+    "options": [
+      "/modern/blog/hello",
+      "/legacy/blog/hello (без изменений)",
+      "/modern (перезапись корня в стиле запроса)",
+      "404, потому что reroute не может сохранять суффиксы"
+    ],
+    "correctIndex": 0,
+    "explanation": "reroute возвращает pathname, используемый для сопоставления, вместе с суффиксом. Видимый URL в адресной строке остаётся /legacy/blog/hello, пока его не изменит навигация.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "routing"
+    ]
+  },
+  {
+    "id": 364,
+    "type": "practical",
+    "question": "Фрагмент: const res = await resolve(event, { transformPageChunk: ({ html }) => html.replace('<!--app-->', '<!--app v2-->') }); в handle. Посетители получают...",
+    "options": [
+      "Ошибку сборки, потому что чанки запечатаны",
+      "Замену только в view-source после гидратации",
+      "HTML с заменённым плейсхолдером, применённым к каждому потоковому чанку",
+      "Двойную замену для каждого чанка"
+    ],
+    "correctIndex": 2,
+    "explanation": "transformPageChunk перезаписывает чанки отрендеренного HTML; плейсхолдер, присутствующий в одном чанке, заменяется один раз. Шаблоны, склонные к разделению, требуют осторожности.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 365,
+    "type": "practical",
+    "question": "Код: export const prerender = true; в src/routes/api/feed/+server.js GET-обработчике, возвращающем fetch('https://news.example/rss').text(). При сборке эндпоинт...",
+    "options": [
+      "Выполняется на каждый запрос как обычный SSR",
+      "Падает, потому что эндпоинты не могут предрендериться",
+      "Запрашивается один раз и записывается как статичный файл; запросы в рантайме отдают этот снимок",
+      "Вызывается краулерами во время обхода"
+    ],
+    "correctIndex": 2,
+    "explanation": "Предрендеряемые GET-эндпоинты становятся статичными ответами. Свежесть ленты тогда зависит от частоты пересборки, а не от времени запроса.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "api-endpoints",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 366,
+    "type": "practical",
+    "question": "Конфигурация: kit: { prerender: { entries: ['/about', '/blog/[slug]'] } } со страницей [slug], у которой отсутствует экспорт entries(). Динамические страницы slug...",
+    "options": [
+      "Нельзя обнаружить для этих slug, если на них не сослаться при обходе, поэтому предрендерер может предупредить/упасть для них",
+      "Генерируются автоматически для slug 1..100",
+      "Копируют запись /about на каждый slug",
+      "В рантайме на статичном хостинге откатываются к CSR"
+    ],
+    "correctIndex": 0,
+    "explanation": "Явные entries и экспорты entries() — это то, как перечисляются конкретные динамические URL. Одни скобочные шаблоны не изобретают значения параметров.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 367,
+    "type": "practical",
+    "question": "Код: import { PUBLIC_API_URL } from '$env/static/public'; при unset PUBLIC_API_URL в production-сборке. Значение импорта...",
+    "options": [
+      "Поиск в process.env в рантайме на каждый запрос",
+      "Ошибка сборки во всех конфигурациях",
+      "Строка 'PUBLIC_API_URL'",
+      "undefined при сборке (и страница должна это обрабатывать)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Статические public значения встраиваются из окружения сборки; отсутствующие — undefined, а не перечитываются позже. Валидируйте обязательные env рано или используйте динамические модули для значений рантайма.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 368,
+    "type": "practical",
+    "question": "Фрагмент: export const ssr = false; export const prerender = 'auto'; на странице, связанной с главной. При сборке предрендерер...",
+    "options": [
+      "Падает сборку, потому что ssr=false запрещает предрендеринг",
+      "Может предрендерить для неё пустую оболочку SPA, которая гидратируется на клиенте",
+      "Обходит и рендерит полный HTML без JS",
+      "Отдаёт её только через адаптер Node"
+    ],
+    "correctIndex": 1,
+    "explanation": "ssr=false плюс предрендеринг даёт статичную оболочку; содержимое рендерится после загрузки JS. Это классическая настройка SPA с её компромиссом для SEO.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering",
+      "adapters"
+    ]
+  },
+  {
+    "id": 369,
+    "type": "practical",
+    "question": "Код: try { await db.save(x); } catch (e) { throw error(502, 'Save failed'); } в action, затем страница перехватывает через +error.svelte. Результат action, видимый use:enhance, —...",
+    "options": [
+      "result.type === 'failure', как у fail()",
+      "result.type === 'error' со статусом 502",
+      "Успешный результат с null данными",
+      "Клиентское исключение"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() создаёт результат ошибки (и страницу ошибки без enhance), отличный от результата неудачи валидации у fail(). Видимость сообщения следует обычным правилам ошибок.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 370,
+    "type": "practical",
+    "question": "Фрагмент: export async function load({ cookies }) { const id = cookies.get('prefs'); return { prefs: id ? JSON.parse(id) : {} }; } cookies.get возвращает...",
+    "options": [
+      "Автоматически разобранный объект",
+      "Все cookie как массив",
+      "Сырой заголовок Set-Cookie",
+      "Декодированную строковое значение cookie, или undefined при отсутствии"
+    ],
+    "correctIndex": 3,
+    "explanation": "cookies.get возвращает одну декодированную строку. Разбор и валидация её содержимого — ответственность приложения.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 371,
+    "type": "practical",
+    "question": "Конфигурация: adapter-static с fallback 'index.html' и strict false; пользователь по глубокой ссылке заходит на /users/42, где users/[id] — динамический SSR. На статичном хосте запрос...",
+    "options": [
+      "Отдаёт fallback-оболочку, затем управление берёт клиентская маршрутизация",
+      "Возвращает жёсткий 404 от хоста",
+      "Автоматически выполняет серверный load на edge",
+      "Перенаправляет на /users"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fallback превращает неизвестные пути в оболочку SPA. Поэтому данные load после гидратации должны работать на клиенте или против внешнего API.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 372,
+    "type": "practical",
+    "question": "Фрагмент Vitest: import { load } from './+page.server.js'; vi.mock('$env/dynamic/private', () => ({ env: { KEY: 'test' } })); Что глушится и почему?",
+    "options": [
+      "Драйвер базы данных, чтобы избежать сети в CI",
+      "Браузер Playwright",
+      "Модуль env SvelteKit, потому что модульные тесты не выполняются внутри серверного контекста SvelteKit",
+      "Fetch, используемый только браузером"
+    ],
+    "correctIndex": 2,
+    "explanation": "Модули env разрешают плагины SvelteKit/Vite. Их мокание изолирует чистую логику load от конфигурации деплоя.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 373,
+    "type": "practical",
+    "question": "Фрагмент конфигурации Playwright: use: { baseURL: 'http://localhost:4173' } с командой webServer 'npm run build && npm run preview'. Тесты, вызывающие page.goto('/login'), попадают в...",
+    "options": [
+      "Dev-сервер Vite на порту 5173",
+      "Задеплойный staging URL",
+      "Production preview-сервер на порту 4173",
+      "Сервер сборки adapter-node"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preview отдаёт построенное приложение, ближе к production, чем dev. baseURL обеспечивает работу вызовов goto относительно маршрута против него.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "deployment"
+    ]
+  },
+  {
+    "id": 374,
+    "type": "practical",
+    "question": "Код: type Params = import('./$types').RouteParams; в src/routes/blog/[slug]/+page.server.js, используемый для load({ params }: { params: Params }). params.slug типизирован как...",
+    "options": [
+      "string, выведенный из имени сегмента [slug]",
+      "number, потому что slug кажутся числовыми",
+      "{ slug: string } — вложенный объект",
+      "unknown, требующий приведения"
+    ],
+    "correctIndex": 0,
+    "explanation": "Сгенерированный RouteParams отражает имена сегментов маршрута. Он не сужает значения дальше string (матчеры не меняют тип TS).",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "routing"
+    ]
+  },
+  {
+    "id": 375,
+    "type": "practical",
+    "question": "app.d.ts: interface Error { message: string; code: string } внутри declare namespace App. Где появляется этот тип?",
+    "options": [
+      "Только в документации типа возврата handleError",
+      "В типе возврата cookies.get",
+      "Нигде; App.Error игнорируется",
+      "В $page.error и props +error.svelte, поэтому error.code типизирован"
+    ],
+    "correctIndex": 3,
+    "explanation": "Настройка App.Error формирует контракт тела ошибки в load, эндпоинтах и страницах ошибок. Держите его в синхронности с тем, что возвращает handleError.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 376,
+    "type": "practical",
+    "question": "Код: await goto('/dashboard', { replaceState: true }) после отправки входа. URL входа в истории...",
+    "options": [
+      "Сохраняется под dashboard в истории",
+      "Заменяется на /dashboard, поэтому Back не возвращает к форме входа",
+      "Удаляется из серверной сессии",
+      "Используется как цель редиректа при обновлении"
+    ],
+    "correctIndex": 1,
+    "explanation": "replaceState меняет текущую запись истории вместо добавления новой. Это стандартный выбор навигации после входа/отправки.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "forms"
+    ]
+  },
+  {
+    "id": 377,
+    "type": "practical",
+    "question": "Фрагмент: <a href='/slow' data-sveltekit-preload-code='off'> на ссылке задерживаются курсором на десктопе. SvelteKit всё равно будет...",
+    "options": [
+      "Никогда не загружать JS-чанк маршрута",
+      "Выполнять load медленного маршрута при навигации по клику, просто без предзагрузки кода по наведению",
+      "Запрашивать HTML страницы с полной перезагрузкой",
+      "Полностью пропускать его функции load"
+    ],
+    "correctIndex": 1,
+    "explanation": "preload-code='off' отключает только предзагрузку JS-чанка. Клик по-прежнему выполняет обычную клиентскую навигацию и загрузку данных.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 378,
+    "type": "practical",
+    "question": "Код: export async function load({ fetch, signal }) { const r = await fetch('/api/x', { signal }); return { x: await r.json() }; } Пользователь уходит посреди fetch. Исход r.json()...",
+    "options": [
+      "Возвращает частичный JSON для старой страницы",
+      "Автоматически повторяется на новой странице",
+      "Выбрасывает error(404) в +error.svelte",
+      "Fetch отклоняется с AbortError, который SvelteKit обрабатывает как отменённую навигацию"
+    ],
+    "correctIndex": 3,
+    "explanation": "Пропуск signal load дальше позволяет отмене распространяться. SvelteKit тихо обрабатывает прерванные load вытесненных навигаций.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "navigation"
+    ]
+  },
+  {
+    "id": 379,
+    "type": "practical",
+    "question": "Код: depends('app:theme'); export const load = () => ({ theme: 'dark' }); в корневом +layout.js, и компонент вызывает invalidate('app:theme'). Эффект...",
+    "options": [
+      "Load корневого layout повторно выполняется, и обновление theme распространяется на страницы",
+      "Повторно выполняются только load страниц",
+      "Перезагружается весь документ",
+      "Ничего, depends работает только в load страниц"
+    ],
+    "correctIndex": 0,
+    "explanation": "depends() работает и в load layout. Точечная инвалидация повторно выполняет ровно те load, которые объявили этот ключ.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 380,
+    "type": "practical",
+    "question": "Фрагмент: const { data } = await parent(); в +layout.server.js в корневом маршруте. parent() разрешается в...",
+    "options": [
+      "Данные load страницы (дочерний над родителем)",
+      "locals, объединённые с cookie",
+      "Пустой объект, поскольку над корневым layout нет layout",
+      "Выброшенную ошибку, требующую try/catch"
+    ],
+    "correctIndex": 2,
+    "explanation": "У корня нет предков, поэтому данные parent пусты. Вызов parent() там безвреден, но бессмыслен.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 381,
+    "type": "practical",
+    "question": "Код: <form method='GET' action='/search'><input name='q'></form>, отправленная с q=hats в браузере без JS. Load страницы поиска видит...",
+    "options": [
+      "request.formData().get('q')",
+      "Отсутствие q, потому что GET-формам нужен enhance",
+      "url.searchParams.get('q') === 'hats'",
+      "Prop form от action"
+    ],
+    "correctIndex": 2,
+    "explanation": "GET-формы выполняют навигацию со строками запроса; load читают их из url. Actions только POST, поэтому GET-поиск принадлежит load, а не actions.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "forms",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 382,
+    "type": "practical",
+    "question": "Код: const tags = data.getAll('tag'); data — FormData от чекбоксов с именем 'tag', ни один не отмечен. tags равен...",
+    "options": [
+      "Пустому массиву",
+      "[null]",
+      "undefined",
+      "[''] с одной пустой строкой"
+    ],
+    "correctIndex": 0,
+    "explanation": "getAll возвращает [] при отсутствии совпадений. Защищайтесь проверками длины, а не предположениями о истинности.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 383,
+    "type": "practical",
+    "question": "Фрагмент: if (result.type === 'redirect') await goto(result.location); внутри кастомного обработчика результата enhance, который также вызывает update(). Лучшая практика...",
+    "options": [
+      "Всегда вызывать update() перед goto",
+      "Преобразовывать редирект в результат неудачи",
+      "Вызывать applyAction дважды для надёжности",
+      "Дать обработке по умолчанию выполнить редирект; вызывать update() только для результатов success/failure, которые вы обрабатываете"
+    ],
+    "correctIndex": 3,
+    "explanation": "applyAction уже реализует навигацию редиректа. Кастомные обработчики не должны бороться с ним ручным goto после update().",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 384,
+    "type": "practical",
+    "question": "Код: export const actions = { default: async () => { redirect(303, '/done'); } }, но выбрасывающая строка внутри try { ... } catch { return fail(400, { error: 'x' }); }. Пользователь отправляет валидные данные...",
+    "options": [
+      "Редирект выигрывает, потому что выбрасывается первым",
+      "Редирект также попадает в catch и становится неудачей, пока Redirect не будет повторно выброшен",
+      "SvelteKit разворачивает его до выполнения catch",
+      "Блок try пропускается для редиректов"
+    ],
+    "correctIndex": 1,
+    "explanation": "Redirect — выбрасываемый управляющий объект; небрежные catch его глотают. Повторно выбрасывайте instanceof Redirect (или давайте helper-ам kit проходить насквозь).",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 385,
+    "type": "practical",
+    "question": "Фрагмент эндпоинта: export function GET({ request }) { return text(request.headers.get('accept-language') ?? 'en'); } с импортом text из '@sveltejs/kit'. Тип содержимого ответа...",
+    "options": [
+      "application/json автоматически",
+      "text/plain (если вы не переопределите заголовки)",
+      "text/html как у страницы",
+      "На основе заголовка Accept"
+    ],
+    "correctIndex": 1,
+    "explanation": "text() задаёт тип содержимого обычного текста. Выбор ответов HTML или JSON явен через helper-ы или ручные заголовки.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 386,
+    "type": "practical",
+    "question": "Код: export async function PUT({ request }) { const b = await request.json(); ... } Клиент отправляет PUT на маршрут, экспортирующий только GET и POST. SvelteKit отвечает...",
+    "options": [
+      "404, потому что маршрут не существует",
+      "Выполняет POST как запасной вариант",
+      "501 Not Implemented",
+      "405 Method Not Allowed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Отсутствующие обработчики методов дают 405 для известных маршрутов. 404 зарезервирован за несовпавшими путями.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 387,
+    "type": "practical",
+    "question": "Фрагмент в load +page.server.js: setHeaders({ 'cache-control': 'public, max-age=60' }). Это задаёт заголовки на...",
+    "options": [
+      "Ответ документа для рендера этой страницы",
+      "Каждый статичный ресурс навсегда",
+      "Только подзапросы fetch()",
+      "Кэш клиентского роутера"
+    ],
+    "correctIndex": 0,
+    "explanation": "setHeaders помечает текущий ответ. Кэширование CDN затем применяется к этому ответу при соблюдении правил адаптера/хоста.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 388,
+    "type": "practical",
+    "question": "Код: cookies.set('theme', 'dark', { path: '/', maxAge: 60 * 60 * 24, sameSite: 'lax' }); в серверном load. Браузер хранит theme для...",
+    "options": [
+      "Пока браузер не закроется (session cookie)",
+      "Навсегда, пока не удалят",
+      "Одного дня, для путей под /, отправляется при top-level cross-site GET",
+      "Только на страницах https, потому что secure по умолчанию включён"
+    ],
+    "correctIndex": 2,
+    "explanation": "maxAge (в секундах) делает её постоянной; без secure она может путешествовать и по http. Path и SameSite определяют, где она отправляется.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 389,
+    "type": "practical",
+    "question": "Код: const session = cookies.get('session'); const user = session ? await db.userBySession(session) : null; event.locals.user = user; в handle, затем load читает locals.user. Для анонимных посетителей locals.user равен...",
+    "options": [
+      "undefined, потому что handle возвращается рано",
+      "Выброшенной ошибке от поиска в db",
+      "null, явно заданному для каждого запроса",
+      "Кэшированному пользователю предыдущего посетителя"
+    ],
+    "correctIndex": 2,
+    "explanation": "Задание locals на каждом пути кода избегает утечки устаревшей идентичности. Кэши уровня модуля без ключей — опасность утечки между пользователями.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 390,
+    "type": "practical",
+    "question": "Конфигурация: kit: { csrf: { checkOrigin: true } } и cross-site POST-форма в action. SvelteKit отвечает...",
+    "options": [
+      "403 Forbidden, потому что Origin не совпадает с Host",
+      "Выполняет action с предупреждением",
+      "Перенаправляет на /403",
+      "Требует только заголовок Referer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Проверка Origin по умолчанию блокирует классические CSRF POST-формы. Легитимные cross-origin POST-формы нуждаются в явной конфигурации origin/доверенного прокси.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 391,
+    "type": "practical",
+    "question": "Фрагмент: kit: { files: { hooks: { server: 'src/server/hooks.server.js' } } } Эффект...",
+    "options": [
+      "Перемещает все маршруты под src/server",
+      "Отключает хуки по умолчанию",
+      "Меняет обнаружение тестов",
+      "Хуки загружаются с кастомного пути вместо src/hooks.server.js"
+    ],
+    "correctIndex": 3,
+    "explanation": "kit.files перенацеливает входные файлы фреймворка. Все, кто импортирует хуки относительно, должны согласованно использовать новое место.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "hooks"
+    ]
+  },
+  {
+    "id": 392,
+    "type": "practical",
+    "question": "Код: import { env } from '$env/dynamic/public'; console.log(Object.keys(env)) в серверном load при заданных PUBLIC_X=1 и SECRET=2. В залогированных ключах есть...",
+    "options": [
+      "И PUBLIC_X, и SECRET",
+      "Только PUBLIC_X (плюс любые другие переменные PUBLIC_)",
+      "Все ключи process.env",
+      "Ни одного; dynamic public только клиентский"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dynamic public открывает только переменные с public-префиксом в рантайме, даже серверному коду. Приватные значения принадлежат $env/dynamic/private.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 393,
+    "type": "practical",
+    "question": "Фрагмент сборки: export const prerender = true; в +layout.js в корне, и дочерний load +page.server.js возвращает { secret: process.env.TOKEN }, используемый только для вызова внутреннего API. Предрендеренные файлы содержат...",
+    "options": [
+      "Никакого секрета, потому что предрендеринг удаляет серверные возвраты",
+      "То, что возвращает load, потому что вывод предрендеринга — опубликованное статичное содержимое",
+      "Только хэш TOKEN",
+      "Секрет только внутри __data.json, никогда в HTML"
+    ],
+    "correctIndex": 1,
+    "explanation": "Запросы данных предрендеринга — статичные файлы, как любой ресурс страницы. Возвращайте только публично безопасные данные из предрендерящихся load.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 394,
+    "type": "practical",
+    "question": "Код: throw error(418, { message: 'Teapot', hint: 'try coffee' }) в load, при этом +error.svelte делает let { status, error } = $props(). error.hint доступен...",
+    "options": [
+      "Удаляется; выживает только message",
+      "Как отдельный prop с именем hint",
+      "Только виден в разработке",
+      "Доступен (кастомное тело проходит насквозь), типизирован по App.Error при настройке"
+    ],
+    "correctIndex": 3,
+    "explanation": "Тела error() передают кастомные поля компоненту ошибки. Production очищает неожиданные сообщения исключений, а не намеренные тела error().",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "typescript"
+    ]
+  },
+  {
+    "id": 395,
+    "type": "practical",
+    "question": "Фрагмент: <input id='email' type='email' required bind:value={email}> без окружающего label в форме. Проблема доступности...",
+    "options": [
+      "Контрол не имеет доступного имени от label, поэтому вспомогательные технологии объявляют его плохо",
+      "Bind:value падает без label",
+      "Форма не может отправиться в SvelteKit",
+      "type=email недействителен без onMount"
+    ],
+    "correctIndex": 0,
+    "explanation": "Label (с for/id или обёрткой) дают доступное имя. На это же полагается Playwright getByLabel.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "testing"
+    ]
+  },
+  {
+    "id": 396,
+    "type": "practical",
+    "question": "Код: adapter: adapter({ fallback: '200.html', strict: false }) из adapter-static, приложение использует страницу [id], полагающуюся на запрос к DB в серверном load. Глубокая ссылка /items/9 на статичном хосте...",
+    "options": [
+      "Выполняет серверный load в мини-рантайме Node",
+      "Возвращает 500 от статичного хоста",
+      "Отдаёт оболочку; серверный load с DB не может выполниться, поэтому данные должны приходить после гидратации или внешнего API",
+      "Автоматически предрендерит id 9 при сборке"
+    ],
+    "correctIndex": 2,
+    "explanation": "Статичный хостинг не имеет серверного рантайма. Адаптеры web-worker/edge — отдельные выборы с собственными ограничениями API.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 397,
+    "type": "practical",
+    "question": "Фрагмент CI: npm run check && npx vitest run && npm run build && npx playwright test. Сбой в svelte-check блокирует...",
+    "options": [
+      "Только шаг Playwright",
+      "Ничего; check в CI лишь рекомендательный",
+      "Пайплайн до выполнения шагов тестов/деплоя",
+      "Деплой, но не тесты"
+    ],
+    "correctIndex": 2,
+    "explanation": "Цепочечные команды останавливаются при сбое. Ошибки типов трактуются как сбои гейта сборки по месту в цепочке.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 398,
+    "type": "practical",
+    "question": "Код: const data = await load({ params, fetch: fetched, url, parent: async () => ({}) } satisfies PageServerLoad event shape...) при vi.fn fetch, разрешающемся в { ok: false, status: 500, json: async () => ({}) }. Load, вызывающий error(502) при !ok...",
+    "options": [
+      "Выбрасывает 502 HttpError, который тест может проверить через rejects.toThrow / проверку статуса",
+      "Возвращает JSON-тело как данные",
+      "Глотается моком",
+      "Становится состоянием формы fail(502)"
+    ],
+    "correctIndex": 0,
+    "explanation": "error() выбрасывает; модульные тесты проверяют выброс. fail() существует только в actions и вместо этого возвращает состояние формы.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "testing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 399,
+    "type": "practical",
+    "question": "Фрагмент: import type { Actions } from './$types'; const actions = { default: async () => fail(400, { e: 1 }) } satisfies Actions; Тип prop form страницы включает...",
+    "options": [
+      "Только тип успеха default action",
+      "PageData плюс locals",
+      "string, потому что payload-ы fail нетипизированы",
+      "Объединение возвратов успеха и payload-ов fail() от всех actions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Вывод ActionData объединяет формы возвратов actions, делая form?.error типизированным. satisfies Actions проверяет форму, не расширяя её.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 400,
+    "type": "practical",
+    "question": "Код: const { page } = await import('$app/state'); $effect(() => { document.title = page.url.pathname; }); в Svelte 5. При навигации эффект title...",
+    "options": [
+      "Выполняется только один раз, как onMount",
+      "Повторно выполняется, потому что page.url — реактивное состояние из $app/state",
+      "Повторно выполняется только при полной перезагрузке",
+      "Выбрасывает, потому что $app/state нужны сторы Svelte 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "Приложения Svelte 5 могут читать реактивный объект page из $app/state. Эффекты, отслеживающие pathname, повторно выполняются при сменах маршрута.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "typescript"
+    ]
+  },
+  {
+    "id": 401,
+    "type": "theoretical",
+    "question": "Что в конфигурации контролирует регистрацию service worker SvelteKit?",
+    "options": [
+      "Тег <link rel='serviceworker'>",
+      "Только плагин PWA",
+      "kit.serviceWorker.register (по умолчанию true), при этом worker находится в src/service-worker.js",
+      "Только заголовки деплоя"
+    ],
+    "correctIndex": 2,
+    "explanation": "SvelteKit собирает и регистрирует src/service-worker.js при его наличии. Его жизненный цикл (install/activate/fetch) — стандартное поведение веб-платформы.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 402,
+    "type": "theoretical",
+    "question": "Что настраивают kit.version.name и kit.version.pollInterval?",
+    "options": [
+      "Маркер версии, встроенный в вывод сборки, и как часто клиент опрашивает более новый деплой",
+      "Диапазон версии движка Node",
+      "Версионирование session cookie",
+      "Cache-Control для статичных ресурсов"
+    ],
+    "correctIndex": 0,
+    "explanation": "Опрос версии позволяет долгоживущим вкладкам обнаруживать новые деплои и безопасно перезагружать чанки. Интервал опроса обменивает свежесть на объём запросов.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 403,
+    "type": "theoretical",
+    "question": "Что настраивает kit.csp?",
+    "options": [
+      "Значения по умолчанию SameSite для cookie",
+      "Разрешённые origin для CORS",
+      "Флаги строгости TypeScript",
+      "Директивы Content-Security-Policy (и режим report-only), вставляемые в ответы"
+    ],
+    "correctIndex": 3,
+    "explanation": "CSP выставляется на каждый ответ, если не настроено иное, с nonce для инлайн-скриптов. Ограничивающие политики должны разрешать ваши скрипты и стили.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 404,
+    "type": "theoretical",
+    "question": "Какая конфигурация задаёт внешне видимый origin, которому adapter-node доверяет для проверок origin форм за прокси?",
+    "options": [
+      "Только kit.csrf.checkOrigin = false",
+      "Переменная окружения ORIGIN (и обработка forwarded-заголовков), соответствующая публичному URL",
+      "Одного заголовка Host достаточно",
+      "Префикс env PUBLIC_ORIGIN"
+    ],
+    "correctIndex": 1,
+    "explanation": "adapter-node реконструирует origin запроса; ORIGIN его закрепляет, чтобы сравнения checkOrigin проходили за TLS-терминирующими прокси.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "sveltekit-config",
+      "form-actions",
+      "deployment"
+    ]
+  },
+  {
+    "id": 405,
+    "type": "theoretical",
+    "question": "Что настраивает paths.assets, но не paths.base?",
+    "options": [
+      "Базовый путь роутера",
+      "Префикс CDN/базового URL для неизменяемых статичных ресурсов, отдельный от URL-пути приложения",
+      "Префикс API-эндпоинтов",
+      "Каталог вывода сборки"
+    ],
+    "correctIndex": 1,
+    "explanation": "assets разделяет доставку статики и маршрутизацию страниц, что полезно с CDN. base по-прежнему контролирует, где само приложение отдаётся.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 406,
+    "type": "theoretical",
+    "question": "В чём назначение плейсхолдеров %sveltekit.head% и %sveltekit.body% в src/app.html?",
+    "options": [
+      "Плейсхолдеры, заменяемые только в production-сборках",
+      "Слоты для регистрации service worker",
+      "Директивы для обхода предрендеринга",
+      "Точки вставки, куда SvelteKit помещает отрендеренное содержимое head и разметку тела приложения"
+    ],
+    "correctIndex": 3,
+    "explanation": "Каждое приложение SvelteKit разделяет эту HTML-оболочку. Скрипты инициализации темы и шрифты обычно помещаются в её head.",
+    "docUrl": "https://svelte.dev/docs/kit/project-structure",
+    "topics": [
+      "sveltekit-config",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 407,
+    "type": "theoretical",
+    "question": "Какие файлы перегенерирует `svelte-kit sync`?",
+    "options": [
+      "Сгенерированные типы маршрутов ($types) и ambient-объявления в .svelte-kit",
+      "Лицензии node_modules",
+      "Папку production-сборки",
+      "package-lock.json"
+    ],
+    "correctIndex": 0,
+    "explanation": "sync выполняется при prepare/dev/build и после изменений маршрутов. Устаревшие $types — обычная причина фантомных ошибок свойств PageData.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "testing"
+    ]
+  },
+  {
+    "id": 408,
+    "type": "theoretical",
+    "question": "Что объединяет сгенерированный тип LayoutData из цепочки layout маршрута?",
+    "options": [
+      "Только возврат ближайшего layout",
+      "Также возвраты load страницы",
+      "Последовательные возвраты load layout от корневого layout вниз до текущего layout",
+      "Автоматически поля locals"
+    ],
+    "correctIndex": 2,
+    "explanation": "LayoutData накапливает load предков точно как объединение данных в рантайме. PageData дополнительно объединяет load страницы сверху.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 409,
+    "type": "theoretical",
+    "question": "Почему аннотирование load только PageServerLoad теряет вывод типа возврата для PageData?",
+    "options": [
+      "PageServerLoad запрещает возвраты объектов",
+      "Вывод работает только в файлах .svelte",
+      "Аннотация расширяет тип функции; satisfies проверяет форму, сохраняя выведенный литеральный возврат",
+      "Типы генерируются на переменную, а не на функцию"
+    ],
+    "correctIndex": 2,
+    "explanation": "satisfies PageServerLoad даёт проверку плюс вывод. Обычная аннотация — классическая причина, почему новое поле load «не существует» на странице.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 410,
+    "type": "theoretical",
+    "question": "Что получает матчер маршрута в качестве аргумента в match(param)?",
+    "options": [
+      "Сырое строковое значение сегмента этого параметра",
+      "Все params как объект",
+      "Полный объект URL",
+      "Значения, приведённые к Boolean"
+    ],
+    "correctIndex": 0,
+    "explanation": "Матчеры решают чисто по строке сегмента. Они — рантайм-компаньон одноимённого синтаксиса сегмента маршрута.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 411,
+    "type": "theoretical",
+    "question": "Может ли необязательный параметр [[lang]] находиться между обязательными сегментами, например [[lang]]/about/[id]?",
+    "options": [
+      "Необязательные параметры разрешены только как финальный сегмент",
+      "Только один необязательный параметр на маршрут, в конце",
+      "Это делает также [id] необязательным",
+      "Да; необязательные сегменты могут находиться где угодно, а отсутствующие оставляют params.lang равным undefined"
+    ],
+    "correctIndex": 3,
+    "explanation": "Необязательные сегменты где угодно поддерживаются; отсутствие даёт undefined параметры. Вложенные необязательные — способ моделирования локализованных префиксов.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 412,
+    "type": "theoretical",
+    "question": "Что происходит, когда в остальном валидный URL не совпадает ни с одним маршрутом?",
+    "options": [
+      "Всегда показывается встроенный 404 браузера",
+      "SvelteKit рендерит ближайший +error.svelte со статусом 404 (корневой запасной, если ближе нет)",
+      "Пустая страница со статусом 200",
+      "Автоматически перенаправляет на главную"
+    ],
+    "correctIndex": 1,
+    "explanation": "Несовпавшие пути — ошибки, обрабатываемые ближайшей границей. Корневой +error.svelte — catch-all последнего резерва.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "routing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 413,
+    "type": "theoretical",
+    "question": "Как сбросы layout с помощью @ взаимодействуют с границами ошибок?",
+    "options": [
+      "@ сбрасывает только CSS, а не рендеринг ошибок",
+      "Сброс layout-ов (+layout@root.svelte или +page@segment.svelte) также меняет, какие layout оборачивают ошибки для этой ветки",
+      "Страницы ошибок всегда используют корневой layout",
+      "@ отключает наследование +error.svelte"
+    ],
+    "correctIndex": 1,
+    "explanation": "Сброс @ выбирает нового layout-предка, и рендеринг ошибок следует получившемуся дереву. Это структурный выбор, а не стилистический.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 414,
+    "type": "theoretical",
+    "question": "Что получает в качестве data +page.svelte внутри папки только с +layout.svelte (без +page.js)?",
+    "options": [
+      "Undefined, вызывая ошибку рантайма",
+      "Вместо этого prop error",
+      "Сниппет children layout как data",
+      "Только объединённые данные load layout (пустой объект, если layout ничего не возвращают)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Страница без собственного load по-прежнему получает унаследованные данные layout. Дочерние маршруты рендерятся внутри children layout как обычно.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 415,
+    "type": "theoretical",
+    "question": "Какая пара файлов load гарантирует запрос данных на сервере для первоначального рендера и после клиентских мутаций через инвалидацию?",
+    "options": [
+      "Load +page.server.js, возвращающий данные, обновляемый invalidate()/invalidateAll() после мутаций",
+      "Универсальный load, напрямую запрашивающий приватную базу данных",
+      "Запрос в onMount через глобальный fetch",
+      "Layout +layout.js, возвращающий секреты"
+    ],
+    "correctIndex": 0,
+    "explanation": "Серверные load повторно выполняются на сервере и при клиентских навигациях (через запросы данных). Приватный доступ к базе данных остаётся только серверным по построению.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 416,
+    "type": "theoretical",
+    "question": "Что возвращается браузеру для серверного load при клиентской навигации?",
+    "options": [
+      "Полный отрендеренный HTML-документ",
+      "Только JS-чанк страницы",
+      "Сериализованный ответ данных (в стиле __data.json), потребляемый роутером, а не полный HTML",
+      "Редирект для принудительного SSR"
+    ],
+    "correctIndex": 2,
+    "explanation": "Клиентская маршрутизация запрашивает payload-ы данных для серверных load. Поэтому серверные секреты/функции никогда не достигают браузера, хотя данные достигают.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "navigation"
+    ]
+  },
+  {
+    "id": 417,
+    "type": "theoretical",
+    "question": "Когда следует предпочитать depends() неявной зависимости от запрошенного URL?",
+    "options": [
+      "depends заменяет отслеживание URL fetch",
+      "Только в эндпоинтах",
+      "Когда свежесть load привязана к логическому событию (например, 'cart'), а не к одному URL, или когда несколько URL разделяют триггер",
+      "Когда вы хотите отключить инвалидацию"
+    ],
+    "correctIndex": 2,
+    "explanation": "Именованные зависимости отвязывают триггеры обновления от отдельных URL запросов. Запрошенные URL по-прежнему отслеживаются независимо.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 418,
+    "type": "theoretical",
+    "question": "Что содержит prop form сразу после успешного default action, возвращающего { ok: true } без редиректа?",
+    "options": [
+      "{ ok: true } из возврата action, применённый к странице через applyAction",
+      "null; form задают только неудачи",
+      "Отправленный FormData",
+      "Строка места редиректа"
+    ],
+    "correctIndex": 0,
+    "explanation": "Успешные возвраты также заполняют form. Редирект после POST остаётся лучшим паттерном для мутаций (PRG), но возвращаемые значения — легитимное состояние.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 419,
+    "type": "theoretical",
+    "question": "Почему валидации только в браузере недостаточно для form action?",
+    "options": [
+      "Браузеры отключают валидацию на POST",
+      "SvelteKit удаляет клиентски валидированные поля",
+      "Состояние валидации не сериализуется",
+      "Любой может отправить POST напрямую на URL action, полностью обойдя клиентский код"
+    ],
+    "correctIndex": 3,
+    "explanation": "Серверные actions — публичные HTTP-эндпоинты. Относитесь к FormData как к недоверенному входу и повторно валидируйте на сервере.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 420,
+    "type": "theoretical",
+    "question": "Что возвращает request.formData() в action, когда клиент не отправляет multipart-полей?",
+    "options": [
+      "null, требующий проверки на null перед get",
+      "Пустой FormData (поля отсутствуют), если тип содержимого вообще не является данными формы",
+      "Всегда выбрасывает TypeError",
+      "Только именованные ключи action"
+    ],
+    "correctIndex": 1,
+    "explanation": "FormData.get отсутствующих ключей даёт null; getAll даёт []. Случаи, которые выбрасывают, — несоответствия типа содержимого.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 421,
+    "type": "theoretical",
+    "question": "Как эндпоинт идиоматично сигнализирует 'ресурс создан'?",
+    "options": [
+      "Всегда 200 с { created: true }",
+      "Вернуть Response со статусом 201 и созданным ресурсом (например, json(data, { status: 201 }))",
+      "302 редирект на страницу списка",
+      "Выбросить error(201), потому что error() принимает любой код"
+    ],
+    "correctIndex": 1,
+    "explanation": "REST-семантику вам предстоит реализовать в обработчиках. error() только для настоящих HTTP-ошибок (4xx/5xx).",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 422,
+    "type": "theoretical",
+    "question": "Что делает возврат redirect() из обработчика эндпоинта?",
+    "options": [
+      "Выбрасывает Redirect, как в load",
+      "Рендерит страницу ошибки",
+      "Недопустимо; эндпоинты не могут перенаправлять",
+      "Создаёт redirect Response, за которым следует клиент, полезно после POST-эндпоинтов"
+    ],
+    "correctIndex": 3,
+    "explanation": "redirect() для эндпоинта — это helper Response, отличный от выброса в load/actions. Оба в итоге становятся HTTP-редиректами.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "navigation"
+    ]
+  },
+  {
+    "id": 423,
+    "type": "theoretical",
+    "question": "Почему эндпоинту могут понадобиться явные заголовки кэша для публичного GET-ресурса?",
+    "options": [
+      "SvelteKit не добавляет семантику кэширования; без заголовков промежуточные слои/браузеры применяют эвристику или ничего",
+      "Эндпоинты по умолчанию кэшируются навсегда",
+      "Адаптеры всегда задают кэширование CDN",
+      "json() автоматически добавляет max-age"
+    ],
+    "correctIndex": 0,
+    "explanation": "Публичным GET-эндпоинтам за CDN нужен продуманный Cache-Control. Аутентифицированные ответы обычно должны быть private/no-store.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 424,
+    "type": "theoretical",
+    "question": "Что получает handleFetch, позволяющее ему отличать внутренние вызовы SSR от внешних?",
+    "options": [
+      "Только ответ",
+      "Объект event.locals",
+      "Запрашиваемый запрос (с его URL и заголовками) плюс fetch для делегирования",
+      "Id маршрута вызывающего"
+    ],
+    "correctIndex": 2,
+    "explanation": "handleFetch осматривает/перезаписывает исходящие fetch из load. Это серверная точка перехвата исходящих запросов.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 425,
+    "type": "theoretical",
+    "question": "Какова узкая задача handleError в src/hooks.client.js против серверного handleError?",
+    "options": [
+      "Рендерить компонент +error.svelte",
+      "Задавать cookie после клиентских ошибок",
+      "Сообщать/логировать ошибки, происходящие в браузере (гидратация, клиентская навигация), вашему трекеру ошибок",
+      "Заменять серверное логирование"
+    ],
+    "correctIndex": 2,
+    "explanation": "Оба хука сообщают; ни один не рендерит. Рендеринг — задача +error.svelte, reporting — задача хуков.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 426,
+    "type": "theoretical",
+    "question": "Что происходит с выводом SSR, когда страница задаёт csr=false, но сохраняет ssr=true?",
+    "options": [
+      "Серверно отрендеренный HTML отправляется без гидратации клиентским JavaScript для этой страницы",
+      "Гидратация всё равно выполняется, просто медленнее",
+      "Страница автоматически становится статичным файлом",
+      "Все ссылки по всему сайту становятся полными перезагрузками"
+    ],
+    "correctIndex": 0,
+    "explanation": "csr=false отправляет готовый HTML с нулевой стоимостью JS для этого маршрута. Интерактивность тогда должна исходить от нативного HTML/форм или вложенного маршрута с включённым csr.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 427,
+    "type": "theoretical",
+    "question": "Какая комбинация даёт предрендеренную оболочку SPA, отдаваемую через fallback adapter-static?",
+    "options": [
+      "Только prerender=true с adapter-node",
+      "csr=false на каждой странице",
+      "trailingSlash='always' при strict true",
+      "Корневой ssr=false с prerender=true (или обходом 'auto') плюс настроенный fallback adapter-static"
+    ],
+    "correctIndex": 3,
+    "explanation": "Оболочка предрендерится один раз; роутер загружается на клиенте для глубоких ссылок через fallback. Данные содержимого затем загружаются в браузере или из API.",
+    "docUrl": "https://svelte.dev/docs/kit/single-page-apps",
+    "topics": [
+      "ssr-prerendering",
+      "adapters"
+    ]
+  },
+  {
+    "id": 428,
+    "type": "theoretical",
+    "question": "Что делает kit.prerender.crawl=false?",
+    "options": [
+      "Полностью отключает предрендеринг",
+      "Останавливает обнаружение страниц обходом ссылок; предрендерятся только явные entries",
+      "Запрещает поисковым движкам обход",
+      "Заставляет динамические маршруты молча падать"
+    ],
+    "correctIndex": 1,
+    "explanation": "Отключённый обход подходит приложениям, перечисляющим страницы через entries(). Иначе обнаружение по ссылкам — источник целей предрендеринга по умолчанию.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 429,
+    "type": "theoretical",
+    "question": "Что меняет kit.prerender.handleHttpError='warn' при сборке?",
+    "options": [
+      "Игнорирует все HTTP-ошибки, включая 500 в load",
+      "Ответы 4xx-5xx, обнаруженные/предрендеренные, логируют предупреждения вместо падения сборки",
+      "Преобразует ошибки в редиректы",
+      "Подавляет ошибки рантайма в production"
+    ],
+    "correctIndex": 1,
+    "explanation": "Это регулятор строгости времени сборки. Сохранение 'fail' ловит битые ссылки и выбрасывающие ошибки предрендеры до деплоя.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 430,
+    "type": "theoretical",
+    "question": "Почему динамические public env требуют осторожности со статичным хостингом?",
+    "options": [
+      "Статичные хосты автоматически вставляют env в рантайме",
+      "Переменные PUBLIC_ читаются хостом на каждый запрос",
+      "Адаптер переписывает бандлы под каждое окружение",
+      "Статические public значения запекаются при сборке; их изменение требует пересборки и передеплоя сайта"
+    ],
+    "correctIndex": 3,
+    "explanation": "Одна сборка = один набор статических public значений. Публичная конфигурация, меняющаяся в рантайме, нуждается в динамических модулях или эндпоинте конфигурации.",
+    "docUrl": "https://svelte.dev/docs/kit/$env-static-private",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 431,
+    "type": "theoretical",
+    "question": "Что отличает $env/dynamic/private от process.env внутри серверного кода SvelteKit?",
+    "options": [
+      "Предоставляет то же рантайм-окружение через типизированный модуль без бандлинга секретов в клиентский код",
+      "process.env включает значения в клиентский бандл",
+      "Dynamic private только времени сборки",
+      "process.env недоступен в SvelteKit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Оба читаются в рантайме на сервере; модульная форма — документированный, дружественный к линтеру путь доступа. Ни один никогда не отправляется в браузер.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables"
+    ]
+  },
+  {
+    "id": 432,
+    "type": "theoretical",
+    "question": "Какой интерфейс App формирует $page.error в компоненте?",
+    "options": [
+      "Директивы kit.csp",
+      "Сгенерированные типы PageData",
+      "App.Error, объявленный в src/app.d.ts (message плюс ваши кастомные поля)",
+      "Типизация locals в App.Locals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Типизация тела ошибки течёт из App.Error в компоненты ошибок. Держите сообщение, возвращаемое handleError, с ним согласованным.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "typescript"
+    ]
+  },
+  {
+    "id": 433,
+    "type": "theoretical",
+    "question": "Что должен возвращать production handleError для неожиданного исключения, содержащего стек-трейс?",
+    "options": [
+      "Сырой error.message в помощь отладки посетителям",
+      "error.message плюс тело со стек-трейсом",
+      "Общее сообщение вида { message: 'Internal Error' }, логируя детали на сервере вместо этого",
+      "Статус 200 со скрытым сообщением"
+    ],
+    "correctIndex": 2,
+    "explanation": "Неожиданные ошибки могут утечь внутренности (пути, SQL, секреты). Намеренные тела error() — безопасный способ показывать конкретные сообщения.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "hooks"
+    ]
+  },
+  {
+    "id": 434,
+    "type": "theoretical",
+    "question": "Что по умолчанию делает use:enhance, когда action выбрасывает redirect()?",
+    "options": [
+      "Применяет редирект через навигацию applyAction без полной перезагрузки страницы",
+      "Показывает URL редиректа в +error.svelte",
+      "Преобразует его в result.type 'failure'",
+      "Перезагружает документ с сервера"
+    ],
+    "correctIndex": 0,
+    "explanation": "Результаты редиректа — первоклассные результаты enhance. Обработка по умолчанию выполняет навигацию на клиенте как обычный успешный POST-редирект.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 435,
+    "type": "theoretical",
+    "question": "Когда deserialize() из $app/forms нужен в кастомном обработчике enhance?",
+    "options": [
+      "Для каждой отправки enhance по умолчанию",
+      "Чтобы сериализовать FormData перед отправкой",
+      "В серверных actions, возвращающих fail()",
+      "Когда вы сами запрашиваете action и должны разобрать специальный конверт ответа action в результат"
+    ],
+    "correctIndex": 3,
+    "explanation": "Кастомные отправки через fetch обходят разбор applyAction; deserialize возвращает их к типизированным результатам.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 436,
+    "type": "theoretical",
+    "question": "Какой атрибут cookie предотвращает отправку session cookie при cross-site POST-отправках форм?",
+    "options": [
+      "Только httpOnly",
+      "SameSite=Lax (или Strict) вместе с проверкой origin",
+      "maxAge=0",
+      "Только ограничение Path=/app"
+    ],
+    "correctIndex": 1,
+    "explanation": "SameSite=Lax удерживает cookie при cross-site POST, притупляя CSRF. httpOnly адресован доступу скриптов, другой угрозе.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session",
+      "form-actions"
+    ]
+  },
+  {
+    "id": 437,
+    "type": "theoretical",
+    "question": "Что возвращает cookies.getAll(), чего не возвращает get()?",
+    "options": [
+      "Сырые заголовки Set-Cookie",
+      "Каждую cookie как пары name/value (декодированные) против одного именованного значения",
+      "Только cookie httpOnly",
+      "Только cookie, заданные в этом ответе"
+    ],
+    "correctIndex": 1,
+    "explanation": "getAll подходит для отладки/пересылки; get(name) — обычное чтение сессии. Оба видят cookie запроса, а не только что заданные вами.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 438,
+    "type": "theoretical",
+    "question": "Каков правильный стиль утверждения Playwright для заголовка, появляющегося после навигации?",
+    "options": [
+      "assert(page.content().includes('Dashboard')) немедленно",
+      "sleep(100ms), затем проверить один раз",
+      "page.waitForTimeout(5000), затем assert",
+      "await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible() (с авто-повторами)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Утверждения web-first повторяются до тайм-аута, поглощая тайминги стриминга/load. Фиксированные сны — классический запах флаки-тестов.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 439,
+    "type": "theoretical",
+    "question": "Что даёт окружение Vitest 'jsdom' (или happy-dom), чего не даёт 'node', для компонентных тестов?",
+    "options": [
+      "Реализацию DOM, чтобы компоненты Svelte могли монтироваться, а Testing Library — запрашивать",
+      "Настоящий браузер с сетью",
+      "Рабочие потоки Node",
+      "SSR-рендеринг"
+    ],
+    "correctIndex": 0,
+    "explanation": "Подбирайте окружение под вид теста: node для load/actions, DOM-окружение для компонентов, Playwright для настоящих браузеров.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing"
+    ]
+  },
+  {
+    "id": 440,
+    "type": "theoretical",
+    "question": "Зачем мокать goto из $app/navigation в модульном тесте компонента?",
+    "options": [
+      "goto недоступен в Vitest по замыслу Node",
+      "Компоненты никогда не могут импортировать модули $app в тестах",
+      "goto выполняет настоящую маршрутизацию против рантайма SvelteKit, которого не существует вне приложения",
+      "Моки лишь ускоряют навигацию"
+    ],
+    "correctIndex": 2,
+    "explanation": "Изоляция роутера оставляет компонентные тесты о компонентах. Мок записывает вызовы вместо навигации.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "navigation"
+    ]
+  },
+  {
+    "id": 441,
+    "type": "theoretical",
+    "question": "Что гарантирует npm run preview относительно вывода адаптера?",
+    "options": [
+      "Выполняет start adapter-node точно как production",
+      "Пересобирается на каждый запрос",
+      "Отдаёт production-сборку как настроено, но не заменяет настоящий сервер адаптера в production",
+      "Работает только с adapter-static"
+    ],
+    "correctIndex": 2,
+    "explanation": "Preview — локальный дымовой тест вывода сборки. Production-отдача происходит через адаптер (node build, рантайм платформы или статичный хост).",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "deployment"
+    ]
+  },
+  {
+    "id": 442,
+    "type": "theoretical",
+    "question": "Что меняет adapter-cloudflare (Workers) в API, доступных в серверном коде?",
+    "options": [
+      "Серверный код выполняется с ограничениями рантайма Workers вместо API Node",
+      "Автоматически предрендерит всё",
+      "Добавляет базу данных",
+      "Устраняет потребность в env-переменных"
+    ],
+    "correctIndex": 0,
+    "explanation": "Платформенные адаптеры ограничивают API рантайма (без предположений о Node streams/fs). Переносимый код избегает только-Node модулей на универсальных/серверных путях.",
+    "docUrl": "https://svelte.dev/docs/kit/adapters",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 443,
+    "type": "theoretical",
+    "question": "Для чего нужна опция precompress в adapter-static?",
+    "options": [
+      "Сжатие данных серверного load",
+      "Минификация JS компонентов",
+      "Запаковка всей папки сборки в zip",
+      "Создание сжатых копий .gz/.br для отдачи статичными хостами"
+    ],
+    "correctIndex": 3,
+    "explanation": "Предсжатые ресурсы позволяют простым статичным хостам отдавать gzip/brotli без сжатия в рантайме. Включайте, когда хост не может сжимать на лету.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 444,
+    "type": "theoretical",
+    "question": "Какую env-переменную читает adapter-node для порта, если HOST/PORT не переопределены в коде?",
+    "options": [
+      "PUBLIC_PORT",
+      "PORT из окружения процесса",
+      "ADAPTER_PORT",
+      "NODE_PORT"
+    ],
+    "correctIndex": 1,
+    "explanation": "Контейнерные платформы вставляют PORT. Жёсткий 3000 ломается на таких хостах; значение по умолчанию существует для локального удобства.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 445,
+    "type": "theoretical",
+    "question": "Что получает afterNavigate, на что не может повлиять cancel в beforeNavigate?",
+    "options": [
+      "Способность блокировать навигацию",
+      "Уведомление после завершения навигации с type/from/to для аналитики или обработки прокрутки",
+      "Данные load цели до запроса",
+      "Cookie для задания"
+    ],
+    "correctIndex": 1,
+    "explanation": "afterNavigate наблюдает; beforeNavigate охраняет. Хуки аналитики/восстановления прокрутки принадлежат первому.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 446,
+    "type": "theoretical",
+    "question": "Как SvelteKit обрабатывает ссылку на внешний origin при клиентской навигации?",
+    "options": [
+      "Запрашивает и меняет внешнюю страницу внутрь",
+      "Переписывает её в same-origin прокси",
+      "По умолчанию блокирует внешние ссылки",
+      "Оставляет её обычной навигацией браузера; роутер перехватывает только ссылки того же приложения"
+    ],
+    "correctIndex": 3,
+    "explanation": "Внешние URL находятся вне роутера приложения. data-sveltekit-reload существует для same-origin ссылок, которые вы хотите трактовать как внешние.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "routing"
+    ]
+  },
+  {
+    "id": 447,
+    "type": "theoretical",
+    "question": "Какое поведение прокрутки следует за обычной клиентской навигацией по умолчанию?",
+    "options": [
+      "Прокрутка сбрасывается к началу, если не применяются data-sveltekit-noscroll или восстановление popstate",
+      "Позиция прокрутки всегда сохраняется",
+      "Браузер помнит по записям истории только при перезагрузке",
+      "scrollTo(0,0) нужно вызывать вручную"
+    ],
+    "correctIndex": 0,
+    "explanation": "Сброс к началу соответствует ожиданиям документных страниц; назад/вперёд восстанавливает позицию. Noscroll явно выводит ссылку из этого.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 448,
+    "type": "theoretical",
+    "question": "Чего НЕ делает invalidateAll()?",
+    "options": [
+      "Повторно выполнять зависимые active load при клиентской навигации",
+      "Обновлять данные layout и страницы",
+      "Не перезагружает документ и не повторно выполняет серверный код вне активных load",
+      "Запускать повторный запрос запрошенных URL"
+    ],
+    "correctIndex": 2,
+    "explanation": "Он повторно выполняет граф load текущего маршрута. Код вне функций load (запросы в onMount) не затрагивается.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 449,
+    "type": "theoretical",
+    "question": "Почему следует предпочитать именованные actions одному default action, обрабатывающему много кнопок?",
+    "options": [
+      "Default actions не могут читать formData",
+      "Именованные actions пропускают проверки CSRF",
+      "Имя action в ?/delete выбирает обработчик на сервере, сохраняя каждую мутацию независимо тестируемой",
+      "Иначе несколько кнопок не могут отправить одну форму"
+    ],
+    "correctIndex": 2,
+    "explanation": "Несколько кнопок formaction плюс именованные actions — чистый паттерн диспетчеризации. Default подходит формам одного назначения.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 450,
+    "type": "theoretical",
+    "question": "Во что обойдётся GET-эндпоинту цепочка редиректов на статичном хосте?",
+    "options": [
+      "Редиректы должны кодироваться статичными страницами/правилами хоста; SvelteKit не может выполнять логику обработчика",
+      "Ни во что; хосты выполняют +server.js",
+      "Предрендерит каждую цель редиректа",
+      "Адаптеры автоматически генерируют правила редиректов хоста"
+    ],
+    "correctIndex": 0,
+    "explanation": "Статичный хостинг полностью убирает сервер. Динамическая логика (редиректы, auth) нуждается в серверном/edge адаптере или правилах хоста.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-static",
+    "topics": [
+      "adapters",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 451,
+    "type": "practical",
+    "question": "Код: src/routes/[[lang]]/about/+page.svelte, посещённый как /about. params.lang равен...",
+    "options": [
+      "'about', потреблённое как lang",
+      "'' пустой строке",
+      "404, потому что слот lang пуст",
+      "undefined; необязательный сегмент совпадает с пустым"
+    ],
+    "correctIndex": 3,
+    "explanation": "Необязательные сегменты схлопываются при отсутствии. /en/about вместо этого задал бы lang='en'.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "routing"
+    ]
+  },
+  {
+    "id": 452,
+    "type": "practical",
+    "question": "Файлы: (auth)/login/+page.svelte оборачивает содержимое в (auth)/+layout.svelte; корневой +layout.svelte имеет заголовок сайта. /login показывает...",
+    "options": [
+      "Только layout auth, корневой layout пропущен",
+      "Заголовок корня плюс оформление layout auth вокруг входа",
+      "Только заголовок корня",
+      "404, потому что группам нужна страница в корне группы"
+    ],
+    "correctIndex": 1,
+    "explanation": "Layout группы складываются с layout предков. Группы убирают сегмент URL, а не вложенность layout.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "routing"
+    ]
+  },
+  {
+    "id": 453,
+    "type": "practical",
+    "question": "Фрагмент: export const load = async ({ params }) => { const res = await fetch('/api/posts/' + params.slug); if (res.status === 404) error(404, 'No post'); return { post: await res.json() }; } в +page.js. Неизвестный slug на клиенте показывает...",
+    "options": [
+      "Пустую страницу, потому что универсальные load не могут выбрасывать",
+      "Ближайший +error.svelte со статусом 404",
+      "JSON API, отрендеренный как страница",
+      "Состояние неудачи формы"
+    ],
+    "correctIndex": 1,
+    "explanation": "error() работает и в универсальных load и рендерит границу ошибок. fail() здесь был бы неверен: это данные навигации, а не результат формы.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 454,
+    "type": "practical",
+    "question": "Код: let { form } = $props(); <p>{form?.error}</p> после fail(400, { error: 'Bad qty' }). Сообщение показывает...",
+    "options": [
+      "Вместо него сообщение +error.svelte",
+      "undefined, потому что успешные возвраты очищают form",
+      "Поле error из formData",
+      "'Bad qty' из сериализованного payload fail"
+    ],
+    "correctIndex": 3,
+    "explanation": "Payload-ы fail дословно попадают в prop form. Это канал для инлайн-сообщений валидации.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 455,
+    "type": "practical",
+    "question": "Фрагмент: export const POST = async ({ request }) => { const { name } = await request.json().catch(() => error(400, 'Bad JSON')); ... } Клиент отправляет 'not json'. Обработчик...",
+    "options": [
+      "Выбрасывает error(400), поэтому клиент получает ошибочный ответ 400",
+      "Возвращает name=undefined и продолжает",
+      "Глотает в пустое тело 200",
+      "Перенаправляет на страницу формы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Разбору недоверенных тел нужен путь неудачи. error() даёт эндпоинтам ту же семантику контролируемой ошибки, что и load.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 456,
+    "type": "practical",
+    "question": "Код: export async function handle({ event, resolve }) { event.locals.start = Date.now(); const res = await resolve(event); res.headers.set('x-response-ms', String(Date.now() - event.locals.start)); return res; } Каждый ответ получает...",
+    "options": [
+      "locals, отправленные клиенту",
+      "Автоматически cookie",
+      "Заголовок тайминга x-response-ms",
+      "Только ответы эндпоинтов"
+    ],
+    "correctIndex": 2,
+    "explanation": "Оформление разрешённого Response в handle применяется одинаково к страницам и эндпоинтам. Locals на всём пути остаются только серверными.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 457,
+    "type": "practical",
+    "question": "Фрагмент: export const prerender = true; в src/routes/+layout.js, дочерний маршрут экспортирует prerender=false, внук молчит. Внук предрендерится...",
+    "options": [
+      "Да: root true переопределяет child false",
+      "Да: молчание сбрасывает к true",
+      "Нет: побеждает ближайшая явная настройка предка (false) для его поддерева",
+      "Падает сборку из-за конфликтующих опций"
+    ],
+    "correctIndex": 2,
+    "explanation": "Опции страницы разрешаются от ближайшей вниз по цепочке layout. Секция может сознательно отказаться от предрендеренного корня.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 458,
+    "type": "practical",
+    "question": "Код: import { building } from '$app/environment'; export const load = () => building ? { posts: [] } : fetchPosts(); используется только при предрендерящихся сборках. building равен...",
+    "options": [
+      "true, пока выполняется предрендеринг/сборка, false в обычном рантайме",
+      "true только в разработке",
+      "true на клиенте после гидратации",
+      "Всегда false в SvelteKit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Флаг building отличает выполнение во время сборки от отдачи. Защита им работы только сборки предотвращает сюрпризы dev/prod.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 459,
+    "type": "practical",
+    "question": "Баг во фрагменте: export const prerender = true; внутри модульного <script> +page.svelte вместо +page.js. Поведение маршрута...",
+    "options": [
+      "Ошибка сборки из-за неверно помещённого экспорта",
+      "Предрендерится без JS-данных",
+      "Полностью отключает страницу",
+      "Опция игнорируется; применяется поведение предрендеринга по умолчанию"
+    ],
+    "correctIndex": 3,
+    "explanation": "Опции читает роутер из файлов load/server. Экспорты компонента невидимы для этого механизма, молча.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options"
+    ]
+  },
+  {
+    "id": 460,
+    "type": "practical",
+    "question": "Код: await invalidateAll(); после успешного POST без enhance, который перенаправил на /items. Load items...",
+    "options": [
+      "Отдаёт устаревшие кэшированные items",
+      "Свеже повторно выполняется по прибытии, показывая новый элемент",
+      "Выполняется только в компонентах onMount",
+      "Падает, потому что invalidateAll нужен ключ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Полная инвалидация после мутаций безопасна (хотя тяжелее). Редирект-затем-инвалидация — стандартное обновление PRG.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 461,
+    "type": "practical",
+    "question": "Код: const res = await fetch('/api/me'); в универсальном load при клиентской навигации отправляет credentials...",
+    "options": [
+      "Без cookie; эндпоинты видят анонимного пользователя",
+      "Same-origin cookie по умолчанию с fetch SvelteKit",
+      "Cookie только с вручную добавленным заголовком",
+      "Basic auth из locals"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fetch SvelteKit пересылает credentials для same-origin вызовов в обоих окружениях. Ручное копирование cookie — место, где прокрадываются баги.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 462,
+    "type": "practical",
+    "question": "Фрагмент: depends('me'); const user = await fetch('/api/me').then(...) в load корневого layout; страница настроек вызывает invalidate('me') после правки профиля. Заголовок (корневой layout) показывает...",
+    "options": [
+      "Устаревшего пользователя до жёсткой перезагрузки",
+      "Обновление только страницы настроек",
+      "Полную перезагрузку документа",
+      "Повторно запрошенного пользователя в следующем цикле load, обновляя заголовок"
+    ],
+    "correctIndex": 3,
+    "explanation": "Именованные зависимости уровня layout — ровно то, как обновляется общее оформление. Локальный для страницы invalidate(url) это пропустил бы.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 463,
+    "type": "practical",
+    "question": "Код: <button formaction='?/publish' formmethod='post'>Publish</button>, переопределяющий action формы. Отправка выполняет...",
+    "options": [
+      "Именованный action publish",
+      "Default action формы",
+      "Оба action последовательно",
+      "GET-эндпоинт"
+    ],
+    "correctIndex": 0,
+    "explanation": "Per-button formaction выбирает именованный action для этой отправки. Одна форма может так размещать несколько намерений.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 464,
+    "type": "practical",
+    "question": "Код: export async function GET({ cookies }) { return json({ theme: cookies.get('theme') ?? 'light' }); } Анонимный запрос возвращает...",
+    "options": [
+      "{ theme: undefined } — сериализованную ошибку",
+      "401, потому что cookie отсутствует",
+      "{ theme: 'light' }",
+      "Удаление Set-Cookie"
+    ],
+    "correctIndex": 2,
+    "explanation": "Задание отсутствующим cookie значения по умолчанию в обработчике повторяет паттерны load. Эндпоинты получают тот же helper cookies через event.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 465,
+    "type": "practical",
+    "question": "Фрагмент: await goto('/search?q=hats') из компонента, целевой load читает url.searchParams.get('q'). Он получает...",
+    "options": [
+      "undefined; goto удаляет строки запроса",
+      "formData q",
+      "'hats'",
+      "Фрагмент хэша"
+    ],
+    "correctIndex": 2,
+    "explanation": "Навигации goto несут полные URL включая параметры поиска. Load читают их из аргумента url как обычно.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 466,
+    "type": "practical",
+    "question": "Код: export const config = { trailingSlash: 'always' } ошибочно помещён в +page.js вместо экспорта page-option. Эффект...",
+    "options": [
+      "Игнорируется; trailingSlash должен быть собственным export const trailingSlash = 'always'",
+      "Применяет trailing slash на страницу",
+      "Только предупреждение сборки, всё равно применяется",
+      "Переопределяет настройку layout"
+    ],
+    "correctIndex": 0,
+    "explanation": "Опции страницы — отдельные именованные экспорты, а не объект конфигурации. Неверное размещение падает молча, отсюда тщательные ревью.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 467,
+    "type": "practical",
+    "question": "Фрагмент: const { data } = $props(); {#if data.session}...{/if} на странице, чей серверный load возвращает { session: undefined } при выходе. Рендер для вышедшего...",
+    "options": [
+      "Выбрасывает при чтении undefined.session",
+      "Показывает ветку вошедшего",
+      "Серверный load должен вместо этого выбрасывать редирект",
+      "Рендерится falsy-ветка (session undefined сериализуется как отсутствующая)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Возврат undefined-полей — обычная форма вышедшего состояния. Ветвитесь по ним, а не предполагайте наличие.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "layouts-and-pages",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 468,
+    "type": "practical",
+    "question": "Код: export function GET() { return new Response('ok', { headers: { 'content-type': 'text/plain', 'cache-control': 'public, max-age=3600' } }); } по адресу /health. CDN кэширует...",
+    "options": [
+      "Ничего; эндпоинты игнорируют заголовки кэша",
+      "Ответ проверки здоровья на один час по заголовкам",
+      "Только в разработке",
+      "Адаптер переопределяет в no-store"
+    ],
+    "correctIndex": 1,
+    "explanation": "Явные заголовки кэша на публичных эндпоинтах соблюдаются промежуточными слоями. Health-эндпоинты — классический кэшируемый случай.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "deployment"
+    ]
+  },
+  {
+    "id": 469,
+    "type": "practical",
+    "question": "Фрагмент: page.goto('/login'); await page.getByLabel('Email').fill('a@b.c'); await page.getByRole('button', { name: 'Sign in' }).click(); await expect(page).toHaveURL(/dashboard/); Это покрывает...",
+    "options": [
+      "Модульный тест функции load",
+      "Сквозной сценарий входа в настоящем браузере",
+      "Рендеринг компонента в jsdom",
+      "Проверку типов PageData"
+    ],
+    "correctIndex": 1,
+    "explanation": "Playwright управляет построенным браузерным приложением включая cookie и actions. Модульные/компонентные тесты находятся ниже этого уровня.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 470,
+    "type": "practical",
+    "question": "Код: import { render, screen } from '@testing-library/svelte'; render(Page, { props: { data: { items: [] } } }); screen.getByText('No items') проходит, когда...",
+    "options": [
+      "Сначала выполнился серверный load",
+      "Playwright запустил браузер",
+      "svelte-check одобрил props",
+      "Компонент рендерит своё пустое состояние для пустых данных"
+    ],
+    "correctIndex": 3,
+    "explanation": "Компонентные тесты подают props напрямую. Они проверяют ветки разметки, а не маршрутизацию/сантехнику данных.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "layouts-and-pages"
+    ]
+  },
+  {
+    "id": 471,
+    "type": "practical",
+    "question": "Фрагмент: const res = await load({ params: { slug: 'x' }, parent: async () => ({}), fetch, url, cookies: fakeCookies, isDataRequest: false, request, setHeaders, depends, untrack } as any); Зачем 'as any' в тестах?...",
+    "options": [
+      "Ручная сборка полного event многословна, поэтому тесты приводят минимальную заглушку в форме того, что читает load",
+      "Потому что load требует any в production",
+      "TypeScript отключён в файлах Vitest",
+      "Event в рантайме — строка"
+    ],
+    "correctIndex": 0,
+    "explanation": "Частичные заглушки event прагматичны в тестах; приведение держит фокус на поведении. Production-код должен использовать satisfies-типизированные сигнатуры.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "testing",
+      "typescript"
+    ]
+  },
+  {
+    "id": 472,
+    "type": "practical",
+    "question": "Код: export const GET: RequestHandler = async ({ params }) => json({ id: params.id }); Маршрут — /api/items/[id]. TS-тип params.id равен...",
+    "options": [
+      "number",
+      "Кастомный тип матчера RouteParams['id']",
+      "string (из сгенерированных параметров маршрута)",
+      "any, пока не утверждён"
+    ],
+    "correctIndex": 2,
+    "explanation": "Сгенерированные типы обработчиков выводят params из имён сегментов как строки. Разбирайте/валидируйте численно в обработчике при необходимости.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "api-endpoints"
+    ]
+  },
+  {
+    "id": 473,
+    "type": "practical",
+    "question": "Фрагмент конфига: paths: { base: '/app', assets: 'https://cdn.example.com/app' } с adapter-node. URL ресурсов в HTML указывают...",
+    "options": [
+      "Всё на CDN включая страницы",
+      "Base игнорируется для ресурсов",
+      "Статичные ресурсы на префикс CDN; URL страниц остаются под /app",
+      "Ресурсы относительные без префикса"
+    ],
+    "correctIndex": 2,
+    "explanation": "Разделение assets/base предназначено для деплоев с поддержкой CDN. Забывание assets оставляет неизменяемые ресурсы на origin.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 474,
+    "type": "practical",
+    "question": "Код: <a href='/settings#profile' data-sveltekit-noscroll> кликнут, уже находясь внизу прокрутки. Навигация...",
+    "options": [
+      "Меняет маршрут/хэш без прокрутки к началу",
+      "Перезагружает документ",
+      "Удаляет хэш",
+      "Игнорирует ссылку"
+    ],
+    "correctIndex": 0,
+    "explanation": "noscroll выводит из сброса к началу для внутристраничных прыжков. Хэш-якоря иначе сочетаются с правилами восстановления прокрутки.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 475,
+    "type": "practical",
+    "question": "Фрагмент: const userId = data.get('userId')?.toString(); if (!userId) return fail(400, { error: 'Missing userId' }); в delete action. Отсутствующее поле даёт...",
+    "options": [
+      "Страницу ошибки 404",
+      "Пустой успешный результат",
+      "Выброшенный TypeError",
+      "Неудачу формы 400, которую страница рендерит инлайн"
+    ],
+    "correctIndex": 3,
+    "explanation": "FormData.get возвращал null для отсутствующих полей; ?.toString() это защищает. fail() представляет это как ожидаемую валидацию, а не крэш.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 476,
+    "type": "practical",
+    "question": "Код: throw redirect(307, '/login?next=' + url.pathname) в корневом +layout.server.js для анонимного /settings. Браузер попадает на...",
+    "options": [
+      "/settings после входа автоматически",
+      "/login?next=/settings с сохранённой семантикой метода",
+      "Страницу ошибки с деталями 307",
+      "Страница входа с prop form"
+    ],
+    "correctIndex": 1,
+    "explanation": "Редиректы 307 сохраняют метод, а next несёт предполагаемое назначение для goto после входа. Защита layout охраняет всё поддерево.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "cookies-and-session",
+      "navigation"
+    ]
+  },
+  {
+    "id": 477,
+    "type": "practical",
+    "question": "Фрагмент: export async function load({ fetch }) { const [me, posts] = await Promise.all([fetch('/api/me').then(r=>r.json()), fetch('/api/posts').then(r=>r.json())]); return { me, posts }; } Оба fetch...",
+    "options": [
+      "Выполняются последовательно в порядке массива",
+      "Выполняются параллельно; общее время ~max(не sum) из двух",
+      "Второй ждёт навигации",
+      "Автоматически дедуплицируются в один запрос"
+    ],
+    "correctIndex": 1,
+    "explanation": "Promise.all распараллеливает независимые load. Последовательные await — распространённый баг водопада в рукописных load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 478,
+    "type": "practical",
+    "question": "Код: <form method='POST' use:enhance={submitUpdate}>, где submitUpdate возвращает async ({ result, update }) => { if (result.type === 'success') { toast('Saved'); await update(); } } При успехе...",
+    "options": [
+      "Страница полностью перезагружается",
+      "Action выполняется дважды",
+      "Результат отбрасывается",
+      "Показывается toast и обновляется состояние формы без навигации"
+    ],
+    "correctIndex": 3,
+    "explanation": "Кастомная обработка результата плюс update() — золотая середина enhance: уведомления плюс свежие данные формы/layout.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "progressive-enhancement",
+      "forms"
+    ]
+  },
+  {
+    "id": 479,
+    "type": "practical",
+    "question": "Фрагмент: data.get('avatar') — это File размером 0 и именем '' от нетронутого file input (на стороне сервера enctype multipart не нужен для проверки). Надёжная проверка на пустоту...",
+    "options": [
+      "file instanceof File && file.size > 0 / file.name !== ''",
+      "file === undefined",
+      "file === null всегда",
+      "data.has('avatar') === false"
+    ],
+    "correctIndex": 0,
+    "explanation": "Нетронутые file input отправляют пустой File. Проверки размера/имени отличают 'файл не выбран' от настоящего upload.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "forms"
+    ]
+  },
+  {
+    "id": 480,
+    "type": "practical",
+    "question": "Код: export function GET({ url }) { return json({ q: url.searchParams.get('q') }); } по адресу /api/search. GET /api/search (без q) возвращает...",
+    "options": [
+      "{ q: '' } пустую строку",
+      "404 от фреймворка",
+      "{ q: null }",
+      "{ q: undefined } — опущенный ключ"
+    ],
+    "correctIndex": 2,
+    "explanation": "URLSearchParams.get возвращает null при отсутствии. Нормализуйте в обработчике, если ваш API-контракт хочет '' или 400.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "data-fetching"
+    ]
+  },
+  {
+    "id": 481,
+    "type": "practical",
+    "question": "Фрагмент в hooks.server.js: export const handle = sequence(logRequests, requireAuth); requireAuth сам вызывает resolve(event) для публичных путей. Запрос к /protected проходит...",
+    "options": [
+      "requireAuth перед logRequests",
+      "Оба параллельно",
+      "logRequests, затем защиту requireAuth, затем resolve",
+      "Только requireAuth (logRequests пропущен)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Порядок sequence — порядок объявления, каждый оборачивает следующий resolve. Логирование вне защиты видит и отклонённые ответы.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks"
+    ]
+  },
+  {
+    "id": 482,
+    "type": "practical",
+    "question": "Код: export const ssr = false; в +page.js для /editor, связанной с предрендеренной главной. Первая отрисовка /editor (JS включён) показывает...",
+    "options": [
+      "Сначала оболочку SPA, затем редактор после гидратации",
+      "Полный серверный HTML мгновенно",
+      "404, пока не запустится адаптер",
+      "Переиспользованное содержимое главной страницы"
+    ],
+    "correctIndex": 0,
+    "explanation": "Страницы с ssr=false рендерятся на клиенте. Сочетайте с prerender=true для статичной оболочки, если хост статичен.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 483,
+    "type": "practical",
+    "question": "Фрагмент: import.meta.env.PUBLIC_X читается в универсальном load +page.js при PUBLIC_X=from-dotenv. Соглашение SvelteKit...",
+    "options": [
+      "import.meta.env.PUBLIC_ работает одинаково везде",
+      "import.meta.env предпочтительнее модулей $env",
+      "Оба открывают секреты клиенту",
+      "Используйте модули $env; import.meta.env — поверхность Vite, и переменным PUBLIC_ по-прежнему нужно соблюдать правила экспозиции SvelteKit"
+    ],
+    "correctIndex": 3,
+    "explanation": "Документированные модули $env обеспечивают разделение сервер/клиент. Смешивание чтений Vite env приглашает случайную утечку секретов.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "sveltekit-config"
+    ]
+  },
+  {
+    "id": 484,
+    "type": "practical",
+    "question": "Код: catch (e) { console.error(e); throw error(503, 'Service unavailable'); } вокруг платёжного вызова в load. Пользователи видят...",
+    "options": [
+      "Сырое сообщение исключения провайдера",
+      "Страницу ошибки 503 с безопасным сообщением; детали только в логах",
+      "Пустую страницу 200",
+      "Состояние неудачи формы 503"
+    ],
+    "correctIndex": 1,
+    "explanation": "Оборачивание ошибок апстрима в error() очищает сообщения, сохраняя семантику статуса. Логируйте причину на сервере.",
+    "docUrl": "https://svelte.dev/docs/kit/errors",
+    "topics": [
+      "error-handling",
+      "load-functions"
+    ]
+  },
+  {
+    "id": 485,
+    "type": "practical",
+    "question": "Фрагмент: <label>Email <input name='email' type='email'></label> внутри усиленной формы, Playwright getByLabel('Email') работает, потому что...",
+    "options": [
+      "Svelte автоматически добавляет id к input",
+      "Обёртка ассоциирует label с контролом для доступного именования",
+      "Playwright читает текст placeholder",
+      "Сам атрибут name создаёт label"
+    ],
+    "correctIndex": 1,
+    "explanation": "Явная или неявная ассоциация label движет и a11y, и запросы role/label. Держите её в разметке, а не в title-атрибутах.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-forms",
+    "topics": [
+      "forms",
+      "testing"
+    ]
+  },
+  {
+    "id": 486,
+    "type": "practical",
+    "question": "Код: adapter: adapterNode({ out: 'server' }) и Dockerfile COPY server ./server. Старт контейнера выполняет...",
+    "options": [
+      "npm run dev",
+      "npm run preview в production",
+      "Только отдачу статичных файлов",
+      "node server (по вашему CMD), слушая env HOST/PORT"
+    ],
+    "correctIndex": 3,
+    "explanation": "adapter-node выдаёт запускаемый каталог Node-сервера. Docker нужны лишь правильная команда старта и env PORT/HOST.",
+    "docUrl": "https://svelte.dev/docs/kit/adapter-node",
+    "topics": [
+      "adapters",
+      "deployment"
+    ]
+  },
+  {
+    "id": 487,
+    "type": "practical",
+    "question": "Фрагмент: await expect(page.getByRole('button', { name: 'Delete' })).toBeDisabled() сразу после goto('/items/1'), где delete только для владельца. Это утверждает...",
+    "options": [
+      "Сквозное видимое авторизации состояние UI",
+      "Модульное поведение обработчика action",
+      "Типизацию возврата load",
+      "Атрибуты cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "E2E-утверждения покрывают composed-приложение: auth cookie, load и разметку. Модульные тесты вызывали бы load/action напрямую.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 488,
+    "type": "practical",
+    "question": "Код: type PageData = import('./$types').PageData; const d: PageData = await parent(); в заглушке теста load страницы. PageData здесь включает...",
+    "options": [
+      "Только locals",
+      "Тип Response эндпоинта",
+      "Объединённые возвраты load layout + страницы для этого маршрута",
+      "По умолчанию нетипизированный any"
+    ],
+    "correctIndex": 2,
+    "explanation": "Сгенерированный PageData — контракт данных компонента страницы. Тесты, заглушающие parent(), должны уважать формы layout предков.",
+    "docUrl": "https://svelte.dev/docs/kit/project-types",
+    "topics": [
+      "typescript",
+      "testing"
+    ]
+  },
+  {
+    "id": 489,
+    "type": "practical",
+    "question": "Фрагмент: export const actions = { default: async ({ locals }) => { if (!locals.user) error(401, 'Sign in'); ... } } усиленной формы. Результат анонимной отправки result.type равен...",
+    "options": [
+      "'failure' с payload 401",
+      "success с null пользователем",
+      "'error' со статусом 401",
+      "Редирект на /login без нужной конфигурации error()"
+    ],
+    "correctIndex": 2,
+    "explanation": "error() в actions даёт результаты ошибки, отличные от fail(). Защиты auth в actions по-прежнему должны быть явными для каждого action.",
+    "docUrl": "https://svelte.dev/docs/kit/form-actions",
+    "topics": [
+      "form-actions",
+      "cookies-and-session",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 490,
+    "type": "practical",
+    "question": "Код: const res = await fetch('/api/private', { headers: { cookie: `session=${id}` } }) внутри fetch серверного load к собственному эндпоинту. Более простой правильный подход...",
+    "options": [
+      "Полагаться на то, что fetch SvelteKit автоматически пересылает cookie для same-origin внутренних вызовов",
+      "Жёстко задать заголовок cookie как написано",
+      "Отправить сессию в JSON-теле",
+      "Использовать глобальный fetch с origin localhost"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ручная пересылка дублирует поведение фреймворка и ломает ротацию. Доверяйте предоставленному fetch внутренние credentials.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "data-fetching",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 491,
+    "type": "practical",
+    "question": "Фрагмент: export const trailingSlash = 'never'; + посещение /docs/ в браузере с клиентской маршрутизацией по ссылке href='/docs'. Роутер...",
+    "options": [
+      "Даёт 404, потому что папка — docs/",
+      "Всегда перенаправляет на сервере",
+      "Сохраняет слэш в отображаемой копии URL",
+      "Совпадает с маршрутом /docs и нормализует без trailing slash по опции"
+    ],
+    "correctIndex": 3,
+    "explanation": "trailingSlash управляет нормализацией URL для набора маршрутов. Ссылки по-прежнему следует писать согласованно по слэшу, чтобы избегать прыжков.",
+    "docUrl": "https://svelte.dev/docs/kit/page-options",
+    "topics": [
+      "page-options",
+      "routing"
+    ]
+  },
+  {
+    "id": 492,
+    "type": "practical",
+    "question": "Код: if (event.locals.user?.role !== 'admin') return new Response('Forbidden', { status: 403 }); в handle для путей /admin. Не-админ GET /admin/users получает...",
+    "options": [
+      "Страницу ошибки с 403 +error.svelte",
+      "Обычный ответ 403 до маршрутизации",
+      "Всегда редирект на /login",
+      "Страница load выполняется и затем выбрасывает"
+    ],
+    "correctIndex": 1,
+    "explanation": "Возврат Response из handle прерывает цепочку. Рендеринг styled-ошибок там означает самостоятельное построение Response.",
+    "docUrl": "https://svelte.dev/docs/kit/hooks",
+    "topics": [
+      "hooks",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 493,
+    "type": "practical",
+    "question": "Фрагмент: kit: { serviceWorker: { register: false } } при присутствующем src/service-worker.js. Свежие посетители...",
+    "options": [
+      "По-прежнему регистрируются через скрипт app.html",
+      "Не получают зарегистрированного service worker",
+      "Получают SW только в production preview",
+      "SW выполняется, но обработчик fetch игнорируется"
+    ],
+    "correctIndex": 1,
+    "explanation": "Отказ держит файл worker бездействующим. Включите его обратно явно для офлайн/PWA-кэширования.",
+    "docUrl": "https://svelte.dev/docs/kit/building-your-app",
+    "topics": [
+      "sveltekit-config",
+      "deployment"
+    ]
+  },
+  {
+    "id": 494,
+    "type": "practical",
+    "question": "Код: await goto('/dashboard', { keepFocus: true, noScroll: true }) после фоновой навигации обновления. Focus/прокрутка...",
+    "options": [
+      "Сбрасываются к началу и фокусу body",
+      "Фокусируют <h1> страницы",
+      "Оба применяются только к ссылкам <a>",
+      "Остаются там, где были, вместо сброса к началу"
+    ],
+    "correctIndex": 3,
+    "explanation": "Опции goto программно повторяют атрибуты ссылок. keepFocus/noScroll подходят обновлениям на месте, которые не должны дезориентировать.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 495,
+    "type": "practical",
+    "question": "Фрагмент: return { stream: getSlowData() } из +page.server.js (без await), и страница использует {#await data.stream}...{/await}. Исходный HTML содержит...",
+    "options": [
+      "Оболочку с веткой ожидания, разрешающую потоковые данные после",
+      "Полные данные инлайн (неявно await-нутые)",
+      "404, потому что промисы не могут сериализоваться",
+      "Ничего до повторного запроса клиентом"
+    ],
+    "correctIndex": 0,
+    "explanation": "Потоковые промисы сериализуются как плейсхолдеры, разрешающиеся позже. Ожидание вместо этого заблокировало бы весь ответ.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "ssr-prerendering"
+    ]
+  },
+  {
+    "id": 496,
+    "type": "practical",
+    "question": "Код: export const DELETE = async ({ params, cookies }) => { if (!cookies.get('session')) error(401); ... } неаутентифицированный DELETE получает...",
+    "options": [
+      "204, потому что DELETE идемпотентен",
+      "405 Method Not Allowed",
+      "Ошибочный ответ 401 JSON/обычный по обработке ошибок, логика обработчика после защиты пропущена",
+      "Редирект на страницу входа"
+    ],
+    "correctIndex": 2,
+    "explanation": "Охранные условия с error() единообразно работают в эндпоинтах. REST-клиенты обрабатывают 401 JSON, а не HTML-страницы.",
+    "docUrl": "https://svelte.dev/docs/kit/routing",
+    "topics": [
+      "api-endpoints",
+      "cookies-and-session"
+    ]
+  },
+  {
+    "id": 497,
+    "type": "practical",
+    "question": "Фрагмент теста: vi.spyOn(console, 'error').mockImplementation(() => {}) вокруг load, который логирует сбои. Цель...",
+    "options": [
+      "Подавить выброшенную грязь",
+      "Сделать так, чтобы error() возвращал успех",
+      "Заглушить ожидаемое логирование ошибок, чтобы вывод теста остался чистым при проверке поведения",
+      "Отключить handleError"
+    ],
+    "correctIndex": 2,
+    "explanation": "Шпионы изолируют шумные побочные эффекты в модульных тестах. Утверждайте по возврату/выбросу, а не по выводу console.",
+    "docUrl": "https://svelte.dev/docs/kit/introduction",
+    "topics": [
+      "testing",
+      "error-handling"
+    ]
+  },
+  {
+    "id": 498,
+    "type": "practical",
+    "question": "Код: const version = import('$env/dynamic/public').then(m => m.env.PUBLIC_VERSION) в серверном load после деплоя без пересборки (dynamic). Значение...",
+    "options": [
+      "Отражает новый рантайм PUBLIC_VERSION",
+      "Устаревшее значение времени сборки запечено",
+      "undefined, потому что dynamic только серверный",
+      "Требует очистки кэша перезагрузкой клиента"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dynamic public читает рантайм-env, позволяя менять конфигурацию без пересборки. Static public потребовал бы свежую сборку.",
+    "docUrl": "https://svelte.dev/docs/kit/environment-variables",
+    "topics": [
+      "environment-variables",
+      "deployment"
+    ]
+  },
+  {
+    "id": 499,
+    "type": "practical",
+    "question": "Фрагмент: <a href='/external' data-sveltekit-reload> same-origin специальной страницы. Клик...",
+    "options": [
+      "Выполняет клиентскую маршрутизацию, но пропускает предзагрузку",
+      "Открывает в новой вкладке",
+      "Блокирует навигацию с помощью beforeNavigate",
+      "Выполняет полную загрузку документа (без клиентской маршрутизации)"
+    ],
+    "correctIndex": 3,
+    "explanation": "reload принудительно задаёт документные семантики для same-origin URL, например сознательный выход из оболочки SPA. Внешние origin ведут себя так по умолчанию.",
+    "docUrl": "https://svelte.dev/docs/kit/$app-navigation",
+    "topics": [
+      "navigation"
+    ]
+  },
+  {
+    "id": 500,
+    "type": "practical",
+    "question": "Код: export async function load({ cookies, fetch }) { const t = cookies.get('token'); const r = await fetch('https://api.example.com/me', { headers: { authorization: `Bearer ${t}` } }); ... } token, достигающий внешнего API, — это...",
+    "options": [
+      "Автоматически удалённое CORS",
+      "Значение cookie, пересланное как Bearer-заголовок (выбор вашего кода)",
+      "Отправленное как cookie по same-origin правилам",
+      "Никогда не отправляемое cross-origin через fetch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cross-origin вызовы явны: вы выбираете заголовки. Держите абсолютные URL и секреты только в серверных load.",
+    "docUrl": "https://svelte.dev/docs/kit/load",
+    "topics": [
+      "load-functions",
+      "data-fetching",
+      "cookies-and-session"
     ]
   }
 ];
